@@ -1,0 +1,10 @@
+# large or generated files
+acts/
+*.npy
+*.pt
+*.safetensors
+*.bin
+# python / notebooks
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
