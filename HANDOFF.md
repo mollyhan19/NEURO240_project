@@ -31,7 +31,9 @@ Goal: finish through **causal interventions**, scoped to **one model + one conce
 - pythia-160m cached (130 MB, ~10 s on M4 Pro). Verified: readout from cached layer 12 reproduces gate logit diffs (max err 0.005); batched == unbatched.
 - Fix: models load in float32 (`load_model`); transformers 5 otherwise loads Pythia in float16. Gate re-run: pythia-160m incongruent 0.973 → 0.981.
 - Probes done (`src/probing.py`, `notebooks/03_probes.ipynb`): `results/probe_results.csv`; probe directions (raw activation space, `X @ w + b`) in `results/probe_directions_pythia-160m.npz` (`w_last`, `w_subj`: [13, 768]).
-- Day 4 re-probing done (`src/erasure.py`, `notebooks/04_reprobe_erasure.ipynb`): `results/reprobe_results.csv`. LEACE drives linear decodability to chance at every layer; probe-direction ablation barely dents it (redundant directions); random ablation does nothing. An MLP still decodes 0.91–0.96 after LEACE from layer 4 on (nonlinear residual).
+- Re-probing done (`src/erasure.py`, `notebooks/04_reprobe_erasure.ipynb`): `results/reprobe_results.csv`. LEACE drives linear decodability to chance at every layer; probe-direction ablation barely dents it (redundant directions); random ablation does nothing. An MLP still decodes 0.91–0.96 after LEACE from layer 4 on (nonlinear residual).
+- `docs/interventions_guide.md`: what Xiaoman needs for interventions + downstream re-probing (tested hook code, output CSV formats, open decisions).
+- Day 5 figure code done (`src/plots.py`, `notebooks/05_figures.ipynb`) → `results/figures/fig_main.{png,pdf}`: (a) decodability, (b) selectivity, (c) re-probe after erasure, (d) causal effect. Panel d fills in automatically once `results/causal_results.csv` exists; re-run notebook 05.
 - [ ] `src/interventions.py` (Xiaoman's file; not created yet)
 
 ## Repo layout
@@ -46,7 +48,10 @@ NEURO240_project/
     activations.py     cache_activations, load_acts, item_ids, readout_check
     probing.py         probe_layers (generalization + H&L selectivity), reprobe_after_erasure, save/load_directions
     erasure.py         fit_leace, fit_direction_ablation, random_direction (shared with interventions)
+    plots.py           figure_main (4 panels vs. layer), causal_effect (agreed metric)
     interventions.py   (to add: LEACE, probe-direction + random ablation)
+  docs/
+    interventions_guide.md   how to use our data/code for interventions (for Xiaoman)
   notebooks/
     01_dataset_behavior.ipynb
   data/                agreement_template.jsonl, agreement_blimp.jsonl (committed, ~2 MB)
@@ -76,6 +81,7 @@ NEURO240_project/
 - **Readout:** `logit(good_word) − logit(bad_word)` at `last`. Correct if > 0.
 - **Fit vs. evaluate:** fit probes and LEACE on `train`, tune on `val`, measure behavior on `test` and `blimp_eval`.
 - **Activation cache:** `{acts_dir}/{model}/{dataset}/layer{LL}_{pos}.npy`, float16, shape `[N, d_model]`, rows in `item_id` order. Layer 0 = embeddings; layer L = raw output of block L, captured with forward hooks (HF's `hidden_states[-1]` has the final LayerNorm applied, so it is *not* used). `{model}` is the short name, e.g. `pythia-160m`. Read caches with `activations.load_acts()` / `item_ids()`. Caches are **never committed**.
+- **Causal effect (agreed 2026-11-02):** `1 − mean(LD_erased) / mean(LD_none)` on `test` templates (ratio of means), with the `random_dir` mean over seeds as the floor. Details in `docs/interventions_guide.md`.
 - **Batching:** right padding, read logits at each sequence's true last index (left padding shifts GPT-2 position ids).
 
 ## Behavior-check gate (`config.yaml`)
