@@ -31,6 +31,7 @@ Goal: finish through **causal interventions**, scoped to **one model + one conce
 - pythia-160m cached (130 MB, ~10 s on M4 Pro). Verified: readout from cached layer 12 reproduces gate logit diffs (max err 0.005); batched == unbatched.
 - Fix: models load in float32 (`load_model`); transformers 5 otherwise loads Pythia in float16. Gate re-run: pythia-160m incongruent 0.973 → 0.981.
 - Probes done (`src/probing.py`, `notebooks/03_probes.ipynb`): `results/probe_results.csv`; probe directions (raw activation space, `X @ w + b`) in `results/probe_directions_pythia-160m.npz` (`w_last`, `w_subj`: [13, 768]).
+- Day 4 re-probing done (`src/erasure.py`, `notebooks/04_reprobe_erasure.ipynb`): `results/reprobe_results.csv`. LEACE drives linear decodability to chance at every layer; probe-direction ablation barely dents it (redundant directions); random ablation does nothing. An MLP still decodes 0.91–0.96 after LEACE from layer 4 on (nonlinear residual).
 - [ ] `src/interventions.py` (Xiaoman's file; not created yet)
 
 ## Repo layout
@@ -43,7 +44,8 @@ NEURO240_project/
     data.py            templates, BLiMP loader, splits, control labels, build_all()
     scoring.py         encode_prefix, continuation_logprob, behavior_check, token_positions
     activations.py     cache_activations, load_acts, item_ids, readout_check
-    probing.py         probe_layers (generalization + H&L selectivity), save_directions
+    probing.py         probe_layers (generalization + H&L selectivity), reprobe_after_erasure, save/load_directions
+    erasure.py         fit_leace, fit_direction_ablation, random_direction (shared with interventions)
     interventions.py   (to add: LEACE, probe-direction + random ablation)
   notebooks/
     01_dataset_behavior.ipynb
@@ -159,7 +161,8 @@ Models download from Hugging Face on first run (~2 GB total), then cache. Expect
 - **Don't use HF `hidden_states[-1]` as the last layer:** it has the final LayerNorm applied, unlike every other entry. Our caches use forward hooks on blocks, so layer L = raw block-L output for all L; intervention hooks should attach to the same block outputs. Found 2026-11-02.
 - Token position changes results a lot; keep it fixed per concept.
 - No behavior → no meaningful causal effect. Gate first, and re-check behavior at each checkpoint if doing training dynamics.
-- LEACE removes only linear information; a small effect may mean nonlinear or redundant encoding, not non-use. Re-probe after erasure to confirm erasure worked.
+- LEACE removes only linear information; a small effect may mean nonlinear or redundant encoding, not non-use. Re-probe after erasure to confirm erasure worked. Measured: after LEACE an MLP still decodes number at 0.91–0.96 (layers 4–12, `last`), so a null causal effect is not evidence of non-use.
+- Erasers in `src/erasure.py` are fit on `train` and keep the train mean (affine). Use the same functions for interventions so re-probing and causal effects refer to the same erasure. `fit_leace` works on numpy (CPU, float64); inside a model hook, use the fitted `LeaceEraser` on the hook's device instead.
 - Later layers may restore erased information; re-probe downstream.
 - Probe on subject number, not attractor number: compare congruent vs. incongruent items.
 - Control task needs shared vocabulary: control labels are per word type, and test nouns are unseen, so control accuracy on `test` is ~0.5 by construction. Selectivity uses a random item split within `train` nouns instead.
