@@ -13,7 +13,8 @@ device = ("cuda" if torch.cuda.is_available()
 
 def load_model(name):
     tok = AutoTokenizer.from_pretrained(name)
-    model = AutoModelForCausalLM.from_pretrained(name).to(device).eval()
+    # float32 explicitly: transformers >= 5 loads in the checkpoint dtype, and Pythia ships float16.
+    model = AutoModelForCausalLM.from_pretrained(name, dtype=torch.float32).to(device).eval()
     # Every target verb must be one token, so the logit difference is at one position.
     for sg, pl in TARGET_VERBS:
         for w in (sg, pl):
