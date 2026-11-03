@@ -10,6 +10,7 @@ src/scoring.py         shared conventions: BOS + prefix input, logit-diff readou
 src/activations.py     activation cache (all layers, last/subj positions) + loaders
 src/interventions.py   LEACE, probe-direction and random ablations (to add)
 notebooks/             thin notebooks that import from src/
+docs/                  guides (interventions_guide.md: hooks, erasers, output formats)
 data/                  dataset JSONL files (committed)
 results/               small result CSVs (committed)
 config.yaml            models, paths, gate thresholds

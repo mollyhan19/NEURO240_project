@@ -55,7 +55,7 @@ def selectivity_split(df, frac=0.25, seed=0):
     return rng.random(len(df)) < frac
 
 
-def _setup(cfg, model_name, data, label, control, seed):
+def probe_context(cfg, model_name, data, label, control, seed):
     """Labels and masks shared by every layer, rows aligned with the activation cache."""
     data = data.set_index("item_id")
     tmpl = data.loc[item_ids(cfg, model_name, "template")]
@@ -101,7 +101,7 @@ def _load(cfg, ctx, layer, pos):
 
 def probe_layers(cfg, model_name, data, label="subject_number", control="control_label", seed=0):
     """Return (results DataFrame, directions dict {(pos, layer): (w, b)})."""
-    ctx = _setup(cfg, model_name, data, label, control, seed)
+    ctx = probe_context(cfg, model_name, data, label, control, seed)
     rows, directions = [], {}
     for pos in DATASETS["template"]:
         for layer in range(ctx["n_layers"]):
@@ -117,7 +117,7 @@ def reprobe_after_erasure(cfg, model_name, data, directions, label="subject_numb
     Erasers are fit on train items and applied to all items (incl. BLiMP). `none` = no erasure.
     At `last`, `mlp_test_acc` checks for nonlinear information LEACE leaves behind.
     directions: {pos: [n_layers, d]} probe weights, e.g. from probe_directions_{model}.npz."""
-    ctx = _setup(cfg, model_name, data, label, control, seed)
+    ctx = probe_context(cfg, model_name, data, label, control, seed)
     tr, y, rows = ctx["tr"], ctx["y"], []
     for pos in DATASETS["template"]:
         for layer in range(ctx["n_layers"]):
