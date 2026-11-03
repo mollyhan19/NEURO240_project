@@ -1,4 +1,5 @@
 seed: 0
+model: EleutherAI/pythia-160m   # midterm model (agreed 2026-11-02); `models` = gate candidates
 models:
   - gpt2
   - EleutherAI/pythia-160m
@@ -6,7 +7,8 @@ models:
 positions: [last, subj]        # last = intervention/readout position
 data_dir: data                 # small JSONL files, committed
 results_dir: results           # small CSVs, committed
-acts_dir: /content/drive/MyDrive/NEURO240_project/acts   # large, NOT in git
+acts_dir_local: acts           # large, NOT in git (relative to repo root, gitignored)
+acts_dir_colab: /content/drive/MyDrive/NEURO240_project/acts
 gate:
   simple_acc: 0.90
   incongruent_acc: 0.70

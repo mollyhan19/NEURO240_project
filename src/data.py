@@ -156,3 +156,15 @@ def build_all(seed=SEED):
     data = pd.concat([template, load_blimp()], ignore_index=True)
     data.insert(0, "item_id", range(len(data)))
     return data
+
+
+def load_data(data_dir="data"):
+    """Read the committed JSONL files (templates + BLiMP) in item_id order.
+    JSONL round-trips nullable columns as float, so restore their dtypes."""
+    data = pd.concat([pd.read_json(f"{data_dir}/agreement_{s}.jsonl", lines=True)
+                      for s in ("template", "blimp")], ignore_index=True)
+    data = data.sort_values("item_id").reset_index(drop=True)
+    data["congruent"] = data.congruent.astype("boolean")
+    for c in ("attractor_number", "control_label", "subj_char_start", "subj_char_end"):
+        data[c] = data[c].astype("Int64")
+    return data

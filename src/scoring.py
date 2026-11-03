@@ -1,11 +1,14 @@
 """Shared scoring conventions. Both teammates import from here."""
 import numpy as np
+import pandas as pd
 import torch
 from transformers import AutoTokenizer, AutoModelForCausalLM
 
 from .data import TARGET_VERBS
 
-device = "cuda" if torch.cuda.is_available() else "cpu"
+device = ("cuda" if torch.cuda.is_available()
+          else "mps" if torch.backends.mps.is_available()
+          else "cpu")
 
 
 def load_model(name):
@@ -66,6 +69,6 @@ def token_positions(tok, prefix, subj_start=None, subj_end=None):
     Returns (subject's last token, final prefix token)."""
     offs = tok(prefix, add_special_tokens=False, return_offsets_mapping=True)["offset_mapping"]
     subj = None
-    if subj_start is not None and subj_start == subj_start:  # skip None/NaN
+    if subj_start is not None and not pd.isna(subj_start):  # skip None/NaN/NA
         subj = 1 + max(i for i, (a, b) in enumerate(offs) if a < subj_end and b > subj_start)
     return subj, len(offs)
