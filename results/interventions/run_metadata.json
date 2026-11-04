@@ -1,0 +1,141 @@
+{
+  "repo_commit": "45ad8a0c42859856a1904ca0bb0545f17c6690b0",
+  "model": "EleutherAI/pythia-160m",
+  "model_revision": "50f5173d932e8e61f858120bcb800b97af589f46",
+  "tokenizer_revision": "50f5173d932e8e61f858120bcb800b97af589f46",
+  "original_checkpoint_revision": "Not recorded by original probing run; compatibility checked below",
+  "python": "3.12.14",
+  "device": "mps:0",
+  "dtype": "torch.float32",
+  "layers": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "random_seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "probe_seed": 0,
+  "bootstrap_seed": 0,
+  "bootstrap_replicates": 2000,
+  "batch_size": 64,
+  "pos": "last",
+  "packages": {
+    "torch": "2.15.0",
+    "transformers": "5.22.1",
+    "numpy": "2.5.4",
+    "pandas": "3.1.0",
+    "scikit-learn": "1.9.1",
+    "concept-erasure": "0.2.4",
+    "matplotlib": "3.11.2",
+    "pyyaml": "6.0.3"
+  },
+  "hashes": {
+    "data/agreement_template.jsonl": "e6cd5cabb0eaea603b3f9b1fbde3f23130830e6fbba0dc34c59a010c1e61bc91",
+    "results/probe_directions_pythia-160m.npz": "26797f878abd046f0a835b1984427cad15b1159e94cdc7f7bfd1ceecdefe4cae"
+  },
+  "status": "complete",
+  "previous_run": {
+    "repo_commit": "45ad8a0c42859856a1904ca0bb0545f17c6690b0",
+    "model": "EleutherAI/pythia-160m",
+    "model_revision": "50f5173d932e8e61f858120bcb800b97af589f46",
+    "tokenizer_revision": "50f5173d932e8e61f858120bcb800b97af589f46",
+    "original_checkpoint_revision": "Not recorded by original probing run; compatibility checked below",
+    "python": "3.12.14",
+    "device": "mps:0",
+    "dtype": "torch.float32",
+    "layers": [
+      7,
+      1,
+      4,
+      9,
+      12
+    ],
+    "random_seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "probe_seed": 0,
+    "bootstrap_seed": 0,
+    "bootstrap_replicates": 2000,
+    "batch_size": 64,
+    "pos": "last",
+    "packages": {
+      "torch": "2.15.0",
+      "transformers": "5.22.1",
+      "numpy": "2.5.4",
+      "pandas": "3.1.0",
+      "scikit-learn": "1.9.1",
+      "concept-erasure": "0.2.4",
+      "matplotlib": "3.11.2",
+      "pyyaml": "6.0.3"
+    },
+    "hashes": {
+      "data/agreement_template.jsonl": "e6cd5cabb0eaea603b3f9b1fbde3f23130830e6fbba0dc34c59a010c1e61bc91",
+      "results/probe_directions_pythia-160m.npz": "26797f878abd046f0a835b1984427cad15b1159e94cdc7f7bfd1ceecdefe4cae"
+    },
+    "status": "complete",
+    "cache_generated": true,
+    "runtime_seconds": 28.006469457992353,
+    "cache_readout_max_error": 0.0053713321685791016,
+    "baseline_max_error": 0.00189208984375,
+    "source_hashes": {
+      "src/interventions.py": "1e2bce0fd2cdbab681a142ea678fd8b3a2962207f2fb14ce9cd082c145859437",
+      "src/run_interventions.py": "f22e06d4914251823eb2212aac87b96d92a63da296bde971606ae14207a28a62"
+    },
+    "cache_hashes": {
+      "layer00_last.npy": "928dcfa34420b91201471d03f501360cf00bb1e147990456aac346799674c741",
+      "layer01_last.npy": "223d02dc9a68a663be3690dd2cbca93affad794d74c185e8c35ac2df7ae1e926",
+      "layer02_last.npy": "f5cfc41b5b4f948443a91e57016e302a225e21ecf2c0cd5c0acef3280bbdab64",
+      "layer03_last.npy": "2d71d7acb9aa36ca270b719b4ff84b7e17dcd3f6b1fdc8dfc2bc1744cba293e1",
+      "layer04_last.npy": "2966f7431720e2892cdd2961d1db25e38f869d78feb768a50010a4fd67758f9f",
+      "layer05_last.npy": "1e9ed32b64f5fa1b600a91975eb3905328af94f364075adae426e3d90b172662",
+      "layer06_last.npy": "d37bdb11fcfabc42c27a6c3a516837b59d5fbfbbdedfd465c8f790c9400c9647",
+      "layer07_last.npy": "10e23822049884a398141d232fec9d7e4ae802eb3277991877bff130c189679b",
+      "layer08_last.npy": "83d0aa027b36453bfd1eca8c14bcbbbbf0cb0da0684c7bd23f7ba362322b4485",
+      "layer09_last.npy": "78d0dcd1a170c9ba479814eb4f664d3c57fb23531556046d413c99990122ad9c",
+      "layer10_last.npy": "25295f81436949575125e58185fec231073780c67036006d3cd8a7d666609e41",
+      "layer11_last.npy": "e6b9c067f576327d41bd80e920d138fda8ffdd13950c78c57861909f5a25ec1a",
+      "layer12_last.npy": "3ff44d3ebf9a3136fc3c6cfcc380f32f960a83856a8945a15a31b88841af7877"
+    }
+  },
+  "cache_generated": false,
+  "runtime_seconds": 35.63254737504758,
+  "cache_readout_max_error": 0.0053713321685791016,
+  "baseline_max_error": 0.00189208984375,
+  "source_hashes": {
+    "src/interventions.py": "1e2bce0fd2cdbab681a142ea678fd8b3a2962207f2fb14ce9cd082c145859437",
+    "src/run_interventions.py": "329533167b3928dcdb8ee6727ce8d37ebd8d0e5677d29ad2a76d015508dff75e"
+  },
+  "cache_hashes": {
+    "layer00_last.npy": "928dcfa34420b91201471d03f501360cf00bb1e147990456aac346799674c741",
+    "layer01_last.npy": "223d02dc9a68a663be3690dd2cbca93affad794d74c185e8c35ac2df7ae1e926",
+    "layer02_last.npy": "f5cfc41b5b4f948443a91e57016e302a225e21ecf2c0cd5c0acef3280bbdab64",
+    "layer03_last.npy": "2d71d7acb9aa36ca270b719b4ff84b7e17dcd3f6b1fdc8dfc2bc1744cba293e1",
+    "layer04_last.npy": "2966f7431720e2892cdd2961d1db25e38f869d78feb768a50010a4fd67758f9f",
+    "layer05_last.npy": "1e9ed32b64f5fa1b600a91975eb3905328af94f364075adae426e3d90b172662",
+    "layer06_last.npy": "d37bdb11fcfabc42c27a6c3a516837b59d5fbfbbdedfd465c8f790c9400c9647",
+    "layer07_last.npy": "10e23822049884a398141d232fec9d7e4ae802eb3277991877bff130c189679b",
+    "layer08_last.npy": "83d0aa027b36453bfd1eca8c14bcbbbbf0cb0da0684c7bd23f7ba362322b4485",
+    "layer09_last.npy": "78d0dcd1a170c9ba479814eb4f664d3c57fb23531556046d413c99990122ad9c",
+    "layer10_last.npy": "25295f81436949575125e58185fec231073780c67036006d3cd8a7d666609e41",
+    "layer11_last.npy": "e6b9c067f576327d41bd80e920d138fda8ffdd13950c78c57861909f5a25ec1a",
+    "layer12_last.npy": "3ff44d3ebf9a3136fc3c6cfcc380f32f960a83856a8945a15a31b88841af7877"
+  }
+}

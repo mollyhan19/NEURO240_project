@@ -50,7 +50,7 @@ def make_templated(n_per_cell=4, seed=SEED):
       pp     : The {S} {prep} {A}               (attractor in a prepositional phrase)
       rc     : The {S} that the {A} {rc_verb}   (attractor inside an object relative clause)
     Label = subject number (0 = singular, 1 = plural). The attractor's number varies
-    independently, so we can check that a probe reads the *subject*, not the nearest noun.
+    independently, allowing probes to distinguish subject number from the nearest noun.
     """
     rng = random.Random(seed)
     rows = []
@@ -159,7 +159,7 @@ def build_all(seed=SEED):
 
 
 def load_data(data_dir="data"):
-    """Read the committed JSONL files (templates + BLiMP) in item_id order.
+    """Read the dataset JSONL files (templates + BLiMP) in item_id order.
     JSONL round-trips nullable columns as float, so restore their dtypes."""
     data = pd.concat([pd.read_json(f"{data_dir}/agreement_{s}.jsonl", lines=True)
                       for s in ("template", "blimp")], ignore_index=True)

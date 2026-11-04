@@ -9,3 +9,7 @@ __pycache__/
 .ipynb_checkpoints/
 .DS_Store
 .venv/
+
+# local session history and test cache
+.Rhistory
+.pytest_cache/

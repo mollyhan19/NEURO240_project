@@ -1,0 +1,16 @@
+{
+  "item_rows": 22848,
+  "conditions": 96,
+  "held_out_items": 238,
+  "unique_keys": true,
+  "matched_baselines": true,
+  "finite_values": true,
+  "pinned_revision_layer7_replay_max_error": 0.0,
+  "unit_tests_passed": 10,
+  "notebook_valid": true,
+  "source_hashes": {
+    "src/run_interventions.py": "6695f7a5ded33701cd949009e6a529a0e99fbe56253d6be1beb27598de548a31",
+    "src/intervention_plots.py": "33646b0ba1b4a1ed9cbcbf249183343af7580cbfeb3e37f1ac6ccbfac76699ec",
+    "src/interventions.py": "a9e67ad7c32fbf4614d8f4cbf4cffe2b9f2950fb884df5647961ec014f063eb3"
+  }
+}

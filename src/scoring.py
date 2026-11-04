@@ -1,4 +1,4 @@
-"""Shared scoring conventions. Both teammates import from here."""
+"""Model loading, prefix encoding and behavioral scoring conventions."""
 import numpy as np
 import pandas as pd
 import torch
@@ -24,7 +24,7 @@ def load_model(name):
 
 
 def encode_prefix(tok, prefix):
-    """Shared convention (Person B uses the same): BOS + prefix, no special tokens."""
+    """BOS + prefix, no additional special tokens."""
     return [tok.bos_token_id] + tok.encode(prefix, add_special_tokens=False)
 
 

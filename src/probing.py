@@ -1,10 +1,10 @@
-"""Linear probes + Hewitt & Liang control tasks (Person A, day 3) and re-probing after erasure (day 4).
+"""Linear probes, Hewitt & Liang control tasks, and re-probing after erasure.
 
 Two evaluations per (layer, position):
   1. Generalization: fit on `train` subject nouns, pick C on `val` nouns, score on unseen `test`
      nouns (overall / congruent / incongruent) and on BLiMP (`last` only).
   2. Selectivity: control labels are random *per word type*, so they are only learnable for words
-     seen in training. Our test nouns are unseen, so control accuracy on `test` is ~0.5 by
+     seen in training. Test nouns are unseen, so control accuracy on `test` is ~0.5 by
      construction. Selectivity therefore uses a random item split *within* the train nouns
      (shared vocabulary), with the same C for the real and control probes.
 """

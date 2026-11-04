@@ -1,0 +1,90 @@
+{
+  "identity_logits": {
+    "max_abs_error": 0.0,
+    "tolerance": 1e-05,
+    "passed": true
+  },
+  "baseline_batching": {
+    "max_abs_error": 0.00067138671875,
+    "tolerance": 0.002,
+    "passed": true
+  },
+  "cache_roundtrip": {
+    "max_abs_error": 0.0,
+    "tolerance": 0.02,
+    "passed": true
+  },
+  "leace_cached_math": {
+    "max_abs_error": 0.0,
+    "tolerance": 2e-05,
+    "passed": true
+  },
+  "leace_online_math": {
+    "max_abs_error": 1.1920928955078125e-07,
+    "tolerance": 0.002,
+    "passed": true
+  },
+  "leace_batching": {
+    "max_abs_error": 0.0013427734375,
+    "tolerance": 0.003,
+    "passed": true
+  },
+  "leace_earlier_layers": {
+    "max_abs_error": 0.0,
+    "tolerance": 1e-05,
+    "passed": true
+  },
+  "probe_dir_cached_math": {
+    "max_abs_error": 0.0,
+    "tolerance": 2e-05,
+    "passed": true
+  },
+  "probe_dir_online_math": {
+    "max_abs_error": 1.1920928955078125e-07,
+    "tolerance": 0.002,
+    "passed": true
+  },
+  "probe_dir_batching": {
+    "max_abs_error": 0.0009765625,
+    "tolerance": 0.003,
+    "passed": true
+  },
+  "probe_dir_earlier_layers": {
+    "max_abs_error": 0.0,
+    "tolerance": 1e-05,
+    "passed": true
+  },
+  "random_dir_cached_math": {
+    "max_abs_error": 0.0,
+    "tolerance": 2e-05,
+    "passed": true
+  },
+  "random_dir_online_math": {
+    "max_abs_error": 4.76837158203125e-07,
+    "tolerance": 0.002,
+    "passed": true
+  },
+  "random_dir_batching": {
+    "max_abs_error": 0.0009765625,
+    "tolerance": 0.003,
+    "passed": true
+  },
+  "random_dir_earlier_layers": {
+    "max_abs_error": 0.0,
+    "tolerance": 1e-05,
+    "passed": true
+  },
+  "hooks_removed": {
+    "max_abs_error": 0.0,
+    "tolerance": 1e-05,
+    "passed": true
+  },
+  "saved_baseline": {
+    "max_abs_error": 0.0009150505065917969,
+    "tolerance": 0.02,
+    "passed": true
+  },
+  "disjoint_noun_splits": true,
+  "cache_readout_max_error": 0.0053713321685791016,
+  "full_test_saved_baseline_max_error": 0.00189208984375
+}

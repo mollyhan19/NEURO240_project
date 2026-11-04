@@ -1,4 +1,4 @@
-"""Activation caching (Person A, day 2). Both teammates read caches via acts_path()/load_acts().
+"""Activation caching and loading via acts_path()/load_acts().
 
 Layer 0 = embeddings, layer L = raw output of block L (residual stream), for every L.
 Captured with forward hooks, not `hidden_states`: HF applies the final LayerNorm to the

@@ -1,6 +1,6 @@
-"""Day 5 figures: decodability, selectivity, re-probing after erasure, causal effect vs. layer.
+"""Layer-wise figures: decodability, selectivity, re-probing after erasure, causal effect vs. layer.
 
-Colors follow the entity across every panel (validated categorical slots 1-3 + neutrals):
+Colors are consistent across panels:
 unaltered `last` = ink, `subj` = aqua, LEACE = blue, probe direction = orange, random = gray.
 """
 import os
@@ -26,7 +26,7 @@ plt.rcParams.update({
 
 
 def causal_effect(causal, dataset="template_test", condition=None, congruent=None):
-    """1 - mean(LD_erased) / mean(LD_none), ratio of n-weighted means (agreed metric).
+    """1 - mean(LD_erased) / mean(LD_none), ratio of n-weighted means.
     Returns DataFrame [layer, erasure, seed, effect]."""
     c = causal[causal.dataset == dataset]
     if condition is not None:

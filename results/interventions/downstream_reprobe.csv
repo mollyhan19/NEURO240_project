@@ -1,0 +1,4 @@
+model,pos,erase_layer,erasure,seed,probe_layer,C,train_acc,val_acc,test_acc
+EleutherAI/pythia-160m,last,7,leace,0,7,0.001,0.5015228426395939,0.5,0.5
+EleutherAI/pythia-160m,last,7,leace,0,8,1.0,1.0,0.9656862745098039,0.9495798319327731
+EleutherAI/pythia-160m,last,7,leace,0,12,0.01,0.9847715736040609,0.9852941176470589,0.9873949579831933
