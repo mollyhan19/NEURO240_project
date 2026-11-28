@@ -1,0 +1,55 @@
+{
+  "model": "EleutherAI/pythia-160m",
+  "revision": "50f5173d932e8e61f858120bcb800b97af589f46",
+  "device": "mps:0",
+  "dtype": "float32",
+  "layers": [
+    1,
+    4,
+    6,
+    7,
+    9,
+    12
+  ],
+  "seed": 0,
+  "batch_size": 64,
+  "n_train": 927,
+  "n_val": 192,
+  "n_test": 224,
+  "knockout": "All heads, last query only, blocks L+1 through 12; self always allowed",
+  "erasers": "Existing E2a train-only float32-fit maps; both positions fitted on PP/RC train rows",
+  "probe": "Fresh logistic probe per condition/depth; train fit, validation C and threshold, held-out noun test",
+  "repository_commit": "c625120382f33b937b5982a753c877b084dd4ff5",
+  "packages": {
+    "torch": "2.15.0",
+    "transformers": "5.22.1",
+    "numpy": "2.5.4",
+    "pandas": "3.1.0",
+    "scikit-learn": "1.9.1",
+    "concept-erasure": "0.2.4"
+  },
+  "source_hashes": {
+    "src/run_recovery_attention.py": "5f5368a8d8eb6b35123fa9d9cfb8643efc664b37ee74c64b3a4743119e2f5d8d",
+    "src/mechanisms.py": "5f0a6a0e7cb1d64aa2a0a01d682bf529aa3dd353c3ebf8c87a9644a0ee0691af",
+    "src/interventions.py": "bdc78b6a53f1f69bcc93bd27f3562eebdb235b50301717754679979ac5401c43",
+    "src/run_followups.py": "466d4973d7a3f919ce265a75b219d8bda88b33c1545b2c9a70ab09962d9ff588",
+    "src/run_all_tokens.py": "79c153ee6b017ac779a13d07759b950f30da0594ec80d29ddd14cbb01f4532b8",
+    "data/agreement_template.jsonl": "e6cd5cabb0eaea603b3f9b1fbde3f23130830e6fbba0dc34c59a010c1e61bc91"
+  },
+  "eraser_hashes": {
+    "results/mechanism/non_simple/erasers/layer01_subj_float32fit_leace.npz": "dd2e315cf9014052957ce805221140096b66e74f390e5cd3a84f50628d97d6fa",
+    "results/mechanism/non_simple/erasers/layer01_last_float32fit_leace.npz": "9746099033ae77644bc33c6a09d39dab090b4a98cc36e87b4fe4dc44175c6902",
+    "results/mechanism/non_simple/erasers/layer04_subj_float32fit_leace.npz": "1bf83203b792054e8a5919889787295a56f18ad178934fb75c6dbc83e18c4349",
+    "results/mechanism/non_simple/erasers/layer04_last_float32fit_leace.npz": "3fe45f615ba8d5d6f959a7a0575ece71c47b5315a78b046a0ea18a8e5cb398b6",
+    "results/mechanism/non_simple/erasers/layer06_subj_float32fit_leace.npz": "f5f99d648d815687527f4a5f0b8ebe734f2373fb7539bc0d13e06575d9161bcc",
+    "results/mechanism/non_simple/erasers/layer06_last_float32fit_leace.npz": "9893f62a1893b9ab469918f8cec98e89e82b731e75379366bab267e0ffd47075",
+    "results/mechanism/non_simple/erasers/layer07_subj_float32fit_leace.npz": "a11a018757e52363a96d55ba2360889c2d855df4fbec6cdfd0e6781b9f1f2069",
+    "results/mechanism/non_simple/erasers/layer07_last_float32fit_leace.npz": "4a0c15aaa674ac8e5e410940f418ca8c34a89249a4cafbd374d4d832fc27380f",
+    "results/mechanism/non_simple/erasers/layer09_subj_float32fit_leace.npz": "e67cf9cb3a14878c86777a5edf9e456068573ac67bfb1bb1b228e159605f0b5d",
+    "results/mechanism/non_simple/erasers/layer09_last_float32fit_leace.npz": "6ed47751463025806bb9fca79516b5ceddc2edf32d122ec444625f00b9bc34ef",
+    "results/mechanism/non_simple/erasers/layer12_subj_float32fit_leace.npz": "49c3c4ce302d824a3a33f59527ea4178809cb1f39aebc8f31b3209b60579ac18",
+    "results/mechanism/non_simple/erasers/layer12_last_float32fit_leace.npz": "2e1decd8fbe76981a5feeee3c84bb97291b3aa230421a3a754c791d3c3e940fb"
+  },
+  "bootstrap": "2000 paired noun clusters, seed 0; 7 test clusters",
+  "status": "complete"
+}
