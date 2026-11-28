@@ -612,19 +612,30 @@ def plot_attention(output=OUT):
     ax.legend(loc='upper center', bbox_to_anchor=(.5, -.33), fontsize=6, ncol=1)
     # c: knockout accuracy. Accuracy, not margin: blocking 'The' early shrinks margins on every item
     # (simple items too) but keeps agreement; blocking the subject sends agreement to chance.
-    ax = axes[2]
+    _knockout_panel(axes[2], k, 'c  Attention knockout')
+    axes[2].legend(loc='upper center', bbox_to_anchor=(.5, -.33), fontsize=6, ncol=1)
+    fig.tight_layout()
+    for ext in ['png', 'pdf']:
+        fig.savefig(out / 'figures' / f'fig_attention.{ext}')
+    plt.close(fig)
+    # Panel c alone, sized for the report.
+    fig, ax = plt.subplots(figsize=(3.4, 2.7))
+    _knockout_panel(ax, k, 'Attention knockout')
+    ax.legend(loc='upper center', bbox_to_anchor=(.45, -.27), fontsize=6)
+    fig.tight_layout()
+    for ext in ['png', 'pdf']:
+        fig.savefig(out / 'figures' / f'fig_attention_knockout.{ext}')
+    plt.close(fig)
+
+
+def _knockout_panel(ax, k, title):
     for name, key, style in [('last_single', 'subj', dict(color=BLUE, label='last → subject, layer L only')),
                              ('after_from', 'subj', dict(color=ORANGE, label='all later tokens → subject, layers L–12')),
                              ('after_from', 'det', dict(color=GRAY, label='all later tokens → "The", layers L–12'))]:
         d = k[(k.knockout == name) & (k.key == key)].sort_values('layer')
         ax.plot(d.layer, d.acc, **{**LINE, **style})
     ax.axhline(.5, color=MUTED, lw=.8, ls=(0, (3, 3)))
-    _layers(ax); ax.set(title='c  Attention knockout', ylabel='agreement accuracy', ylim=(.4, 1.02))
-    ax.legend(loc='upper center', bbox_to_anchor=(.5, -.33), fontsize=6, ncol=1)
-    fig.tight_layout()
-    for ext in ['png', 'pdf']:
-        fig.savefig(out / 'figures' / f'fig_attention.{ext}')
-    plt.close(fig)
+    _layers(ax); ax.set(title=title, ylabel='agreement accuracy', ylim=(.4, 1.02))
 
 
 @torch.no_grad()
