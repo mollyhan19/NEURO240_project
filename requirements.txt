@@ -1,0 +1,2 @@
+# Recorded dependencies for the intervention and mechanism analyses.
+-r results/interventions/requirements.txt

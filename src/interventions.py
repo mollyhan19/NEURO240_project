@@ -1,4 +1,4 @@
-"""Forward-pass erasure at the last prefix token.
+"""Forward-pass erasure at selected prefix tokens.
 
 Layer 0 = embeddings; layer L = raw output of block L - 1. Prefix-only
 forwards, right padding, train-fitted affine edits, same coordinates as erasure.py.
@@ -67,17 +67,20 @@ def fit_edit(X_train, y_train, method, direction=None, seed=0):
 
 
 @contextmanager
-def intervene(model, layer, edit):
-    """Edit only each row's last real token; remove both hooks even on failure.
+def intervene_many(model, layer, edits, positions):
+    """Apply position-specific maps simultaneously to the original block output.
 
-    Statistics are in forward-call order. Call only on BOS + prefix sequences,
-    never prefix + continuation or incremental generation.
+    positions(input_ids, attention_mask) returns {name: one index per row}.
+    Dictionary order sets overlap priority: a physical token is edited once,
+    using the first matching map. Statistics combine norms over unique tokens.
     """
     blocks = get_blocks(model)
     if not 0 <= layer <= len(blocks):
         raise ValueError(f"Layer must be in 0..{len(blocks)}")
+    if not edits:
+        raise ValueError("At least one edit is required")
     module = model.get_input_embeddings() if layer == 0 else blocks[layer - 1]
-    state = {"edit_l2": [], "relative_edit_l2": []}
+    state = {"edit_l2": [], "relative_edit_l2": [], "n_edited_tokens": []}
 
     def before(mod, args, kwargs):
         mask = kwargs.get("attention_mask")
@@ -85,24 +88,47 @@ def intervene(model, layer, edit):
             raise ValueError("A nonempty 2D attention mask is required")
         if torch.any(mask[:, 1:] > mask[:, :-1]):
             raise ValueError("Use right padding")
-        state["last"] = mask.sum(1).long() - 1
+        selected = positions(kwargs.get("input_ids"), mask)
+        if set(selected) != set(edits):
+            raise ValueError("Positions must match edit names")
+        state["positions"] = {}
+        for name in edits:
+            cols = torch.as_tensor(selected[name], device=mask.device)
+            if cols.shape != (len(mask),) or cols.dtype not in (torch.int32, torch.int64):
+                raise ValueError("Positions must be one integer index per row")
+            if torch.any(cols < 0) or torch.any(cols >= mask.sum(1)):
+                raise ValueError("Positions must select real tokens, excluding padding")
+            state["positions"][name] = cols.long()
 
     def hook(mod, args, out):
         h = out[0] if isinstance(out, tuple) else out
-        rows = torch.arange(h.shape[0], device=h.device)
-        cols = state["last"].to(h.device)
-        original = h[rows, cols]
-        erased = edit(original)
-        if erased.shape != original.shape or erased.dtype != h.dtype or erased.device != h.device:
-            raise ValueError("Edit changed shape, dtype or device")
-        if not torch.isfinite(erased).all():
-            raise ValueError("Nonfinite edited activation")
-        delta = (erased.float() - original.float()).norm(dim=1)
-        state["edit_l2"].extend(delta.detach().cpu().tolist())
-        state["relative_edit_l2"].extend((delta / original.float().norm(dim=1).clamp_min(1e-12)).detach().cpu().tolist())
-        h = h.clone()
-        h[rows, cols] = erased
-        return (h, *out[1:]) if isinstance(out, tuple) else h
+        result = h.clone()
+        used = torch.zeros(h.shape[:2], dtype=torch.bool, device=h.device)
+        delta2 = torch.zeros(len(h), device=h.device)
+        original2 = torch.zeros_like(delta2)
+        count = torch.zeros(len(h), dtype=torch.long, device=h.device)
+        all_rows = torch.arange(len(h), device=h.device)
+        for name, edit in edits.items():
+            cols = state["positions"][name].to(h.device)
+            active = ~used[all_rows, cols]
+            rows, cols = all_rows[active], cols[active]
+            if not len(rows):
+                continue
+            original = h[rows, cols]  # every map reads the unedited output
+            erased = edit(original)
+            if erased.shape != original.shape or erased.dtype != h.dtype or erased.device != h.device:
+                raise ValueError("Edit changed shape, dtype or device")
+            if not torch.isfinite(erased).all():
+                raise ValueError("Nonfinite edited activation")
+            delta2[rows] += (erased.float() - original.float()).square().sum(1)
+            original2[rows] += original.float().square().sum(1)
+            count[rows] += 1
+            result[rows, cols] = erased
+            used[rows, cols] = True
+        state["edit_l2"].extend(delta2.sqrt().detach().cpu().tolist())
+        state["relative_edit_l2"].extend((delta2.sqrt() / original2.sqrt().clamp_min(1e-12)).detach().cpu().tolist())
+        state["n_edited_tokens"].extend(count.detach().cpu().tolist())
+        return (result, *out[1:]) if isinstance(out, tuple) else result
 
     handles = []
     try:
@@ -112,6 +138,20 @@ def intervene(model, layer, edit):
     finally:
         for handle in reversed(handles):
             handle.remove()
+
+
+@contextmanager
+def intervene(model, layer, edit, positions=None):
+    """Edit one real token per row; default to the last prefix token.
+
+    Optional positions(input_ids, attention_mask) returns one integer index per
+    row. Calls must use BOS + prefix with right padding, without continuation.
+    The default preserves the original last-token interface.
+    """
+    def select(ids, mask):
+        return {"target": mask.sum(1).long() - 1 if positions is None else positions(ids, mask)}
+    with intervene_many(model, layer, {"target": edit}, select) as state:
+        yield state
 
 
 @torch.no_grad()
