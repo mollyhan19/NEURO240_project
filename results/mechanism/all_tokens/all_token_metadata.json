@@ -1,0 +1,68 @@
+{
+  "model": "EleutherAI/pythia-160m",
+  "revision": "50f5173d932e8e61f858120bcb800b97af589f46",
+  "layers": [
+    1,
+    4,
+    6,
+    7,
+    9,
+    12
+  ],
+  "cohort_counts": {
+    "train": 904,
+    "test": 223,
+    "val": 191
+  },
+  "excluded_counts": {
+    "train": 23,
+    "val": 1,
+    "test": 1
+  },
+  "test_conditions": {
+    "rc": 112,
+    "pp": 111
+  },
+  "strategy": "separate affine LEACE for each supported role frame and absolute token slot, including BOS",
+  "support_rule": "training-only: >=10 singular and >=10 plural examples in a frame; no pooled fallback",
+  "fit": "float64 statistics on unquantized float32 activations; online float32 MPS",
+  "nonlinear": "layer 6 only; MLP64, alpha=.01, max_iter=300, early stopping on internal training split, seeds 0-2; fixed hyperparameters",
+  "nonlinear_caution": "concat MLP has more input parameters; greater accuracy does not alone establish a joint-only code",
+  "seed": 0,
+  "random_seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "bootstrap": 2000,
+  "device": "mps:0",
+  "repository_commit": "c625120382f33b937b5982a753c877b084dd4ff5",
+  "packages": {
+    "torch": "2.15.0",
+    "transformers": "5.22.1",
+    "numpy": "2.5.4",
+    "pandas": "3.1.0",
+    "scikit-learn": "1.9.1",
+    "concept-erasure": "0.2.4"
+  },
+  "source_hashes": {
+    "src/run_all_tokens.py": "79c153ee6b017ac779a13d07759b950f30da0594ec80d29ddd14cbb01f4532b8",
+    "src/token_roles.py": "6131639e9f557cc9f2bd163a44701f67d73e7530d432b082435055a4d7635ca8",
+    "src/interventions.py": "bdc78b6a53f1f69bcc93bd27f3562eebdb235b50301717754679979ac5401c43",
+    "src/probing.py": "f05ccc64e0274c34d2eae2943ef8a353373dec6d76f529d26aa922cf8519650a",
+    "data/agreement_template.jsonl": "e6cd5cabb0eaea603b3f9b1fbde3f23130830e6fbba0dc34c59a010c1e61bc91",
+    "tests/test_all_tokens.py": "21d0ca0abeb50b677235125fc2493c4901afe7774ae40e0d37ae0499208d96c8"
+  },
+  "cache_manifest_hash": "29fdf9855c6e631a05a3736a17b9fc85ed1636794039f95457e782fd8d7405d3",
+  "status": "complete",
+  "tests_passed": 28,
+  "position_specific_validation": {
+    "default_balanced_accuracy": 0.5,
+    "n_slots_layers": 162,
+    "status": "PARTIAL",
+    "max_validation_calibrated_test_balanced_accuracy": 0.6428571428571428,
+    "qualification": "Default chance does not establish absence of linear readouts; calibrated thresholds expose residual information or numerical/optimization sensitivity."
+  }
+}

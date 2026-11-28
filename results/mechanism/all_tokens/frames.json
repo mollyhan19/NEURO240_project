@@ -1,0 +1,81 @@
+{
+  "f00": {
+    "frame": "pp/bos:0,subject_det:0,subject:0,prep_0:0,attractor_det:0,attractor:0",
+    "roles": [
+      "bos:0",
+      "subject_det:0",
+      "subject:0",
+      "prep_0:0",
+      "attractor_det:0",
+      "attractor:0"
+    ],
+    "counts": {
+      "train_0": 161,
+      "train_1": 161,
+      "val_0": 37,
+      "val_1": 35,
+      "test_0": 44,
+      "test_1": 35
+    }
+  },
+  "f01": {
+    "frame": "pp/bos:0,subject_det:0,subject:0,prep_0:0,attractor_det:0,attractor:0,attractor:1",
+    "roles": [
+      "bos:0",
+      "subject_det:0",
+      "subject:0",
+      "prep_0:0",
+      "attractor_det:0",
+      "attractor:0",
+      "attractor:1"
+    ],
+    "counts": {
+      "train_0": 14,
+      "train_1": 18,
+      "val_0": 3,
+      "val_1": 2,
+      "test_0": 2,
+      "test_1": 4
+    }
+  },
+  "f02": {
+    "frame": "pp/bos:0,subject_det:0,subject:0,prep_0:0,prep_1:0,attractor_det:0,attractor:0",
+    "roles": [
+      "bos:0",
+      "subject_det:0",
+      "subject:0",
+      "prep_0:0",
+      "prep_1:0",
+      "attractor_det:0",
+      "attractor:0"
+    ],
+    "counts": {
+      "train_0": 51,
+      "train_1": 43,
+      "val_0": 8,
+      "val_1": 10,
+      "test_0": 9,
+      "test_1": 17
+    }
+  },
+  "f03": {
+    "frame": "rc/bos:0,subject_det:0,subject:0,relative_marker:0,attractor_det:0,attractor:0,relative_verb:0",
+    "roles": [
+      "bos:0",
+      "subject_det:0",
+      "subject:0",
+      "relative_marker:0",
+      "attractor_det:0",
+      "attractor:0",
+      "relative_verb:0"
+    ],
+    "counts": {
+      "train_0": 232,
+      "train_1": 224,
+      "val_0": 48,
+      "val_1": 48,
+      "test_0": 56,
+      "test_1": 56
+    }
+  }
+}

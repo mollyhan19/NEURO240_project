@@ -1,0 +1,891 @@
+{
+  "saved_baseline": {
+    "max_abs_error": 0.0,
+    "tolerance": 0.005,
+    "passed": true
+  },
+  "f00_identity": {
+    "max_abs_error": 0.0,
+    "tolerance": 1e-05,
+    "passed": true
+  },
+  "f00_batching": {
+    "max_abs_error": 0.00079345703125,
+    "tolerance": 0.005,
+    "passed": true
+  },
+  "layer1_f00_online_math": {
+    "max_abs_error": 9.5367431640625e-07,
+    "tolerance": 0.002,
+    "passed": true
+  },
+  "layer1_f00_norm_seed0": {
+    "max_abs_error": 2.384185791015625e-07,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "layer1_f00_norm_seed1": {
+    "max_abs_error": 2.384185791015625e-07,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "layer1_f00_norm_seed2": {
+    "max_abs_error": 2.384185791015625e-07,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "layer1_f00_norm_seed3": {
+    "max_abs_error": 2.384185791015625e-07,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "layer1_f00_norm_seed4": {
+    "max_abs_error": 2.384185791015625e-07,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "layer1_f00_hooks_removed": {
+    "max_abs_error": 0.0,
+    "tolerance": 1e-05,
+    "passed": true
+  },
+  "f01_identity": {
+    "max_abs_error": 0.0,
+    "tolerance": 1e-05,
+    "passed": true
+  },
+  "f01_batching": {
+    "max_abs_error": 0.00091552734375,
+    "tolerance": 0.005,
+    "passed": true
+  },
+  "layer1_f01_online_math": {
+    "max_abs_error": 9.5367431640625e-07,
+    "tolerance": 0.002,
+    "passed": true
+  },
+  "layer1_f01_norm_seed0": {
+    "max_abs_error": 2.384185791015625e-07,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "layer1_f01_norm_seed1": {
+    "max_abs_error": 2.384185791015625e-07,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "layer1_f01_norm_seed2": {
+    "max_abs_error": 2.384185791015625e-07,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "layer1_f01_norm_seed3": {
+    "max_abs_error": 0.0,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "layer1_f01_norm_seed4": {
+    "max_abs_error": 2.384185791015625e-07,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "layer1_f01_hooks_removed": {
+    "max_abs_error": 0.0,
+    "tolerance": 1e-05,
+    "passed": true
+  },
+  "f02_identity": {
+    "max_abs_error": 0.0,
+    "tolerance": 1e-05,
+    "passed": true
+  },
+  "f02_batching": {
+    "max_abs_error": 0.00115966796875,
+    "tolerance": 0.005,
+    "passed": true
+  },
+  "layer1_f02_online_math": {
+    "max_abs_error": 4.76837158203125e-07,
+    "tolerance": 0.002,
+    "passed": true
+  },
+  "layer1_f02_norm_seed0": {
+    "max_abs_error": 1.1920928955078125e-07,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "layer1_f02_norm_seed1": {
+    "max_abs_error": 1.1920928955078125e-07,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "layer1_f02_norm_seed2": {
+    "max_abs_error": 2.384185791015625e-07,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "layer1_f02_norm_seed3": {
+    "max_abs_error": 2.384185791015625e-07,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "layer1_f02_norm_seed4": {
+    "max_abs_error": 2.384185791015625e-07,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "layer1_f02_hooks_removed": {
+    "max_abs_error": 0.0,
+    "tolerance": 1e-05,
+    "passed": true
+  },
+  "f03_identity": {
+    "max_abs_error": 0.0,
+    "tolerance": 1e-05,
+    "passed": true
+  },
+  "f03_batching": {
+    "max_abs_error": 0.00079345703125,
+    "tolerance": 0.005,
+    "passed": true
+  },
+  "layer1_f03_online_math": {
+    "max_abs_error": 4.76837158203125e-07,
+    "tolerance": 0.002,
+    "passed": true
+  },
+  "layer1_f03_norm_seed0": {
+    "max_abs_error": 2.384185791015625e-07,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "layer1_f03_norm_seed1": {
+    "max_abs_error": 2.384185791015625e-07,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "layer1_f03_norm_seed2": {
+    "max_abs_error": 2.384185791015625e-07,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "layer1_f03_norm_seed3": {
+    "max_abs_error": 2.384185791015625e-07,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "layer1_f03_norm_seed4": {
+    "max_abs_error": 2.384185791015625e-07,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "layer1_f03_hooks_removed": {
+    "max_abs_error": 0.0,
+    "tolerance": 1e-05,
+    "passed": true
+  },
+  "layer4_f00_online_math": {
+    "max_abs_error": 4.76837158203125e-07,
+    "tolerance": 0.002,
+    "passed": true
+  },
+  "layer4_f00_norm_seed0": {
+    "max_abs_error": 4.76837158203125e-07,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "layer4_f00_norm_seed1": {
+    "max_abs_error": 4.76837158203125e-07,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "layer4_f00_norm_seed2": {
+    "max_abs_error": 4.76837158203125e-07,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "layer4_f00_norm_seed3": {
+    "max_abs_error": 4.76837158203125e-07,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "layer4_f00_norm_seed4": {
+    "max_abs_error": 4.76837158203125e-07,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "layer4_f00_hooks_removed": {
+    "max_abs_error": 0.0,
+    "tolerance": 1e-05,
+    "passed": true
+  },
+  "layer4_f01_online_math": {
+    "max_abs_error": 4.76837158203125e-07,
+    "tolerance": 0.002,
+    "passed": true
+  },
+  "layer4_f01_norm_seed0": {
+    "max_abs_error": 4.76837158203125e-07,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "layer4_f01_norm_seed1": {
+    "max_abs_error": 2.384185791015625e-07,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "layer4_f01_norm_seed2": {
+    "max_abs_error": 4.76837158203125e-07,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "layer4_f01_norm_seed3": {
+    "max_abs_error": 4.76837158203125e-07,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "layer4_f01_norm_seed4": {
+    "max_abs_error": 4.76837158203125e-07,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "layer4_f01_hooks_removed": {
+    "max_abs_error": 0.0,
+    "tolerance": 1e-05,
+    "passed": true
+  },
+  "layer4_f02_online_math": {
+    "max_abs_error": 4.76837158203125e-07,
+    "tolerance": 0.002,
+    "passed": true
+  },
+  "layer4_f02_norm_seed0": {
+    "max_abs_error": 2.384185791015625e-07,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "layer4_f02_norm_seed1": {
+    "max_abs_error": 4.76837158203125e-07,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "layer4_f02_norm_seed2": {
+    "max_abs_error": 4.76837158203125e-07,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "layer4_f02_norm_seed3": {
+    "max_abs_error": 4.76837158203125e-07,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "layer4_f02_norm_seed4": {
+    "max_abs_error": 4.76837158203125e-07,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "layer4_f02_hooks_removed": {
+    "max_abs_error": 0.0,
+    "tolerance": 1e-05,
+    "passed": true
+  },
+  "layer4_f03_online_math": {
+    "max_abs_error": 4.76837158203125e-07,
+    "tolerance": 0.002,
+    "passed": true
+  },
+  "layer4_f03_norm_seed0": {
+    "max_abs_error": 2.384185791015625e-07,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "layer4_f03_norm_seed1": {
+    "max_abs_error": 4.76837158203125e-07,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "layer4_f03_norm_seed2": {
+    "max_abs_error": 4.76837158203125e-07,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "layer4_f03_norm_seed3": {
+    "max_abs_error": 4.76837158203125e-07,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "layer4_f03_norm_seed4": {
+    "max_abs_error": 2.384185791015625e-07,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "layer4_f03_hooks_removed": {
+    "max_abs_error": 0.0,
+    "tolerance": 1e-05,
+    "passed": true
+  },
+  "layer6_f00_online_math": {
+    "max_abs_error": 9.5367431640625e-07,
+    "tolerance": 0.002,
+    "passed": true
+  },
+  "layer6_f00_norm_seed0": {
+    "max_abs_error": 4.76837158203125e-07,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "layer6_f00_norm_seed1": {
+    "max_abs_error": 4.76837158203125e-07,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "layer6_f00_norm_seed2": {
+    "max_abs_error": 4.76837158203125e-07,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "layer6_f00_norm_seed3": {
+    "max_abs_error": 4.76837158203125e-07,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "layer6_f00_norm_seed4": {
+    "max_abs_error": 4.76837158203125e-07,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "layer6_f00_hooks_removed": {
+    "max_abs_error": 0.0,
+    "tolerance": 1e-05,
+    "passed": true
+  },
+  "layer6_f01_online_math": {
+    "max_abs_error": 4.76837158203125e-07,
+    "tolerance": 0.002,
+    "passed": true
+  },
+  "layer6_f01_norm_seed0": {
+    "max_abs_error": 0.0,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "layer6_f01_norm_seed1": {
+    "max_abs_error": 0.0,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "layer6_f01_norm_seed2": {
+    "max_abs_error": 4.76837158203125e-07,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "layer6_f01_norm_seed3": {
+    "max_abs_error": 2.384185791015625e-07,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "layer6_f01_norm_seed4": {
+    "max_abs_error": 0.0,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "layer6_f01_hooks_removed": {
+    "max_abs_error": 0.0,
+    "tolerance": 1e-05,
+    "passed": true
+  },
+  "layer6_f02_online_math": {
+    "max_abs_error": 9.5367431640625e-07,
+    "tolerance": 0.002,
+    "passed": true
+  },
+  "layer6_f02_norm_seed0": {
+    "max_abs_error": 4.76837158203125e-07,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "layer6_f02_norm_seed1": {
+    "max_abs_error": 4.76837158203125e-07,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "layer6_f02_norm_seed2": {
+    "max_abs_error": 4.76837158203125e-07,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "layer6_f02_norm_seed3": {
+    "max_abs_error": 4.76837158203125e-07,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "layer6_f02_norm_seed4": {
+    "max_abs_error": 4.76837158203125e-07,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "layer6_f02_hooks_removed": {
+    "max_abs_error": 0.0,
+    "tolerance": 1e-05,
+    "passed": true
+  },
+  "layer6_f03_online_math": {
+    "max_abs_error": 4.76837158203125e-07,
+    "tolerance": 0.002,
+    "passed": true
+  },
+  "layer6_f03_norm_seed0": {
+    "max_abs_error": 4.76837158203125e-07,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "layer6_f03_norm_seed1": {
+    "max_abs_error": 4.76837158203125e-07,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "layer6_f03_norm_seed2": {
+    "max_abs_error": 4.76837158203125e-07,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "layer6_f03_norm_seed3": {
+    "max_abs_error": 4.76837158203125e-07,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "layer6_f03_norm_seed4": {
+    "max_abs_error": 4.76837158203125e-07,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "layer6_f03_hooks_removed": {
+    "max_abs_error": 0.0,
+    "tolerance": 1e-05,
+    "passed": true
+  },
+  "layer7_f00_online_math": {
+    "max_abs_error": 9.5367431640625e-07,
+    "tolerance": 0.002,
+    "passed": true
+  },
+  "layer7_f00_norm_seed0": {
+    "max_abs_error": 4.76837158203125e-07,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "layer7_f00_norm_seed1": {
+    "max_abs_error": 4.76837158203125e-07,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "layer7_f00_norm_seed2": {
+    "max_abs_error": 4.76837158203125e-07,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "layer7_f00_norm_seed3": {
+    "max_abs_error": 4.76837158203125e-07,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "layer7_f00_norm_seed4": {
+    "max_abs_error": 4.76837158203125e-07,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "layer7_f00_hooks_removed": {
+    "max_abs_error": 0.0,
+    "tolerance": 1e-05,
+    "passed": true
+  },
+  "layer7_f01_online_math": {
+    "max_abs_error": 9.5367431640625e-07,
+    "tolerance": 0.002,
+    "passed": true
+  },
+  "layer7_f01_norm_seed0": {
+    "max_abs_error": 2.384185791015625e-07,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "layer7_f01_norm_seed1": {
+    "max_abs_error": 2.384185791015625e-07,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "layer7_f01_norm_seed2": {
+    "max_abs_error": 4.76837158203125e-07,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "layer7_f01_norm_seed3": {
+    "max_abs_error": 0.0,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "layer7_f01_norm_seed4": {
+    "max_abs_error": 4.76837158203125e-07,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "layer7_f01_hooks_removed": {
+    "max_abs_error": 0.0,
+    "tolerance": 1e-05,
+    "passed": true
+  },
+  "layer7_f02_online_math": {
+    "max_abs_error": 9.5367431640625e-07,
+    "tolerance": 0.002,
+    "passed": true
+  },
+  "layer7_f02_norm_seed0": {
+    "max_abs_error": 2.384185791015625e-07,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "layer7_f02_norm_seed1": {
+    "max_abs_error": 2.384185791015625e-07,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "layer7_f02_norm_seed2": {
+    "max_abs_error": 2.384185791015625e-07,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "layer7_f02_norm_seed3": {
+    "max_abs_error": 2.384185791015625e-07,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "layer7_f02_norm_seed4": {
+    "max_abs_error": 4.76837158203125e-07,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "layer7_f02_hooks_removed": {
+    "max_abs_error": 0.0,
+    "tolerance": 1e-05,
+    "passed": true
+  },
+  "layer7_f03_online_math": {
+    "max_abs_error": 9.5367431640625e-07,
+    "tolerance": 0.002,
+    "passed": true
+  },
+  "layer7_f03_norm_seed0": {
+    "max_abs_error": 4.76837158203125e-07,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "layer7_f03_norm_seed1": {
+    "max_abs_error": 4.76837158203125e-07,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "layer7_f03_norm_seed2": {
+    "max_abs_error": 4.76837158203125e-07,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "layer7_f03_norm_seed3": {
+    "max_abs_error": 4.76837158203125e-07,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "layer7_f03_norm_seed4": {
+    "max_abs_error": 4.76837158203125e-07,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "layer7_f03_hooks_removed": {
+    "max_abs_error": 0.0,
+    "tolerance": 1e-05,
+    "passed": true
+  },
+  "layer9_f00_online_math": {
+    "max_abs_error": 9.5367431640625e-07,
+    "tolerance": 0.002,
+    "passed": true
+  },
+  "layer9_f00_norm_seed0": {
+    "max_abs_error": 4.76837158203125e-07,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "layer9_f00_norm_seed1": {
+    "max_abs_error": 4.76837158203125e-07,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "layer9_f00_norm_seed2": {
+    "max_abs_error": 4.76837158203125e-07,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "layer9_f00_norm_seed3": {
+    "max_abs_error": 4.76837158203125e-07,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "layer9_f00_norm_seed4": {
+    "max_abs_error": 4.76837158203125e-07,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "layer9_f00_hooks_removed": {
+    "max_abs_error": 0.0,
+    "tolerance": 1e-05,
+    "passed": true
+  },
+  "layer9_f01_online_math": {
+    "max_abs_error": 9.5367431640625e-07,
+    "tolerance": 0.002,
+    "passed": true
+  },
+  "layer9_f01_norm_seed0": {
+    "max_abs_error": 4.76837158203125e-07,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "layer9_f01_norm_seed1": {
+    "max_abs_error": 4.76837158203125e-07,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "layer9_f01_norm_seed2": {
+    "max_abs_error": 0.0,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "layer9_f01_norm_seed3": {
+    "max_abs_error": 0.0,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "layer9_f01_norm_seed4": {
+    "max_abs_error": 2.384185791015625e-07,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "layer9_f01_hooks_removed": {
+    "max_abs_error": 0.0,
+    "tolerance": 1e-05,
+    "passed": true
+  },
+  "layer9_f02_online_math": {
+    "max_abs_error": 9.5367431640625e-07,
+    "tolerance": 0.002,
+    "passed": true
+  },
+  "layer9_f02_norm_seed0": {
+    "max_abs_error": 4.76837158203125e-07,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "layer9_f02_norm_seed1": {
+    "max_abs_error": 9.5367431640625e-07,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "layer9_f02_norm_seed2": {
+    "max_abs_error": 4.76837158203125e-07,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "layer9_f02_norm_seed3": {
+    "max_abs_error": 4.76837158203125e-07,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "layer9_f02_norm_seed4": {
+    "max_abs_error": 9.5367431640625e-07,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "layer9_f02_hooks_removed": {
+    "max_abs_error": 0.0,
+    "tolerance": 1e-05,
+    "passed": true
+  },
+  "layer9_f03_online_math": {
+    "max_abs_error": 1.9073486328125e-06,
+    "tolerance": 0.002,
+    "passed": true
+  },
+  "layer9_f03_norm_seed0": {
+    "max_abs_error": 4.76837158203125e-07,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "layer9_f03_norm_seed1": {
+    "max_abs_error": 4.76837158203125e-07,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "layer9_f03_norm_seed2": {
+    "max_abs_error": 4.76837158203125e-07,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "layer9_f03_norm_seed3": {
+    "max_abs_error": 4.76837158203125e-07,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "layer9_f03_norm_seed4": {
+    "max_abs_error": 4.76837158203125e-07,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "layer9_f03_hooks_removed": {
+    "max_abs_error": 0.0,
+    "tolerance": 1e-05,
+    "passed": true
+  },
+  "layer12_f00_online_math": {
+    "max_abs_error": 9.5367431640625e-07,
+    "tolerance": 0.002,
+    "passed": true
+  },
+  "layer12_f00_norm_seed0": {
+    "max_abs_error": 1.9073486328125e-06,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "layer12_f00_norm_seed1": {
+    "max_abs_error": 9.5367431640625e-07,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "layer12_f00_norm_seed2": {
+    "max_abs_error": 1.9073486328125e-06,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "layer12_f00_norm_seed3": {
+    "max_abs_error": 1.9073486328125e-06,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "layer12_f00_norm_seed4": {
+    "max_abs_error": 9.5367431640625e-07,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "layer12_f00_hooks_removed": {
+    "max_abs_error": 0.0,
+    "tolerance": 1e-05,
+    "passed": true
+  },
+  "layer12_f01_online_math": {
+    "max_abs_error": 9.5367431640625e-07,
+    "tolerance": 0.002,
+    "passed": true
+  },
+  "layer12_f01_norm_seed0": {
+    "max_abs_error": 9.5367431640625e-07,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "layer12_f01_norm_seed1": {
+    "max_abs_error": 1.9073486328125e-06,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "layer12_f01_norm_seed2": {
+    "max_abs_error": 0.0,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "layer12_f01_norm_seed3": {
+    "max_abs_error": 9.5367431640625e-07,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "layer12_f01_norm_seed4": {
+    "max_abs_error": 9.5367431640625e-07,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "layer12_f01_hooks_removed": {
+    "max_abs_error": 0.0,
+    "tolerance": 1e-05,
+    "passed": true
+  },
+  "layer12_f02_online_math": {
+    "max_abs_error": 9.5367431640625e-07,
+    "tolerance": 0.002,
+    "passed": true
+  },
+  "layer12_f02_norm_seed0": {
+    "max_abs_error": 9.5367431640625e-07,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "layer12_f02_norm_seed1": {
+    "max_abs_error": 1.9073486328125e-06,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "layer12_f02_norm_seed2": {
+    "max_abs_error": 1.9073486328125e-06,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "layer12_f02_norm_seed3": {
+    "max_abs_error": 9.5367431640625e-07,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "layer12_f02_norm_seed4": {
+    "max_abs_error": 1.9073486328125e-06,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "layer12_f02_hooks_removed": {
+    "max_abs_error": 0.0,
+    "tolerance": 1e-05,
+    "passed": true
+  },
+  "layer12_f03_online_math": {
+    "max_abs_error": 4.76837158203125e-07,
+    "tolerance": 0.002,
+    "passed": true
+  },
+  "layer12_f03_norm_seed0": {
+    "max_abs_error": 1.9073486328125e-06,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "layer12_f03_norm_seed1": {
+    "max_abs_error": 1.9073486328125e-06,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "layer12_f03_norm_seed2": {
+    "max_abs_error": 9.5367431640625e-07,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "layer12_f03_norm_seed3": {
+    "max_abs_error": 1.9073486328125e-06,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "layer12_f03_norm_seed4": {
+    "max_abs_error": 1.9073486328125e-06,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "layer12_f03_hooks_removed": {
+    "max_abs_error": 0.0,
+    "tolerance": 1e-05,
+    "passed": true
+  },
+  "per_item_alignment": {
+    "n_rows": 9366,
+    "passed": true
+  }
+}
