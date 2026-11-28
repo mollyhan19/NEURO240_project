@@ -1,6 +1,8 @@
 # Plan: midterm → interim report
 
-Last updated: 2026-11-27. Interim report due **Monday 2026-11-30 (night)**.
+Last updated: 2026-11-28. Interim report due **Monday 2026-11-30 (night)**.
+
+**Status:** Track A (Person A) is complete — results and notes in `results/followups/` ([NOTES.md](../results/followups/NOTES.md)). Track B has not started; see [Notes for Person B](#notes-for-person-b). Report draft with Track B placeholders: [interim_report.txt](interim_report.txt).
 
 ## Scope
 
@@ -10,6 +12,8 @@ Last updated: 2026-11-27. Interim report due **Monday 2026-11-30 (night)**.
 ### Working hypothesis
 
 Subject number is present at the subject token from layer 0. Attention moves it to the last token around layers 5–7. Before that, the last-token signal is not on the pathway the model uses; after it, later layers can recover number by re-reading the subject token, which was not edited. Each experiment below tests part of this.
+
+**Refined by Track A (2026-11-28):** number is copied out of the subject in layers 4–7 (blocking all later tokens from attending to the subject from layer ≤ 3 → chance; from layer 7 → 97%; from layer 8 → no effect). It reaches the last token mostly via the intermediate words, not direct last→subject attention. After last-token erasure at any layer, number re-appears at the last token (99% at layer 7 even with every earlier layer erased). Open: is the re-appearing number re-imported from other tokens (E2 test) or rebuilt from nonlinear residue?
 
 ## Status of the original plan
 
@@ -79,14 +83,14 @@ Two independent tracks, split by **which token is edited**. Neither track uses t
 - **Person A — last-token track.** Everything that uses the existing last-token intervention code unchanged, plus attention analysis and the explanatory figures.
 - **Person B — other-token track.** Everything that needs new intervention code (other positions, patching).
 
-### Person A: last-token track
+### Person A: last-token track — ✅ done 2026-11-28
 
 | Order | Task | Notes |
 |---|---|---|
 | 1 | B1 error direction | No model run; start here |
 | 2 | B5 layer 0, B3 norm-matched random control | Reuse `src/run_interventions.py` |
 | 3 | B4 downstream re-probing after every erasure layer | Recovery heatmap |
-| 4 | E3 erase at layer L and every later layer | Nest one `intervene` per layer with saved erasers |
+| 4 | E3 erase over a window of layers | Nest one `intervene` per layer, erasers refitted in sequence |
 | 5 | E5 attention: weights to subject vs. attractor; last→subject knockout | Own hooks on attention; does not touch `intervene` |
 | 6 | B2 collateral damage (KL, both verb log-probs) | Can drop to next steps if short on time |
 | 7 | F1–F3 figures | Example sentences, method schematic, token diagram |
@@ -110,7 +114,44 @@ Two independent tracks, split by **which token is edited**. Neither track uses t
 
 1. Read each other's `NOTES.md`; agree on the story (does the evidence support the working hypothesis?).
 2. F4 main figure combining both tracks (decodability vs. causal effect, B4 recovery, E4 patching).
-3. Write §2–§5; submit.
+3. Fill the three `[TRACK B: ...]` placeholders in `docs/interim_report.txt` (E1, E2, E4; 2–3 sentences each), revise the "Working picture" paragraph, submit.
+
+## Notes for Person B
+
+Everything below is optional reference; Track B's design is still Person B's call.
+
+### Track A results that set predictions for Track B
+
+Details and numbers: `results/followups/NOTES.md`.
+
+| Track B experiment | What Track A suggests |
+|---|---|
+| E1 subject erasure | Number leaves the subject in layers 4–7 (E5), so subject erasure should break agreement at early layers and stop mattering from about layer 8. |
+| E2 multi-token erasure | After layer ~4 number is also in the intermediate words, so `subj+last` may still be recovered at layers 4–6; `all` tokens may be needed. Compare recovery with `downstream_reprobe_all.csv` (B4) and `window_recovery.csv` (E3). |
+| E4 patching | Subject patch should flip the verb at early layers and fade over layers 4–7; last-token patch should take over around layer 7. |
+
+### Reusable code (`src/run_followups.py`, `src/setup_figure.py`)
+
+| What | Where | Useful for |
+|---|---|---|
+| `token_spans(tok, df)` | per item: subject, attractor, determiner and last-token indices into BOS + prefix | I1 position sets, E4 |
+| `AttentionKnockout` / `score_knockout` | hooks with per-batch, per-item positions (state set before each forward) | pattern for I1 position-set editing |
+| `NormMatched`, `data_direction` | LEACE-size-matched random controls, any position | controls for E1/E2 |
+| `windows()` | nesting several `intervene` contexts with `ExitStack`; refitting erasers on already-edited activations | E2 multi-layer variants |
+| `last_logprobs`, `collateral_stats` | full next-token distribution and KL | collateral checks |
+| `bootstrap` (from `src/run_interventions.py`) | lemma-clustered intervals | all effects |
+| `ROWS` in `src/setup_figure.py` | Track B rows of the token diagram (Fig. 1b) | update if E1/E2/E4 design changes, then `python -m src.setup_figure` |
+
+Plot conventions: `STYLE`, `LINE`, `_layers` from `src/plots.py`.
+
+### Pitfalls found in Track A
+
+- **Simple items:** the subject *is* the last token ("The dog"), so `subj` and `subj+last` edits are identical there, and "attention to the subject from later tokens" is empty. Report pp/rc separately or note it.
+- **pp items:** the last token is the attractor noun ("…next to the *rivers*"); rc items end in the embedded verb.
+- **Multi-token subjects:** 17/1,427 subjects are 2 tokens; the `subj` cache holds the last subject token only.
+- **Baseline check:** with the pinned revision `50f5173…`, re-scored baselines differ from `results/interventions/baseline_scores.csv` by up to ~0.002 logits on MPS; a 0.001 tolerance fails, 0.005 is safe.
+- **Effect vs. accuracy:** disruptive controls can shrink margins on every item while keeping agreement (E5's "The" knockout). Report accuracy alongside the margin effect.
+- **Minimal pairs (I3):** one subject pair differs in token length (*goose/geese*); align positions by role (`token_spans`), not by index.
 
 **Must have for the interim report:** B1, B4, E1, E2a, E3, E4, F1–F3. Anything else unfinished goes under next steps.
 
