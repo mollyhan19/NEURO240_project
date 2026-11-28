@@ -2,7 +2,7 @@
 
 Last updated: 2026-11-28. Interim report due **Monday 2026-11-30 (night)**.
 
-**Status:** Track A (Person A) is complete — results and notes in `results/followups/` ([NOTES.md](../results/followups/NOTES.md)). Track B has not started; see [Notes for Person B](#notes-for-person-b). Report draft with Track B placeholders: [interim_report.txt](interim_report.txt).
+**Status:** Track A (Person A) is complete — results and notes in `results/followups/` ([NOTES.md](../results/followups/NOTES.md)). Track B has not started; see [Notes for Person B](#notes-for-person-b).
 
 ## Scope
 
