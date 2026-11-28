@@ -1,0 +1,16 @@
+{
+  "model": "EleutherAI/pythia-160m",
+  "revision": "50f5173d932e8e61f858120bcb800b97af589f46",
+  "baseline_max_abs_diff": 0.0018310546875,
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "device": "mps:0",
+  "started": "2026-11-27 22:53",
+  "runtime_seconds": 76.89478725008667,
+  "status": "complete"
+}

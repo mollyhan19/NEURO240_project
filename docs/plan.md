@@ -49,7 +49,7 @@ Already done: accuracy and logit margin per layer/method, matched baselines, lem
 |---|---|---|---|
 | E1 | LEACE at the **subject token only**, layers 0–12 (eraser from existing `subj` caches) | Was the erased signal on the pathway at all? | Large effect from early subject erasure, where last-token erasure did nothing |
 | E2 | LEACE at **multiple tokens at once**: (a) `subj+last` with existing erasers; (b) `subj→last` / `all` with per-position erasers | What happens when you modify multiple tokens? | Early-layer effects appear; downstream recovery (B4) disappears |
-| E3 | LEACE at the last token **at layer L and every later layer** | Do later layers recover number? | If behavior still survives, number is re-read from earlier tokens rather than rebuilt at the last token |
+| E3 | LEACE at the last token **at every layer of a window [L, M]**, erasers refitted in sequence (windows ending at 12 are dominated by the layer-12 readout, so all windows are measured) | Do later layers recover number? | Erasing all of layers 1–6 still leaves behavior intact; number re-appears at the last token despite every earlier layer being erased, i.e. it is re-read from earlier tokens |
 | E4 | **Activation patching** plural → singular at `subj` / `last`, per layer; heatmap of verb-preference flip | Which pathway does the model use? | Effect moves from subject to last token around layers 5–7 |
 | E5 | **Attention:** last→subject attention knockout per layer; attention weights to subject vs. attractor | Do later layers attend to other tokens? | Mid-layer knockout hurts agreement; attention to the attractor explains attractor-agreeing errors (with B1) |
 

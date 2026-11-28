@@ -1,0 +1,6 @@
+{
+  "model": "EleutherAI/pythia-160m",
+  "revision": "50f5173d932e8e61f858120bcb800b97af589f46",
+  "attn_implementation": "eager",
+  "eager_vs_saved_baseline_max_abs_diff": 0.00140380859375
+}
