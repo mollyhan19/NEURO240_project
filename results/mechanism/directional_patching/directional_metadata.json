@@ -1,0 +1,54 @@
+{
+  "model": "EleutherAI/pythia-160m",
+  "revision": "50f5173d932e8e61f858120bcb800b97af589f46",
+  "layers": [
+    1,
+    4,
+    6,
+    7,
+    9,
+    12
+  ],
+  "seed": 0,
+  "random_seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "device": "mps:0",
+  "dtype": "float32",
+  "batch_size": 64,
+  "n_recipients": 448,
+  "n_cases": 1792,
+  "direction": "Original exported logistic coefficients in raw activation coordinates; normalized Euclidean projection; no scaler online",
+  "probe_patch": "recipient + ((donor - recipient) dot u) u",
+  "complement_patch": "recipient + (donor - recipient) - ((donor - recipient) dot u) u",
+  "random": "Random unit vector; per-item probe edit norm; sign from donor-recipient projection on random vector; opposite-number donors only",
+  "baseline": "Matched saved full-patching cohort; 448 PP/RC recipients, 443 baseline correct",
+  "bootstrap": "2000 recipient noun clusters; donor crossed dependence not fully captured",
+  "repository_commit": "c625120382f33b937b5982a753c877b084dd4ff5",
+  "packages": {
+    "torch": "2.15.0",
+    "transformers": "5.22.1",
+    "numpy": "2.5.4",
+    "pandas": "3.1.0"
+  },
+  "source_hashes": {
+    "src/run_directional_patching.py": "7ce671ea4d8a328eec4ff2b2a94c937e9bbbf81c6839bd6a01668662e260013f",
+    "src/mechanisms.py": "5f0a6a0e7cb1d64aa2a0a01d682bf529aa3dd353c3ebf8c87a9644a0ee0691af",
+    "src/patching.py": "033982288c06e13f1b57dcd09ae627bda3252bb1f32b1fa01f9c26b3d25035dc",
+    "src/run_patching.py": "ed15ef09a4eccfaba264e9381628035f60782e36c989c15e09b532aab6882c2a",
+    "src/interventions.py": "bdc78b6a53f1f69bcc93bd27f3562eebdb235b50301717754679979ac5401c43",
+    "results/probe_directions_pythia-160m.npz": "26797f878abd046f0a835b1984427cad15b1159e94cdc7f7bfd1ceecdefe4cae",
+    "data/agreement_template.jsonl": "e6cd5cabb0eaea603b3f9b1fbde3f23130830e6fbba0dc34c59a010c1e61bc91"
+  },
+  "input_hashes": {
+    "results/mechanism/patching/patch_cases.csv": "d4590cbff1ba7a8c20e3b8b545413169fd68fe96f74e7dd012a562c24a6da880",
+    "results/mechanism/patching/prefix_pool.csv": "39100546f5dccfefbd60ae2ed1e5ed330cf9036cc6d2f3ecc9a19fdff2614212",
+    "results/mechanism/patching/baseline_scores.csv": "fe4145f86030f85c8d7f9eff584fc8583968d9a72445c9af3c61122b4dee2caa",
+    "results/mechanism/patching/patch_item_scores.csv": "2e88816386d5c650bf4817b956c3420356c38aeedfe934296a7d824e4b270ad6"
+  },
+  "status": "complete"
+}
