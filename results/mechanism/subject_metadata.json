@@ -1,0 +1,100 @@
+{
+  "model": "EleutherAI/pythia-160m",
+  "revision": "50f5173d932e8e61f858120bcb800b97af589f46",
+  "repository_commit": "c625120382f33b937b5982a753c877b084dd4ff5",
+  "device": "mps:0",
+  "dtype": "torch.float32",
+  "python": "3.12.14",
+  "seed": 0,
+  "random_seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "batch_size": 64,
+  "packages": {
+    "torch": "2.15.0",
+    "transformers": "5.22.1",
+    "numpy": "2.5.4",
+    "pandas": "3.1.0",
+    "scikit-learn": "1.9.1",
+    "concept-erasure": "0.2.4"
+  },
+  "split_counts": {
+    "train": 985,
+    "test": 238,
+    "val": 204
+  },
+  "split_lemma_counts": {
+    "train": 29,
+    "val": 6,
+    "test": 7
+  },
+  "subject_position": "last subject subtoken; BOS included; right padding",
+  "multi_subtoken_subjects": 17,
+  "cache_created": [
+    "layer00_subj.npy",
+    "layer01_subj.npy",
+    "layer02_subj.npy",
+    "layer03_subj.npy",
+    "layer04_subj.npy",
+    "layer05_subj.npy",
+    "layer06_subj.npy",
+    "layer07_subj.npy",
+    "layer08_subj.npy",
+    "layer09_subj.npy",
+    "layer10_subj.npy",
+    "layer11_subj.npy",
+    "layer12_subj.npy"
+  ],
+  "source_hashes": {
+    "src/run_subject.py": "2b0493be1717f89157b8cbe5d9caab4c0649a7a71e05e2aeb9de2cbc84c91792",
+    "src/interventions.py": "febe01f265e90d1665b7efe1bab66b8cf5d502830b21d037ed237d3de527d240",
+    "src/activations.py": "1226fd0fd53304b39b4979ea59f5fc124fd28a47c361a2b837ab5f6e0e345cec",
+    "data/agreement_template.jsonl": "e6cd5cabb0eaea603b3f9b1fbde3f23130830e6fbba0dc34c59a010c1e61bc91",
+    "results/interventions/baseline_scores.csv": "9a464c76686ebcb69863d7ec27ced6f7d4f8d68e6b13aaf0b677284c9da8d23e",
+    "src/run_followups.py": "466d4973d7a3f919ce265a75b219d8bda88b33c1545b2c9a70ab09962d9ff588",
+    "src/probing.py": "f05ccc64e0274c34d2eae2943ef8a353373dec6d76f529d26aa922cf8519650a",
+    "src/scoring.py": "9f71623caa60e0fe63055bf944c977c225ada518f049f01081f7fec7bfd7be6d",
+    "tests/test_subject.py": "c8787620594b0a24555510e3febe3c97c78cbbfd0a37b2cf86fc116d1a3e494b"
+  },
+  "cache_hashes": {
+    "layer00_subj.npy": "f946f7da0cf6aab50aef03c7dc511f84d401b11ec27819749374a93b9d73ac89",
+    "layer00_last.npy": "928dcfa34420b91201471d03f501360cf00bb1e147990456aac346799674c741",
+    "layer01_subj.npy": "fd3021b945315d4cd66da655da8dfed349355368c7323023bfd12188a6e0fc71",
+    "layer01_last.npy": "223d02dc9a68a663be3690dd2cbca93affad794d74c185e8c35ac2df7ae1e926",
+    "layer02_subj.npy": "9cc023d22846bb00b04bc86e483c2bf995364eb0b41fc9d4b2300c4b866a9cd8",
+    "layer02_last.npy": "f5cfc41b5b4f948443a91e57016e302a225e21ecf2c0cd5c0acef3280bbdab64",
+    "layer03_subj.npy": "76ce05a4b1ea8c78e7d11595b841df1e8eab339259b52cb8e36851c27d74c444",
+    "layer03_last.npy": "2d71d7acb9aa36ca270b719b4ff84b7e17dcd3f6b1fdc8dfc2bc1744cba293e1",
+    "layer04_subj.npy": "5995882e7b9bc99dd2a8e4d77dd527f44cfc34690bc9f67eff000d069598d1fd",
+    "layer04_last.npy": "2966f7431720e2892cdd2961d1db25e38f869d78feb768a50010a4fd67758f9f",
+    "layer05_subj.npy": "c70074aa3766579e5e03f131ddf12bcb2d8af401079d3289225e5d711de12671",
+    "layer05_last.npy": "1e9ed32b64f5fa1b600a91975eb3905328af94f364075adae426e3d90b172662",
+    "layer06_subj.npy": "8bfc00bc951528acb75ed267f0e266cb308d3cd58fbac9dc670dae55bea9ee96",
+    "layer06_last.npy": "d37bdb11fcfabc42c27a6c3a516837b59d5fbfbbdedfd465c8f790c9400c9647",
+    "layer07_subj.npy": "6a95d3dd4cbdcf86ddb49f71ae7b4569c42bf56dcb1f73912a870030f856885c",
+    "layer07_last.npy": "10e23822049884a398141d232fec9d7e4ae802eb3277991877bff130c189679b",
+    "layer08_subj.npy": "a2611a33d175e535a44da6f2d64d51ab4e8c5c8bd9ab5587a1919a6d5315c9ac",
+    "layer08_last.npy": "83d0aa027b36453bfd1eca8c14bcbbbbf0cb0da0684c7bd23f7ba362322b4485",
+    "layer09_subj.npy": "6d9072a9b1733bfdeb375ce78298db6d0fc4487a473c5e953a456339914d1506",
+    "layer09_last.npy": "78d0dcd1a170c9ba479814eb4f664d3c57fb23531556046d413c99990122ad9c",
+    "layer10_subj.npy": "71f6cba0c18d1a12abf9cae169e7e3f4cc2cdc6dadb947d5f2251abe145086d5",
+    "layer10_last.npy": "25295f81436949575125e58185fec231073780c67036006d3cd8a7d666609e41",
+    "layer11_subj.npy": "ab262f715b1b71e0c9c14eec84bc678871c02010855ddbf871a1ef3d6f0084e3",
+    "layer11_last.npy": "e6b9c067f576327d41bd80e920d138fda8ffdd13950c78c57861909f5a25ec1a",
+    "layer12_subj.npy": "65f472071021002a973e8a5c0999932a808b77e577511638c54dbf325e44b9cd",
+    "layer12_last.npy": "3ff44d3ebf9a3136fc3c6cfcc380f32f960a83856a8945a15a31b88841af7877",
+    "item_ids.npy": "2075e4b6cee151e5995e2969001b78415ffbf7949b298f48dac53063ea092bdf"
+  },
+  "bootstrap": "2000 paired noun-lemma cluster resamples; seven test lemmas; descriptive intervals",
+  "status": "complete",
+  "fit_precision": "float64 statistics on float16-derived caches; float32 online application on MPS",
+  "checks": {
+    "lightweight_tests_passed": 20,
+    "per_item_rows": 21658,
+    "matched_norm_max_abs_error": 9.5367431640625e-07
+  }
+}

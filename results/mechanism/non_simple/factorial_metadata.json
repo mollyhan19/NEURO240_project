@@ -1,0 +1,12 @@
+{
+  "input_hash": "5ca246aa77d7f918ad5ca6f7ebd2a016241ad3fde55c4faaa35884a5d22ec158",
+  "source_hash": "6155127b0e4691b2f7cd689b58fb6d8d8ca7dd558cb54a46f08e7c5ec84c6e96",
+  "formula": "M_subject + M_last - M_baseline - M_joint",
+  "units": "logits",
+  "bootstrap": 10000,
+  "seed": 0,
+  "resampling": "paired noun-lemma clusters; item-weighted mean; pointwise percentile 95% intervals; no multiplicity adjustment",
+  "n_items_per_layer": 224,
+  "n_lemmas": 7,
+  "model_forward_passes": 0
+}

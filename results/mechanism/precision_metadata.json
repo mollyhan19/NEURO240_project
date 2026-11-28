@@ -1,0 +1,7 @@
+{
+  "revision": "50f5173d932e8e61f858120bcb800b97af589f46",
+  "seed": 0,
+  "fit": "float64 LEACE statistics on unquantized float32 training activations only",
+  "source_hash": "2b0493be1717f89157b8cbe5d9caab4c0649a7a71e05e2aeb9de2cbc84c91792",
+  "status": "complete"
+}

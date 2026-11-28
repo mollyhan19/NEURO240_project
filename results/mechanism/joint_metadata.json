@@ -1,0 +1,49 @@
+{
+  "model": "EleutherAI/pythia-160m",
+  "revision": "50f5173d932e8e61f858120bcb800b97af589f46",
+  "repository_commit": "c625120382f33b937b5982a753c877b084dd4ff5",
+  "device": "mps:0",
+  "dtype": "float32",
+  "fit": "float64 LEACE statistics on unquantized float32 training activations",
+  "seed": 0,
+  "random_seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "batch_size": 64,
+  "python": "3.12.14",
+  "packages": {
+    "torch": "2.15.0",
+    "transformers": "5.22.1",
+    "numpy": "2.5.4",
+    "pandas": "3.1.0",
+    "scikit-learn": "1.9.1",
+    "concept-erasure": "0.2.4"
+  },
+  "overlap_policy": "subject map takes priority; each simple-item physical token edited once",
+  "source_hashes": {
+    "src/run_joint.py": "2741d8b510e1bfbad63b8eaa9484c915866c019f22ed3128344de8895773c016",
+    "src/interventions.py": "bdc78b6a53f1f69bcc93bd27f3562eebdb235b50301717754679979ac5401c43",
+    "src/run_subject.py": "2b0493be1717f89157b8cbe5d9caab4c0649a7a71e05e2aeb9de2cbc84c91792",
+    "src/run_followups.py": "466d4973d7a3f919ce265a75b219d8bda88b33c1545b2c9a70ab09962d9ff588",
+    "src/probing.py": "f05ccc64e0274c34d2eae2943ef8a353373dec6d76f529d26aa922cf8519650a",
+    "src/activations.py": "1226fd0fd53304b39b4979ea59f5fc124fd28a47c361a2b837ab5f6e0e345cec",
+    "data/agreement_template.jsonl": "e6cd5cabb0eaea603b3f9b1fbde3f23130830e6fbba0dc34c59a010c1e61bc91"
+  },
+  "n_test": 238,
+  "test_conditions": {
+    "pp": 112,
+    "rc": 112,
+    "simple": 14
+  },
+  "split_counts": {
+    "train": 985,
+    "test": 238,
+    "val": 204
+  },
+  "status": "complete",
+  "tests_passed": 24
+}

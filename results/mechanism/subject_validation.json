@@ -1,0 +1,107 @@
+{
+  "last_cache_layer00": {
+    "max_abs_error": 0.0,
+    "tolerance": 0.02,
+    "passed": true
+  },
+  "last_cache_layer01": {
+    "max_abs_error": 0.0,
+    "tolerance": 0.02,
+    "passed": true
+  },
+  "last_cache_layer02": {
+    "max_abs_error": 0.0,
+    "tolerance": 0.02,
+    "passed": true
+  },
+  "last_cache_layer03": {
+    "max_abs_error": 0.0,
+    "tolerance": 0.02,
+    "passed": true
+  },
+  "last_cache_layer04": {
+    "max_abs_error": 0.0,
+    "tolerance": 0.02,
+    "passed": true
+  },
+  "last_cache_layer05": {
+    "max_abs_error": 0.0,
+    "tolerance": 0.02,
+    "passed": true
+  },
+  "last_cache_layer06": {
+    "max_abs_error": 0.0,
+    "tolerance": 0.02,
+    "passed": true
+  },
+  "last_cache_layer07": {
+    "max_abs_error": 0.0,
+    "tolerance": 0.02,
+    "passed": true
+  },
+  "last_cache_layer08": {
+    "max_abs_error": 0.0,
+    "tolerance": 0.02,
+    "passed": true
+  },
+  "last_cache_layer09": {
+    "max_abs_error": 0.0,
+    "tolerance": 0.02,
+    "passed": true
+  },
+  "last_cache_layer10": {
+    "max_abs_error": 0.0,
+    "tolerance": 0.02,
+    "passed": true
+  },
+  "last_cache_layer11": {
+    "max_abs_error": 0.0,
+    "tolerance": 0.02,
+    "passed": true
+  },
+  "last_cache_layer12": {
+    "max_abs_error": 0.0,
+    "tolerance": 0.02,
+    "passed": true
+  },
+  "saved_baseline": {
+    "max_abs_error": 0.0,
+    "tolerance": 0.005,
+    "passed": true
+  },
+  "identity_layer0": {
+    "max_abs_error": 0.0,
+    "tolerance": 1e-05,
+    "passed": true
+  },
+  "identity_layer7": {
+    "max_abs_error": 0.0,
+    "tolerance": 1e-05,
+    "passed": true
+  },
+  "identity_layer12": {
+    "max_abs_error": 0.0,
+    "tolerance": 1e-05,
+    "passed": true
+  },
+  "online_math_layer7": {
+    "max_abs_error": 2.384185791015625e-07,
+    "tolerance": 0.002,
+    "passed": true
+  },
+  "earlier_layers_unchanged": {
+    "max_abs_error": 0.0,
+    "tolerance": 1e-05,
+    "passed": true
+  },
+  "subject_batching": {
+    "max_abs_error": 0.0010986328125,
+    "tolerance": 0.005,
+    "passed": true
+  },
+  "hooks_removed": {
+    "max_abs_error": 0.0,
+    "tolerance": 1e-05,
+    "passed": true
+  }
+}

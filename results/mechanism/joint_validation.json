@@ -1,0 +1,436 @@
+{
+  "baseline": {
+    "max_abs_error": 0.0,
+    "tolerance": 0.005,
+    "passed": true
+  },
+  "joint_identity": {
+    "max_abs_error": 0.0,
+    "tolerance": 1e-05,
+    "passed": true
+  },
+  "joint_online_math_subj": {
+    "max_abs_error": 1.1920928955078125e-07,
+    "tolerance": 0.002,
+    "passed": true
+  },
+  "joint_earlier_layers_subj": {
+    "max_abs_error": 0.0,
+    "tolerance": 1e-05,
+    "passed": true
+  },
+  "joint_online_math_last": {
+    "max_abs_error": 1.1920928955078125e-07,
+    "tolerance": 0.002,
+    "passed": true
+  },
+  "joint_earlier_layers_last": {
+    "max_abs_error": 0.0,
+    "tolerance": 1e-05,
+    "passed": true
+  },
+  "joint_batching": {
+    "max_abs_error": 0.00091552734375,
+    "tolerance": 0.005,
+    "passed": true
+  },
+  "hooks_removed": {
+    "max_abs_error": 0.0,
+    "tolerance": 1e-05,
+    "passed": true
+  },
+  "overlap_single_edit_layer0": {
+    "max_abs_error": 0.0,
+    "tolerance": 1e-05,
+    "passed": true
+  },
+  "joint_norm_layer0_seed0": {
+    "max_abs_error": 1.4901161193847656e-08,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "joint_norm_layer0_seed1": {
+    "max_abs_error": 1.4901161193847656e-08,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "joint_norm_layer0_seed2": {
+    "max_abs_error": 1.4901161193847656e-08,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "joint_norm_layer0_seed3": {
+    "max_abs_error": 1.4901161193847656e-08,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "joint_norm_layer0_seed4": {
+    "max_abs_error": 1.4901161193847656e-08,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "overlap_single_edit_layer1": {
+    "max_abs_error": 0.0,
+    "tolerance": 1e-05,
+    "passed": true
+  },
+  "joint_norm_layer1_seed0": {
+    "max_abs_error": 1.1920928955078125e-07,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "joint_norm_layer1_seed1": {
+    "max_abs_error": 2.384185791015625e-07,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "joint_norm_layer1_seed2": {
+    "max_abs_error": 2.384185791015625e-07,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "joint_norm_layer1_seed3": {
+    "max_abs_error": 1.1920928955078125e-07,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "joint_norm_layer1_seed4": {
+    "max_abs_error": 1.1920928955078125e-07,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "overlap_single_edit_layer2": {
+    "max_abs_error": 0.0,
+    "tolerance": 1e-05,
+    "passed": true
+  },
+  "joint_norm_layer2_seed0": {
+    "max_abs_error": 2.384185791015625e-07,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "joint_norm_layer2_seed1": {
+    "max_abs_error": 1.1920928955078125e-07,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "joint_norm_layer2_seed2": {
+    "max_abs_error": 2.384185791015625e-07,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "joint_norm_layer2_seed3": {
+    "max_abs_error": 1.1920928955078125e-07,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "joint_norm_layer2_seed4": {
+    "max_abs_error": 1.1920928955078125e-07,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "overlap_single_edit_layer3": {
+    "max_abs_error": 0.0,
+    "tolerance": 1e-05,
+    "passed": true
+  },
+  "joint_norm_layer3_seed0": {
+    "max_abs_error": 2.384185791015625e-07,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "joint_norm_layer3_seed1": {
+    "max_abs_error": 2.384185791015625e-07,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "joint_norm_layer3_seed2": {
+    "max_abs_error": 2.384185791015625e-07,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "joint_norm_layer3_seed3": {
+    "max_abs_error": 2.384185791015625e-07,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "joint_norm_layer3_seed4": {
+    "max_abs_error": 2.384185791015625e-07,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "overlap_single_edit_layer4": {
+    "max_abs_error": 0.0,
+    "tolerance": 1e-05,
+    "passed": true
+  },
+  "joint_norm_layer4_seed0": {
+    "max_abs_error": 2.384185791015625e-07,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "joint_norm_layer4_seed1": {
+    "max_abs_error": 2.384185791015625e-07,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "joint_norm_layer4_seed2": {
+    "max_abs_error": 2.384185791015625e-07,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "joint_norm_layer4_seed3": {
+    "max_abs_error": 2.384185791015625e-07,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "joint_norm_layer4_seed4": {
+    "max_abs_error": 2.384185791015625e-07,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "overlap_single_edit_layer5": {
+    "max_abs_error": 0.0,
+    "tolerance": 1e-05,
+    "passed": true
+  },
+  "joint_norm_layer5_seed0": {
+    "max_abs_error": 2.384185791015625e-07,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "joint_norm_layer5_seed1": {
+    "max_abs_error": 2.384185791015625e-07,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "joint_norm_layer5_seed2": {
+    "max_abs_error": 2.384185791015625e-07,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "joint_norm_layer5_seed3": {
+    "max_abs_error": 2.384185791015625e-07,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "joint_norm_layer5_seed4": {
+    "max_abs_error": 2.384185791015625e-07,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "overlap_single_edit_layer6": {
+    "max_abs_error": 0.0,
+    "tolerance": 1e-05,
+    "passed": true
+  },
+  "joint_norm_layer6_seed0": {
+    "max_abs_error": 4.76837158203125e-07,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "joint_norm_layer6_seed1": {
+    "max_abs_error": 4.76837158203125e-07,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "joint_norm_layer6_seed2": {
+    "max_abs_error": 4.76837158203125e-07,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "joint_norm_layer6_seed3": {
+    "max_abs_error": 4.76837158203125e-07,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "joint_norm_layer6_seed4": {
+    "max_abs_error": 4.76837158203125e-07,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "overlap_single_edit_layer7": {
+    "max_abs_error": 0.0,
+    "tolerance": 1e-05,
+    "passed": true
+  },
+  "joint_norm_layer7_seed0": {
+    "max_abs_error": 2.384185791015625e-07,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "joint_norm_layer7_seed1": {
+    "max_abs_error": 4.76837158203125e-07,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "joint_norm_layer7_seed2": {
+    "max_abs_error": 2.384185791015625e-07,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "joint_norm_layer7_seed3": {
+    "max_abs_error": 2.384185791015625e-07,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "joint_norm_layer7_seed4": {
+    "max_abs_error": 4.76837158203125e-07,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "overlap_single_edit_layer8": {
+    "max_abs_error": 0.0,
+    "tolerance": 1e-05,
+    "passed": true
+  },
+  "joint_norm_layer8_seed0": {
+    "max_abs_error": 2.384185791015625e-07,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "joint_norm_layer8_seed1": {
+    "max_abs_error": 4.76837158203125e-07,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "joint_norm_layer8_seed2": {
+    "max_abs_error": 2.384185791015625e-07,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "joint_norm_layer8_seed3": {
+    "max_abs_error": 2.384185791015625e-07,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "joint_norm_layer8_seed4": {
+    "max_abs_error": 2.384185791015625e-07,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "overlap_single_edit_layer9": {
+    "max_abs_error": 0.0,
+    "tolerance": 1e-05,
+    "passed": true
+  },
+  "joint_norm_layer9_seed0": {
+    "max_abs_error": 4.76837158203125e-07,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "joint_norm_layer9_seed1": {
+    "max_abs_error": 4.76837158203125e-07,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "joint_norm_layer9_seed2": {
+    "max_abs_error": 4.76837158203125e-07,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "joint_norm_layer9_seed3": {
+    "max_abs_error": 4.76837158203125e-07,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "joint_norm_layer9_seed4": {
+    "max_abs_error": 4.76837158203125e-07,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "overlap_single_edit_layer10": {
+    "max_abs_error": 0.0,
+    "tolerance": 1e-05,
+    "passed": true
+  },
+  "joint_norm_layer10_seed0": {
+    "max_abs_error": 4.76837158203125e-07,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "joint_norm_layer10_seed1": {
+    "max_abs_error": 4.76837158203125e-07,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "joint_norm_layer10_seed2": {
+    "max_abs_error": 4.76837158203125e-07,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "joint_norm_layer10_seed3": {
+    "max_abs_error": 4.76837158203125e-07,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "joint_norm_layer10_seed4": {
+    "max_abs_error": 4.76837158203125e-07,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "overlap_single_edit_layer11": {
+    "max_abs_error": 0.0,
+    "tolerance": 1e-05,
+    "passed": true
+  },
+  "joint_norm_layer11_seed0": {
+    "max_abs_error": 9.5367431640625e-07,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "joint_norm_layer11_seed1": {
+    "max_abs_error": 9.5367431640625e-07,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "joint_norm_layer11_seed2": {
+    "max_abs_error": 9.5367431640625e-07,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "joint_norm_layer11_seed3": {
+    "max_abs_error": 9.5367431640625e-07,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "joint_norm_layer11_seed4": {
+    "max_abs_error": 9.5367431640625e-07,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "overlap_single_edit_layer12": {
+    "max_abs_error": 0.0,
+    "tolerance": 1e-05,
+    "passed": true
+  },
+  "joint_norm_layer12_seed0": {
+    "max_abs_error": 9.5367431640625e-07,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "joint_norm_layer12_seed1": {
+    "max_abs_error": 1.9073486328125e-06,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "joint_norm_layer12_seed2": {
+    "max_abs_error": 1.9073486328125e-06,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "joint_norm_layer12_seed3": {
+    "max_abs_error": 9.5367431640625e-07,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "joint_norm_layer12_seed4": {
+    "max_abs_error": 9.5367431640625e-07,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "per_item_alignment": {
+    "rows": 24752,
+    "passed": true
+  }
+}
