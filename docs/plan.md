@@ -114,7 +114,7 @@ Two independent tracks, split by **which token is edited**. Neither track uses t
 
 1. Read each other's `NOTES.md`; agree on the story (does the evidence support the working hypothesis?).
 2. F4 main figure combining both tracks (decodability vs. causal effect, B4 recovery, E4 patching).
-3. Fill the three `[TRACK B: ...]` placeholders in `docs/interim_report.txt` (E1, E2, E4; 2–3 sentences each), revise the "Working picture" paragraph, submit.
+3. Fill the three `[TRACK B: ...]` placeholders (E1, E2, E4; 2–3 sentences each), revise the "Working picture" paragraph, submit.
 
 ## Notes for Person B
 
