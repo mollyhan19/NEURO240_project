@@ -1,0 +1,77 @@
+{
+  "cached_readout_vs_forward": {
+    "max_abs_error": 4.76837158203125e-07,
+    "tolerance": 0.005,
+    "passed": true
+  },
+  "subj_layer0_self_patch": {
+    "max_abs_error": 2.384185791015625e-07,
+    "tolerance": 0.005,
+    "passed": true
+  },
+  "subj_layer7_self_patch": {
+    "max_abs_error": 2.384185791015625e-07,
+    "tolerance": 0.005,
+    "passed": true
+  },
+  "subj_layer12_self_patch": {
+    "max_abs_error": 2.384185791015625e-07,
+    "tolerance": 0.005,
+    "passed": true
+  },
+  "subj_batching": {
+    "max_abs_error": 0.00091552734375,
+    "tolerance": 0.005,
+    "passed": true
+  },
+  "last_layer0_self_patch": {
+    "max_abs_error": 2.384185791015625e-07,
+    "tolerance": 0.005,
+    "passed": true
+  },
+  "last_layer7_self_patch": {
+    "max_abs_error": 2.384185791015625e-07,
+    "tolerance": 0.005,
+    "passed": true
+  },
+  "last_layer12_self_patch": {
+    "max_abs_error": 2.384185791015625e-07,
+    "tolerance": 0.005,
+    "passed": true
+  },
+  "last_batching": {
+    "max_abs_error": 0.0008544921875,
+    "tolerance": 0.005,
+    "passed": true
+  },
+  "embedding_subject_reproduces_donor": {
+    "max_abs_error": 0.0,
+    "tolerance": 0.005,
+    "passed": true
+  },
+  "embedding_last_identity_pp_rc": {
+    "max_abs_error": 4.76837158203125e-07,
+    "tolerance": 0.005,
+    "passed": true
+  },
+  "final_subject_identity_pp_rc": {
+    "max_abs_error": 4.76837158203125e-07,
+    "tolerance": 0.005,
+    "passed": true
+  },
+  "final_last_reproduces_donor": {
+    "max_abs_error": 0.0,
+    "tolerance": 0.005,
+    "passed": true
+  },
+  "simple_positions_identical": {
+    "max_abs_error": 0.0,
+    "tolerance": 1e-05,
+    "passed": true
+  },
+  "hooks_removed": {
+    "max_abs_error": 0.0,
+    "tolerance": 0.005,
+    "passed": true
+  }
+}

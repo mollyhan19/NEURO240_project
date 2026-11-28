@@ -1,0 +1,1461 @@
+prefix_id,item_id,prefix,subj_char_start,subj_char_end
+0,0,The book,4,8
+1,1,The book behind the cabinets,4,8
+2,2,The book behind the desk,4,8
+3,3,The book behind the fences,4,8
+4,4,The book behind the lamps,4,8
+5,5,The book behind the roads,4,8
+6,6,The book behind the tree,4,8
+7,7,The book behind the trees,4,8
+8,8,The book behind the walls,4,8
+9,9,The book behind the window,4,8
+10,10,The book beside the benches,4,8
+11,11,The book beside the building,4,8
+12,12,The book beside the cabinet,4,8
+13,13,The book beside the doors,4,8
+14,14,The book beside the lamps,4,8
+15,15,The book beside the machines,4,8
+16,16,The book beside the offices,4,8
+17,17,The book beside the rivers,4,8
+18,18,The book beside the shelves,4,8
+19,19,The book beside the trees,4,8
+20,20,The book beside the windows,4,8
+21,21,The book by the bench,4,8
+22,22,The book by the benches,4,8
+23,23,The book by the cabinet,4,8
+24,24,The book by the desk,4,8
+25,25,The book by the doors,4,8
+26,26,The book by the fence,4,8
+27,27,The book by the garden,4,8
+28,28,The book by the lamp,4,8
+29,29,The book by the mountain,4,8
+30,30,The book by the office,4,8
+31,31,The book by the offices,4,8
+32,32,The book by the shelf,4,8
+33,33,The book by the windows,4,8
+34,34,The book near the garden,4,8
+35,35,The book near the lamps,4,8
+36,36,The book near the machines,4,8
+37,37,The book near the mountains,4,8
+38,38,The book near the shelf,4,8
+39,39,The book near the table,4,8
+40,40,The book near the window,4,8
+41,41,The book near the windows,4,8
+42,42,The book next to the bench,4,8
+43,43,The book next to the buildings,4,8
+44,44,The book next to the cabinet,4,8
+45,45,The book next to the door,4,8
+46,46,The book next to the garden,4,8
+47,47,The book next to the gardens,4,8
+48,48,The book next to the lamp,4,8
+49,49,The book next to the mountain,4,8
+50,50,The book next to the office,4,8
+51,51,The book next to the river,4,8
+52,52,The book next to the rivers,4,8
+53,53,The book next to the wall,4,8
+54,54,The book next to the walls,4,8
+55,55,The book next to the windows,4,8
+56,56,The book that the actor knows,4,8
+57,57,The book that the actor likes,4,8
+58,58,The book that the actor sees,4,8
+59,59,The book that the actors see,4,8
+60,60,The book that the artist helps,4,8
+61,61,The book that the artist likes,4,8
+62,62,The book that the artist sees,4,8
+63,63,The book that the artists help,4,8
+64,64,The book that the artists like,4,8
+65,65,The book that the artists watch,4,8
+66,66,The book that the boy helps,4,8
+67,67,The book that the boy knows,4,8
+68,68,The book that the boy likes,4,8
+69,69,The book that the boys help,4,8
+70,70,The book that the boys like,4,8
+71,71,The book that the boys see,4,8
+72,72,The book that the chef knows,4,8
+73,73,The book that the chef watches,4,8
+74,74,The book that the chefs see,4,8
+75,75,The book that the chefs watch,4,8
+76,76,The book that the girl sees,4,8
+77,77,The book that the girl watches,4,8
+78,78,The book that the girls help,4,8
+79,79,The book that the girls know,4,8
+80,80,The book that the guard helps,4,8
+81,81,The book that the guards help,4,8
+82,82,The book that the guards know,4,8
+83,83,The book that the guards see,4,8
+84,84,The book that the guards watch,4,8
+85,85,The book that the judge helps,4,8
+86,86,The book that the judge likes,4,8
+87,87,The book that the judge watches,4,8
+88,88,The book that the judges like,4,8
+89,89,The book that the kings see,4,8
+90,90,The book that the neighbors know,4,8
+91,91,The book that the neighbors like,4,8
+92,92,The book that the neighbors watch,4,8
+93,93,The book that the soldier knows,4,8
+94,94,The book that the soldier sees,4,8
+95,95,The book that the soldiers watch,4,8
+96,96,The book that the visitor helps,4,8
+97,97,The book that the visitor knows,4,8
+98,98,The book that the visitor watches,4,8
+99,99,The book that the visitors help,4,8
+100,100,The book that the visitors know,4,8
+101,101,The book that the visitors like,4,8
+102,102,The book that the visitors see,4,8
+103,103,The book that the visitors watch,4,8
+104,104,The books,4,9
+105,105,The books behind the cabinets,4,9
+106,106,The books behind the desk,4,9
+107,107,The books behind the fences,4,9
+108,108,The books behind the lamps,4,9
+109,109,The books behind the roads,4,9
+110,110,The books behind the tree,4,9
+111,111,The books behind the trees,4,9
+112,112,The books behind the walls,4,9
+113,113,The books behind the window,4,9
+114,114,The books beside the benches,4,9
+115,115,The books beside the building,4,9
+116,116,The books beside the cabinet,4,9
+117,117,The books beside the doors,4,9
+118,118,The books beside the lamps,4,9
+119,119,The books beside the machines,4,9
+120,120,The books beside the offices,4,9
+121,121,The books beside the rivers,4,9
+122,122,The books beside the shelves,4,9
+123,123,The books beside the trees,4,9
+124,124,The books beside the windows,4,9
+125,125,The books by the bench,4,9
+126,126,The books by the benches,4,9
+127,127,The books by the cabinet,4,9
+128,128,The books by the desk,4,9
+129,129,The books by the doors,4,9
+130,130,The books by the fence,4,9
+131,131,The books by the garden,4,9
+132,132,The books by the lamp,4,9
+133,133,The books by the mountain,4,9
+134,134,The books by the office,4,9
+135,135,The books by the offices,4,9
+136,136,The books by the shelf,4,9
+137,137,The books by the windows,4,9
+138,138,The books near the garden,4,9
+139,139,The books near the lamps,4,9
+140,140,The books near the machines,4,9
+141,141,The books near the mountains,4,9
+142,142,The books near the shelf,4,9
+143,143,The books near the table,4,9
+144,144,The books near the window,4,9
+145,145,The books near the windows,4,9
+146,146,The books next to the bench,4,9
+147,147,The books next to the buildings,4,9
+148,148,The books next to the cabinet,4,9
+149,149,The books next to the door,4,9
+150,150,The books next to the garden,4,9
+151,151,The books next to the gardens,4,9
+152,152,The books next to the lamp,4,9
+153,153,The books next to the mountain,4,9
+154,154,The books next to the office,4,9
+155,155,The books next to the river,4,9
+156,156,The books next to the rivers,4,9
+157,157,The books next to the wall,4,9
+158,158,The books next to the walls,4,9
+159,159,The books next to the windows,4,9
+160,160,The books that the actor knows,4,9
+161,161,The books that the actor likes,4,9
+162,162,The books that the actor sees,4,9
+163,163,The books that the actors see,4,9
+164,164,The books that the artist helps,4,9
+165,165,The books that the artist likes,4,9
+166,166,The books that the artist sees,4,9
+167,167,The books that the artists help,4,9
+168,168,The books that the artists like,4,9
+169,169,The books that the artists watch,4,9
+170,170,The books that the boy helps,4,9
+171,171,The books that the boy knows,4,9
+172,172,The books that the boy likes,4,9
+173,173,The books that the boys help,4,9
+174,174,The books that the boys like,4,9
+175,175,The books that the boys see,4,9
+176,176,The books that the chef knows,4,9
+177,177,The books that the chef watches,4,9
+178,178,The books that the chefs see,4,9
+179,179,The books that the chefs watch,4,9
+180,180,The books that the girl sees,4,9
+181,181,The books that the girl watches,4,9
+182,182,The books that the girls help,4,9
+183,183,The books that the girls know,4,9
+184,184,The books that the guard helps,4,9
+185,185,The books that the guards help,4,9
+186,186,The books that the guards know,4,9
+187,187,The books that the guards see,4,9
+188,188,The books that the guards watch,4,9
+189,189,The books that the judge helps,4,9
+190,190,The books that the judge likes,4,9
+191,191,The books that the judge watches,4,9
+192,192,The books that the judges like,4,9
+193,193,The books that the kings see,4,9
+194,194,The books that the neighbors know,4,9
+195,195,The books that the neighbors like,4,9
+196,196,The books that the neighbors watch,4,9
+197,197,The books that the soldier knows,4,9
+198,198,The books that the soldier sees,4,9
+199,199,The books that the soldiers watch,4,9
+200,200,The books that the visitor helps,4,9
+201,201,The books that the visitor knows,4,9
+202,202,The books that the visitor watches,4,9
+203,203,The books that the visitors help,4,9
+204,204,The books that the visitors know,4,9
+205,205,The books that the visitors like,4,9
+206,206,The books that the visitors see,4,9
+207,207,The books that the visitors watch,4,9
+208,208,The friend,4,10
+209,209,The friend behind the cabinets,4,10
+210,210,The friend behind the fences,4,10
+211,211,The friend behind the mountain,4,10
+212,212,The friend behind the rivers,4,10
+213,213,The friend behind the tree,4,10
+214,214,The friend behind the trees,4,10
+215,215,The friend behind the walls,4,10
+216,216,The friend behind the window,4,10
+217,217,The friend beside the benches,4,10
+218,218,The friend beside the cabinet,4,10
+219,219,The friend beside the doors,4,10
+220,220,The friend beside the lamps,4,10
+221,221,The friend beside the machines,4,10
+222,222,The friend beside the rivers,4,10
+223,223,The friend beside the trees,4,10
+224,224,The friend by the benches,4,10
+225,225,The friend by the cabinet,4,10
+226,226,The friend by the fence,4,10
+227,227,The friend by the garden,4,10
+228,228,The friend by the lamp,4,10
+229,229,The friend by the machines,4,10
+230,230,The friend by the mountain,4,10
+231,231,The friend by the office,4,10
+232,232,The friend by the rivers,4,10
+233,233,The friend by the windows,4,10
+234,234,The friend near the bench,4,10
+235,235,The friend near the fence,4,10
+236,236,The friend near the garden,4,10
+237,237,The friend near the gardens,4,10
+238,238,The friend near the lamps,4,10
+239,239,The friend near the machine,4,10
+240,240,The friend near the machines,4,10
+241,241,The friend near the mountains,4,10
+242,242,The friend near the shelf,4,10
+243,243,The friend near the table,4,10
+244,244,The friend near the window,4,10
+245,245,The friend near the windows,4,10
+246,246,The friend next to the bench,4,10
+247,247,The friend next to the buildings,4,10
+248,248,The friend next to the cabinet,4,10
+249,249,The friend next to the desk,4,10
+250,250,The friend next to the door,4,10
+251,251,The friend next to the garden,4,10
+252,252,The friend next to the gardens,4,10
+253,253,The friend next to the lamp,4,10
+254,254,The friend next to the mountain,4,10
+255,255,The friend next to the office,4,10
+256,256,The friend next to the offices,4,10
+257,257,The friend next to the river,4,10
+258,258,The friend next to the rivers,4,10
+259,259,The friend next to the tree,4,10
+260,260,The friend next to the wall,4,10
+261,261,The friend next to the walls,4,10
+262,262,The friend next to the window,4,10
+263,263,The friend next to the windows,4,10
+264,264,The friend that the actor knows,4,10
+265,265,The friend that the actor likes,4,10
+266,266,The friend that the actor sees,4,10
+267,267,The friend that the actor watches,4,10
+268,268,The friend that the actors see,4,10
+269,269,The friend that the artist helps,4,10
+270,270,The friend that the artist likes,4,10
+271,271,The friend that the artists help,4,10
+272,272,The friend that the boy helps,4,10
+273,273,The friend that the boy knows,4,10
+274,274,The friend that the boy likes,4,10
+275,275,The friend that the boys help,4,10
+276,276,The friend that the boys like,4,10
+277,277,The friend that the boys see,4,10
+278,278,The friend that the boys watch,4,10
+279,279,The friend that the chef knows,4,10
+280,280,The friend that the chef watches,4,10
+281,281,The friend that the chefs like,4,10
+282,282,The friend that the chefs see,4,10
+283,283,The friend that the chefs watch,4,10
+284,284,The friend that the girl likes,4,10
+285,285,The friend that the girl sees,4,10
+286,286,The friend that the girl watches,4,10
+287,287,The friend that the girls help,4,10
+288,288,The friend that the girls know,4,10
+289,289,The friend that the guard helps,4,10
+290,290,The friend that the guard sees,4,10
+291,291,The friend that the guards help,4,10
+292,292,The friend that the guards see,4,10
+293,293,The friend that the guards watch,4,10
+294,294,The friend that the judge helps,4,10
+295,295,The friend that the judge watches,4,10
+296,296,The friend that the judges know,4,10
+297,297,The friend that the judges like,4,10
+298,298,The friend that the king watches,4,10
+299,299,The friend that the kings like,4,10
+300,300,The friend that the kings see,4,10
+301,301,The friend that the neighbor knows,4,10
+302,302,The friend that the neighbors know,4,10
+303,303,The friend that the neighbors like,4,10
+304,304,The friend that the neighbors watch,4,10
+305,305,The friend that the soldier knows,4,10
+306,306,The friend that the soldier sees,4,10
+307,307,The friend that the soldier watches,4,10
+308,308,The friend that the visitor helps,4,10
+309,309,The friend that the visitor knows,4,10
+310,310,The friend that the visitors know,4,10
+311,311,The friend that the visitors like,4,10
+312,312,The friend that the visitors see,4,10
+313,313,The friend that the visitors watch,4,10
+314,314,The friends,4,11
+315,315,The friends behind the cabinets,4,11
+316,316,The friends behind the fences,4,11
+317,317,The friends behind the mountain,4,11
+318,318,The friends behind the rivers,4,11
+319,319,The friends behind the tree,4,11
+320,320,The friends behind the trees,4,11
+321,321,The friends behind the walls,4,11
+322,322,The friends behind the window,4,11
+323,323,The friends beside the benches,4,11
+324,324,The friends beside the cabinet,4,11
+325,325,The friends beside the doors,4,11
+326,326,The friends beside the lamps,4,11
+327,327,The friends beside the machines,4,11
+328,328,The friends beside the rivers,4,11
+329,329,The friends beside the trees,4,11
+330,330,The friends by the benches,4,11
+331,331,The friends by the cabinet,4,11
+332,332,The friends by the fence,4,11
+333,333,The friends by the garden,4,11
+334,334,The friends by the lamp,4,11
+335,335,The friends by the machines,4,11
+336,336,The friends by the mountain,4,11
+337,337,The friends by the office,4,11
+338,338,The friends by the rivers,4,11
+339,339,The friends by the windows,4,11
+340,340,The friends near the bench,4,11
+341,341,The friends near the fence,4,11
+342,342,The friends near the garden,4,11
+343,343,The friends near the gardens,4,11
+344,344,The friends near the lamps,4,11
+345,345,The friends near the machine,4,11
+346,346,The friends near the machines,4,11
+347,347,The friends near the mountains,4,11
+348,348,The friends near the shelf,4,11
+349,349,The friends near the table,4,11
+350,350,The friends near the window,4,11
+351,351,The friends near the windows,4,11
+352,352,The friends next to the bench,4,11
+353,353,The friends next to the buildings,4,11
+354,354,The friends next to the cabinet,4,11
+355,355,The friends next to the desk,4,11
+356,356,The friends next to the door,4,11
+357,357,The friends next to the garden,4,11
+358,358,The friends next to the gardens,4,11
+359,359,The friends next to the lamp,4,11
+360,360,The friends next to the mountain,4,11
+361,361,The friends next to the office,4,11
+362,362,The friends next to the offices,4,11
+363,363,The friends next to the river,4,11
+364,364,The friends next to the rivers,4,11
+365,365,The friends next to the tree,4,11
+366,366,The friends next to the wall,4,11
+367,367,The friends next to the walls,4,11
+368,368,The friends next to the window,4,11
+369,369,The friends next to the windows,4,11
+370,370,The friends that the actor knows,4,11
+371,371,The friends that the actor likes,4,11
+372,372,The friends that the actor sees,4,11
+373,373,The friends that the actor watches,4,11
+374,374,The friends that the actors see,4,11
+375,375,The friends that the artist helps,4,11
+376,376,The friends that the artist likes,4,11
+377,377,The friends that the artists help,4,11
+378,378,The friends that the boy helps,4,11
+379,379,The friends that the boy knows,4,11
+380,380,The friends that the boy likes,4,11
+381,381,The friends that the boys help,4,11
+382,382,The friends that the boys like,4,11
+383,383,The friends that the boys see,4,11
+384,384,The friends that the boys watch,4,11
+385,385,The friends that the chef knows,4,11
+386,386,The friends that the chef watches,4,11
+387,387,The friends that the chefs like,4,11
+388,388,The friends that the chefs see,4,11
+389,389,The friends that the chefs watch,4,11
+390,390,The friends that the girl likes,4,11
+391,391,The friends that the girl sees,4,11
+392,392,The friends that the girl watches,4,11
+393,393,The friends that the girls help,4,11
+394,394,The friends that the girls know,4,11
+395,395,The friends that the guard helps,4,11
+396,396,The friends that the guard sees,4,11
+397,397,The friends that the guards help,4,11
+398,398,The friends that the guards see,4,11
+399,399,The friends that the guards watch,4,11
+400,400,The friends that the judge helps,4,11
+401,401,The friends that the judge watches,4,11
+402,402,The friends that the judges know,4,11
+403,403,The friends that the judges like,4,11
+404,404,The friends that the king watches,4,11
+405,405,The friends that the kings like,4,11
+406,406,The friends that the kings see,4,11
+407,407,The friends that the neighbor knows,4,11
+408,408,The friends that the neighbors know,4,11
+409,409,The friends that the neighbors like,4,11
+410,410,The friends that the neighbors watch,4,11
+411,411,The friends that the soldier knows,4,11
+412,412,The friends that the soldier sees,4,11
+413,413,The friends that the soldier watches,4,11
+414,414,The friends that the visitor helps,4,11
+415,415,The friends that the visitor knows,4,11
+416,416,The friends that the visitors know,4,11
+417,417,The friends that the visitors like,4,11
+418,418,The friends that the visitors see,4,11
+419,419,The friends that the visitors watch,4,11
+420,420,The leaf,4,8
+421,421,The leaf behind the fences,4,8
+422,422,The leaf behind the mountain,4,8
+423,423,The leaf behind the rivers,4,8
+424,424,The leaf behind the tables,4,8
+425,425,The leaf behind the tree,4,8
+426,426,The leaf behind the trees,4,8
+427,427,The leaf behind the walls,4,8
+428,428,The leaf behind the window,4,8
+429,429,The leaf beside the benches,4,8
+430,430,The leaf beside the cabinet,4,8
+431,431,The leaf beside the doors,4,8
+432,432,The leaf beside the lamp,4,8
+433,433,The leaf beside the machines,4,8
+434,434,The leaf beside the rivers,4,8
+435,435,The leaf beside the road,4,8
+436,436,The leaf beside the roads,4,8
+437,437,The leaf beside the trees,4,8
+438,438,The leaf by the benches,4,8
+439,439,The leaf by the cabinet,4,8
+440,440,The leaf by the garden,4,8
+441,441,The leaf by the lamp,4,8
+442,442,The leaf by the machines,4,8
+443,443,The leaf by the mountain,4,8
+444,444,The leaf by the office,4,8
+445,445,The leaf by the rivers,4,8
+446,446,The leaf near the bench,4,8
+447,447,The leaf near the benches,4,8
+448,448,The leaf near the fence,4,8
+449,449,The leaf near the garden,4,8
+450,450,The leaf near the gardens,4,8
+451,451,The leaf near the lamps,4,8
+452,452,The leaf near the machine,4,8
+453,453,The leaf near the machines,4,8
+454,454,The leaf near the mountains,4,8
+455,455,The leaf near the roads,4,8
+456,456,The leaf near the shelf,4,8
+457,457,The leaf near the table,4,8
+458,458,The leaf near the window,4,8
+459,459,The leaf next to the building,4,8
+460,460,The leaf next to the buildings,4,8
+461,461,The leaf next to the cabinet,4,8
+462,462,The leaf next to the desk,4,8
+463,463,The leaf next to the door,4,8
+464,464,The leaf next to the fences,4,8
+465,465,The leaf next to the garden,4,8
+466,466,The leaf next to the gardens,4,8
+467,467,The leaf next to the lamp,4,8
+468,468,The leaf next to the machines,4,8
+469,469,The leaf next to the office,4,8
+470,470,The leaf next to the offices,4,8
+471,471,The leaf next to the river,4,8
+472,472,The leaf next to the tree,4,8
+473,473,The leaf next to the walls,4,8
+474,474,The leaf next to the window,4,8
+475,475,The leaf that the actor helps,4,8
+476,476,The leaf that the actor knows,4,8
+477,477,The leaf that the actor likes,4,8
+478,478,The leaf that the actor sees,4,8
+479,479,The leaf that the actor watches,4,8
+480,480,The leaf that the actors see,4,8
+481,481,The leaf that the artist likes,4,8
+482,482,The leaf that the artist sees,4,8
+483,483,The leaf that the artists help,4,8
+484,484,The leaf that the boy helps,4,8
+485,485,The leaf that the boy knows,4,8
+486,486,The leaf that the boy likes,4,8
+487,487,The leaf that the boy watches,4,8
+488,488,The leaf that the boys help,4,8
+489,489,The leaf that the boys like,4,8
+490,490,The leaf that the boys see,4,8
+491,491,The leaf that the boys watch,4,8
+492,492,The leaf that the chef knows,4,8
+493,493,The leaf that the chef watches,4,8
+494,494,The leaf that the chefs like,4,8
+495,495,The leaf that the chefs see,4,8
+496,496,The leaf that the girl likes,4,8
+497,497,The leaf that the girl sees,4,8
+498,498,The leaf that the girl watches,4,8
+499,499,The leaf that the girls help,4,8
+500,500,The leaf that the girls know,4,8
+501,501,The leaf that the girls watch,4,8
+502,502,The leaf that the guard helps,4,8
+503,503,The leaf that the guard sees,4,8
+504,504,The leaf that the guards help,4,8
+505,505,The leaf that the guards see,4,8
+506,506,The leaf that the guards watch,4,8
+507,507,The leaf that the judge helps,4,8
+508,508,The leaf that the judge watches,4,8
+509,509,The leaf that the judges know,4,8
+510,510,The leaf that the king watches,4,8
+511,511,The leaf that the kings help,4,8
+512,512,The leaf that the kings like,4,8
+513,513,The leaf that the kings watch,4,8
+514,514,The leaf that the neighbor knows,4,8
+515,515,The leaf that the neighbor likes,4,8
+516,516,The leaf that the neighbors know,4,8
+517,517,The leaf that the neighbors like,4,8
+518,518,The leaf that the neighbors watch,4,8
+519,519,The leaf that the soldier sees,4,8
+520,520,The leaf that the soldier watches,4,8
+521,521,The leaf that the visitor helps,4,8
+522,522,The leaf that the visitor knows,4,8
+523,523,The leaf that the visitors know,4,8
+524,524,The leaf that the visitors like,4,8
+525,525,The leaf that the visitors see,4,8
+526,526,The leaf that the visitors watch,4,8
+527,527,The leaves,4,10
+528,528,The leaves behind the fences,4,10
+529,529,The leaves behind the mountain,4,10
+530,530,The leaves behind the rivers,4,10
+531,531,The leaves behind the tables,4,10
+532,532,The leaves behind the tree,4,10
+533,533,The leaves behind the trees,4,10
+534,534,The leaves behind the walls,4,10
+535,535,The leaves behind the window,4,10
+536,536,The leaves beside the benches,4,10
+537,537,The leaves beside the cabinet,4,10
+538,538,The leaves beside the doors,4,10
+539,539,The leaves beside the lamp,4,10
+540,540,The leaves beside the machines,4,10
+541,541,The leaves beside the rivers,4,10
+542,542,The leaves beside the road,4,10
+543,543,The leaves beside the roads,4,10
+544,544,The leaves beside the trees,4,10
+545,545,The leaves by the benches,4,10
+546,546,The leaves by the cabinet,4,10
+547,547,The leaves by the garden,4,10
+548,548,The leaves by the lamp,4,10
+549,549,The leaves by the machines,4,10
+550,550,The leaves by the mountain,4,10
+551,551,The leaves by the office,4,10
+552,552,The leaves by the rivers,4,10
+553,553,The leaves near the bench,4,10
+554,554,The leaves near the benches,4,10
+555,555,The leaves near the fence,4,10
+556,556,The leaves near the garden,4,10
+557,557,The leaves near the gardens,4,10
+558,558,The leaves near the lamps,4,10
+559,559,The leaves near the machine,4,10
+560,560,The leaves near the machines,4,10
+561,561,The leaves near the mountains,4,10
+562,562,The leaves near the roads,4,10
+563,563,The leaves near the shelf,4,10
+564,564,The leaves near the table,4,10
+565,565,The leaves near the window,4,10
+566,566,The leaves next to the building,4,10
+567,567,The leaves next to the buildings,4,10
+568,568,The leaves next to the cabinet,4,10
+569,569,The leaves next to the desk,4,10
+570,570,The leaves next to the door,4,10
+571,571,The leaves next to the fences,4,10
+572,572,The leaves next to the garden,4,10
+573,573,The leaves next to the gardens,4,10
+574,574,The leaves next to the lamp,4,10
+575,575,The leaves next to the machines,4,10
+576,576,The leaves next to the office,4,10
+577,577,The leaves next to the offices,4,10
+578,578,The leaves next to the river,4,10
+579,579,The leaves next to the tree,4,10
+580,580,The leaves next to the walls,4,10
+581,581,The leaves next to the window,4,10
+582,582,The leaves that the actor helps,4,10
+583,583,The leaves that the actor knows,4,10
+584,584,The leaves that the actor likes,4,10
+585,585,The leaves that the actor sees,4,10
+586,586,The leaves that the actor watches,4,10
+587,587,The leaves that the actors see,4,10
+588,588,The leaves that the artist likes,4,10
+589,589,The leaves that the artist sees,4,10
+590,590,The leaves that the artists help,4,10
+591,591,The leaves that the boy helps,4,10
+592,592,The leaves that the boy knows,4,10
+593,593,The leaves that the boy likes,4,10
+594,594,The leaves that the boy watches,4,10
+595,595,The leaves that the boys help,4,10
+596,596,The leaves that the boys like,4,10
+597,597,The leaves that the boys see,4,10
+598,598,The leaves that the boys watch,4,10
+599,599,The leaves that the chef knows,4,10
+600,600,The leaves that the chef watches,4,10
+601,601,The leaves that the chefs like,4,10
+602,602,The leaves that the chefs see,4,10
+603,603,The leaves that the girl likes,4,10
+604,604,The leaves that the girl sees,4,10
+605,605,The leaves that the girl watches,4,10
+606,606,The leaves that the girls help,4,10
+607,607,The leaves that the girls know,4,10
+608,608,The leaves that the girls watch,4,10
+609,609,The leaves that the guard helps,4,10
+610,610,The leaves that the guard sees,4,10
+611,611,The leaves that the guards help,4,10
+612,612,The leaves that the guards see,4,10
+613,613,The leaves that the guards watch,4,10
+614,614,The leaves that the judge helps,4,10
+615,615,The leaves that the judge watches,4,10
+616,616,The leaves that the judges know,4,10
+617,617,The leaves that the king watches,4,10
+618,618,The leaves that the kings help,4,10
+619,619,The leaves that the kings like,4,10
+620,620,The leaves that the kings watch,4,10
+621,621,The leaves that the neighbor knows,4,10
+622,622,The leaves that the neighbor likes,4,10
+623,623,The leaves that the neighbors know,4,10
+624,624,The leaves that the neighbors like,4,10
+625,625,The leaves that the neighbors watch,4,10
+626,626,The leaves that the soldier sees,4,10
+627,627,The leaves that the soldier watches,4,10
+628,628,The leaves that the visitor helps,4,10
+629,629,The leaves that the visitor knows,4,10
+630,630,The leaves that the visitors know,4,10
+631,631,The leaves that the visitors like,4,10
+632,632,The leaves that the visitors see,4,10
+633,633,The leaves that the visitors watch,4,10
+634,634,The letter,4,10
+635,635,The letter behind the benches,4,10
+636,636,The letter behind the building,4,10
+637,637,The letter behind the desk,4,10
+638,638,The letter behind the lamps,4,10
+639,639,The letter behind the mountain,4,10
+640,640,The letter behind the rivers,4,10
+641,641,The letter behind the roads,4,10
+642,642,The letter behind the tables,4,10
+643,643,The letter behind the tree,4,10
+644,644,The letter behind the trees,4,10
+645,645,The letter behind the wall,4,10
+646,646,The letter behind the walls,4,10
+647,647,The letter beside the bench,4,10
+648,648,The letter beside the benches,4,10
+649,649,The letter beside the building,4,10
+650,650,The letter beside the fence,4,10
+651,651,The letter beside the garden,4,10
+652,652,The letter beside the lamp,4,10
+653,653,The letter beside the machines,4,10
+654,654,The letter beside the offices,4,10
+655,655,The letter beside the road,4,10
+656,656,The letter beside the roads,4,10
+657,657,The letter beside the shelf,4,10
+658,658,The letter beside the shelves,4,10
+659,659,The letter beside the windows,4,10
+660,660,The letter by the bench,4,10
+661,661,The letter by the desk,4,10
+662,662,The letter by the doors,4,10
+663,663,The letter by the garden,4,10
+664,664,The letter by the machines,4,10
+665,665,The letter by the mountain,4,10
+666,666,The letter by the office,4,10
+667,667,The letter by the offices,4,10
+668,668,The letter by the rivers,4,10
+669,669,The letter by the roads,4,10
+670,670,The letter by the shelf,4,10
+671,671,The letter near the bench,4,10
+672,672,The letter near the benches,4,10
+673,673,The letter near the fence,4,10
+674,674,The letter near the garden,4,10
+675,675,The letter near the gardens,4,10
+676,676,The letter near the lamps,4,10
+677,677,The letter near the machine,4,10
+678,678,The letter near the mountains,4,10
+679,679,The letter near the offices,4,10
+680,680,The letter near the roads,4,10
+681,681,The letter near the window,4,10
+682,682,The letter next to the building,4,10
+683,683,The letter next to the cabinet,4,10
+684,684,The letter next to the desk,4,10
+685,685,The letter next to the fences,4,10
+686,686,The letter next to the machines,4,10
+687,687,The letter next to the mountain,4,10
+688,688,The letter next to the office,4,10
+689,689,The letter next to the offices,4,10
+690,690,The letter next to the tree,4,10
+691,691,The letter next to the window,4,10
+692,692,The letter that the actor helps,4,10
+693,693,The letter that the actor knows,4,10
+694,694,The letter that the actor sees,4,10
+695,695,The letter that the actor watches,4,10
+696,696,The letter that the actors see,4,10
+697,697,The letter that the actors watch,4,10
+698,698,The letter that the artist sees,4,10
+699,699,The letter that the artists help,4,10
+700,700,The letter that the artists like,4,10
+701,701,The letter that the artists watch,4,10
+702,702,The letter that the boy knows,4,10
+703,703,The letter that the boy likes,4,10
+704,704,The letter that the boy watches,4,10
+705,705,The letter that the boys see,4,10
+706,706,The letter that the boys watch,4,10
+707,707,The letter that the chef knows,4,10
+708,708,The letter that the chef likes,4,10
+709,709,The letter that the chef watches,4,10
+710,710,The letter that the chefs like,4,10
+711,711,The letter that the chefs see,4,10
+712,712,The letter that the girl likes,4,10
+713,713,The letter that the girl sees,4,10
+714,714,The letter that the girls watch,4,10
+715,715,The letter that the guard helps,4,10
+716,716,The letter that the guard sees,4,10
+717,717,The letter that the guards help,4,10
+718,718,The letter that the guards know,4,10
+719,719,The letter that the judge knows,4,10
+720,720,The letter that the judge likes,4,10
+721,721,The letter that the judge watches,4,10
+722,722,The letter that the judges know,4,10
+723,723,The letter that the king helps,4,10
+724,724,The letter that the king sees,4,10
+725,725,The letter that the king watches,4,10
+726,726,The letter that the kings help,4,10
+727,727,The letter that the kings like,4,10
+728,728,The letter that the kings watch,4,10
+729,729,The letter that the neighbor knows,4,10
+730,730,The letter that the neighbor likes,4,10
+731,731,The letter that the neighbors know,4,10
+732,732,The letter that the neighbors watch,4,10
+733,733,The letter that the soldier watches,4,10
+734,734,The letter that the soldiers watch,4,10
+735,735,The letter that the visitor helps,4,10
+736,736,The letter that the visitor watches,4,10
+737,737,The letter that the visitors help,4,10
+738,738,The letter that the visitors see,4,10
+739,739,The letter that the visitors watch,4,10
+740,740,The letters,4,11
+741,741,The letters behind the benches,4,11
+742,742,The letters behind the building,4,11
+743,743,The letters behind the desk,4,11
+744,744,The letters behind the lamps,4,11
+745,745,The letters behind the mountain,4,11
+746,746,The letters behind the rivers,4,11
+747,747,The letters behind the roads,4,11
+748,748,The letters behind the tables,4,11
+749,749,The letters behind the tree,4,11
+750,750,The letters behind the trees,4,11
+751,751,The letters behind the wall,4,11
+752,752,The letters behind the walls,4,11
+753,753,The letters beside the bench,4,11
+754,754,The letters beside the benches,4,11
+755,755,The letters beside the building,4,11
+756,756,The letters beside the fence,4,11
+757,757,The letters beside the garden,4,11
+758,758,The letters beside the lamp,4,11
+759,759,The letters beside the machines,4,11
+760,760,The letters beside the offices,4,11
+761,761,The letters beside the road,4,11
+762,762,The letters beside the roads,4,11
+763,763,The letters beside the shelf,4,11
+764,764,The letters beside the shelves,4,11
+765,765,The letters beside the windows,4,11
+766,766,The letters by the bench,4,11
+767,767,The letters by the desk,4,11
+768,768,The letters by the doors,4,11
+769,769,The letters by the garden,4,11
+770,770,The letters by the machines,4,11
+771,771,The letters by the mountain,4,11
+772,772,The letters by the office,4,11
+773,773,The letters by the offices,4,11
+774,774,The letters by the rivers,4,11
+775,775,The letters by the roads,4,11
+776,776,The letters by the shelf,4,11
+777,777,The letters near the bench,4,11
+778,778,The letters near the benches,4,11
+779,779,The letters near the fence,4,11
+780,780,The letters near the garden,4,11
+781,781,The letters near the gardens,4,11
+782,782,The letters near the lamps,4,11
+783,783,The letters near the machine,4,11
+784,784,The letters near the mountains,4,11
+785,785,The letters near the offices,4,11
+786,786,The letters near the roads,4,11
+787,787,The letters near the window,4,11
+788,788,The letters next to the building,4,11
+789,789,The letters next to the cabinet,4,11
+790,790,The letters next to the desk,4,11
+791,791,The letters next to the fences,4,11
+792,792,The letters next to the machines,4,11
+793,793,The letters next to the mountain,4,11
+794,794,The letters next to the office,4,11
+795,795,The letters next to the offices,4,11
+796,796,The letters next to the tree,4,11
+797,797,The letters next to the window,4,11
+798,798,The letters that the actor helps,4,11
+799,799,The letters that the actor knows,4,11
+800,800,The letters that the actor sees,4,11
+801,801,The letters that the actor watches,4,11
+802,802,The letters that the actors see,4,11
+803,803,The letters that the actors watch,4,11
+804,804,The letters that the artist sees,4,11
+805,805,The letters that the artists help,4,11
+806,806,The letters that the artists like,4,11
+807,807,The letters that the artists watch,4,11
+808,808,The letters that the boy knows,4,11
+809,809,The letters that the boy likes,4,11
+810,810,The letters that the boy watches,4,11
+811,811,The letters that the boys see,4,11
+812,812,The letters that the boys watch,4,11
+813,813,The letters that the chef knows,4,11
+814,814,The letters that the chef likes,4,11
+815,815,The letters that the chef watches,4,11
+816,816,The letters that the chefs like,4,11
+817,817,The letters that the chefs see,4,11
+818,818,The letters that the girl likes,4,11
+819,819,The letters that the girl sees,4,11
+820,820,The letters that the girls watch,4,11
+821,821,The letters that the guard helps,4,11
+822,822,The letters that the guard sees,4,11
+823,823,The letters that the guards help,4,11
+824,824,The letters that the guards know,4,11
+825,825,The letters that the judge knows,4,11
+826,826,The letters that the judge likes,4,11
+827,827,The letters that the judge watches,4,11
+828,828,The letters that the judges know,4,11
+829,829,The letters that the king helps,4,11
+830,830,The letters that the king sees,4,11
+831,831,The letters that the king watches,4,11
+832,832,The letters that the kings help,4,11
+833,833,The letters that the kings like,4,11
+834,834,The letters that the kings watch,4,11
+835,835,The letters that the neighbor knows,4,11
+836,836,The letters that the neighbor likes,4,11
+837,837,The letters that the neighbors know,4,11
+838,838,The letters that the neighbors watch,4,11
+839,839,The letters that the soldier watches,4,11
+840,840,The letters that the soldiers watch,4,11
+841,841,The letters that the visitor helps,4,11
+842,842,The letters that the visitor watches,4,11
+843,843,The letters that the visitors help,4,11
+844,844,The letters that the visitors see,4,11
+845,845,The letters that the visitors watch,4,11
+846,846,The man,4,7
+847,847,The man behind the benches,4,7
+848,848,The man behind the building,4,7
+849,849,The man behind the lamps,4,7
+850,850,The man behind the mountain,4,7
+851,851,The man behind the rivers,4,7
+852,852,The man behind the tables,4,7
+853,853,The man behind the tree,4,7
+854,854,The man behind the trees,4,7
+855,855,The man behind the wall,4,7
+856,856,The man behind the walls,4,7
+857,857,The man beside the bench,4,7
+858,858,The man beside the benches,4,7
+859,859,The man beside the fence,4,7
+860,860,The man beside the garden,4,7
+861,861,The man beside the lamp,4,7
+862,862,The man beside the machines,4,7
+863,863,The man beside the offices,4,7
+864,864,The man beside the rivers,4,7
+865,865,The man beside the road,4,7
+866,866,The man beside the roads,4,7
+867,867,The man beside the shelf,4,7
+868,868,The man beside the trees,4,7
+869,869,The man by the benches,4,7
+870,870,The man by the cabinet,4,7
+871,871,The man by the desk,4,7
+872,872,The man by the garden,4,7
+873,873,The man by the lamp,4,7
+874,874,The man by the machines,4,7
+875,875,The man by the mountain,4,7
+876,876,The man by the office,4,7
+877,877,The man by the rivers,4,7
+878,878,The man by the roads,4,7
+879,879,The man near the bench,4,7
+880,880,The man near the benches,4,7
+881,881,The man near the fence,4,7
+882,882,The man near the garden,4,7
+883,883,The man near the gardens,4,7
+884,884,The man near the lamps,4,7
+885,885,The man near the machine,4,7
+886,886,The man near the machines,4,7
+887,887,The man near the mountains,4,7
+888,888,The man near the offices,4,7
+889,889,The man near the roads,4,7
+890,890,The man near the shelf,4,7
+891,891,The man near the window,4,7
+892,892,The man next to the building,4,7
+893,893,The man next to the desk,4,7
+894,894,The man next to the door,4,7
+895,895,The man next to the fences,4,7
+896,896,The man next to the gardens,4,7
+897,897,The man next to the lamp,4,7
+898,898,The man next to the machines,4,7
+899,899,The man next to the office,4,7
+900,900,The man next to the offices,4,7
+901,901,The man next to the tree,4,7
+902,902,The man next to the walls,4,7
+903,903,The man next to the window,4,7
+904,904,The man that the actor helps,4,7
+905,905,The man that the actor knows,4,7
+906,906,The man that the actor sees,4,7
+907,907,The man that the actor watches,4,7
+908,908,The man that the actors see,4,7
+909,909,The man that the actors watch,4,7
+910,910,The man that the artist sees,4,7
+911,911,The man that the artists help,4,7
+912,912,The man that the boy helps,4,7
+913,913,The man that the boy likes,4,7
+914,914,The man that the boy watches,4,7
+915,915,The man that the boys see,4,7
+916,916,The man that the boys watch,4,7
+917,917,The man that the chef knows,4,7
+918,918,The man that the chef likes,4,7
+919,919,The man that the chef watches,4,7
+920,920,The man that the chefs like,4,7
+921,921,The man that the chefs see,4,7
+922,922,The man that the girl likes,4,7
+923,923,The man that the girl watches,4,7
+924,924,The man that the girls help,4,7
+925,925,The man that the girls know,4,7
+926,926,The man that the girls watch,4,7
+927,927,The man that the guard helps,4,7
+928,928,The man that the guard sees,4,7
+929,929,The man that the guards help,4,7
+930,930,The man that the guards see,4,7
+931,931,The man that the guards watch,4,7
+932,932,The man that the judge knows,4,7
+933,933,The man that the judge likes,4,7
+934,934,The man that the judge watches,4,7
+935,935,The man that the judges know,4,7
+936,936,The man that the king helps,4,7
+937,937,The man that the king sees,4,7
+938,938,The man that the king watches,4,7
+939,939,The man that the kings help,4,7
+940,940,The man that the kings like,4,7
+941,941,The man that the kings watch,4,7
+942,942,The man that the neighbor knows,4,7
+943,943,The man that the neighbor likes,4,7
+944,944,The man that the neighbors know,4,7
+945,945,The man that the neighbors watch,4,7
+946,946,The man that the soldier watches,4,7
+947,947,The man that the soldiers watch,4,7
+948,948,The man that the visitor helps,4,7
+949,949,The man that the visitors like,4,7
+950,950,The man that the visitors see,4,7
+951,951,The man that the visitors watch,4,7
+952,952,The men,4,7
+953,953,The men behind the benches,4,7
+954,954,The men behind the building,4,7
+955,955,The men behind the lamps,4,7
+956,956,The men behind the mountain,4,7
+957,957,The men behind the rivers,4,7
+958,958,The men behind the tables,4,7
+959,959,The men behind the tree,4,7
+960,960,The men behind the trees,4,7
+961,961,The men behind the wall,4,7
+962,962,The men behind the walls,4,7
+963,963,The men beside the bench,4,7
+964,964,The men beside the benches,4,7
+965,965,The men beside the fence,4,7
+966,966,The men beside the garden,4,7
+967,967,The men beside the lamp,4,7
+968,968,The men beside the machines,4,7
+969,969,The men beside the offices,4,7
+970,970,The men beside the rivers,4,7
+971,971,The men beside the road,4,7
+972,972,The men beside the roads,4,7
+973,973,The men beside the shelf,4,7
+974,974,The men beside the trees,4,7
+975,975,The men by the benches,4,7
+976,976,The men by the cabinet,4,7
+977,977,The men by the desk,4,7
+978,978,The men by the garden,4,7
+979,979,The men by the lamp,4,7
+980,980,The men by the machines,4,7
+981,981,The men by the mountain,4,7
+982,982,The men by the office,4,7
+983,983,The men by the rivers,4,7
+984,984,The men by the roads,4,7
+985,985,The men near the bench,4,7
+986,986,The men near the benches,4,7
+987,987,The men near the fence,4,7
+988,988,The men near the garden,4,7
+989,989,The men near the gardens,4,7
+990,990,The men near the lamps,4,7
+991,991,The men near the machine,4,7
+992,992,The men near the machines,4,7
+993,993,The men near the mountains,4,7
+994,994,The men near the offices,4,7
+995,995,The men near the roads,4,7
+996,996,The men near the shelf,4,7
+997,997,The men near the window,4,7
+998,998,The men next to the building,4,7
+999,999,The men next to the desk,4,7
+1000,1000,The men next to the door,4,7
+1001,1001,The men next to the fences,4,7
+1002,1002,The men next to the gardens,4,7
+1003,1003,The men next to the lamp,4,7
+1004,1004,The men next to the machines,4,7
+1005,1005,The men next to the office,4,7
+1006,1006,The men next to the offices,4,7
+1007,1007,The men next to the tree,4,7
+1008,1008,The men next to the walls,4,7
+1009,1009,The men next to the window,4,7
+1010,1010,The men that the actor helps,4,7
+1011,1011,The men that the actor knows,4,7
+1012,1012,The men that the actor sees,4,7
+1013,1013,The men that the actor watches,4,7
+1014,1014,The men that the actors see,4,7
+1015,1015,The men that the actors watch,4,7
+1016,1016,The men that the artist sees,4,7
+1017,1017,The men that the artists help,4,7
+1018,1018,The men that the boy helps,4,7
+1019,1019,The men that the boy likes,4,7
+1020,1020,The men that the boy watches,4,7
+1021,1021,The men that the boys see,4,7
+1022,1022,The men that the boys watch,4,7
+1023,1023,The men that the chef knows,4,7
+1024,1024,The men that the chef likes,4,7
+1025,1025,The men that the chef watches,4,7
+1026,1026,The men that the chefs like,4,7
+1027,1027,The men that the chefs see,4,7
+1028,1028,The men that the girl likes,4,7
+1029,1029,The men that the girl watches,4,7
+1030,1030,The men that the girls help,4,7
+1031,1031,The men that the girls know,4,7
+1032,1032,The men that the girls watch,4,7
+1033,1033,The men that the guard helps,4,7
+1034,1034,The men that the guard sees,4,7
+1035,1035,The men that the guards help,4,7
+1036,1036,The men that the guards see,4,7
+1037,1037,The men that the guards watch,4,7
+1038,1038,The men that the judge knows,4,7
+1039,1039,The men that the judge likes,4,7
+1040,1040,The men that the judge watches,4,7
+1041,1041,The men that the judges know,4,7
+1042,1042,The men that the king helps,4,7
+1043,1043,The men that the king sees,4,7
+1044,1044,The men that the king watches,4,7
+1045,1045,The men that the kings help,4,7
+1046,1046,The men that the kings like,4,7
+1047,1047,The men that the kings watch,4,7
+1048,1048,The men that the neighbor knows,4,7
+1049,1049,The men that the neighbor likes,4,7
+1050,1050,The men that the neighbors know,4,7
+1051,1051,The men that the neighbors watch,4,7
+1052,1052,The men that the soldier watches,4,7
+1053,1053,The men that the soldiers watch,4,7
+1054,1054,The men that the visitor helps,4,7
+1055,1055,The men that the visitors like,4,7
+1056,1056,The men that the visitors see,4,7
+1057,1057,The men that the visitors watch,4,7
+1058,1058,The painting,4,12
+1059,1059,The painting behind the benches,4,12
+1060,1060,The painting behind the building,4,12
+1061,1061,The painting behind the cabinets,4,12
+1062,1062,The painting behind the desk,4,12
+1063,1063,The painting behind the fences,4,12
+1064,1064,The painting behind the lamps,4,12
+1065,1065,The painting behind the roads,4,12
+1066,1066,The painting behind the tree,4,12
+1067,1067,The painting behind the trees,4,12
+1068,1068,The painting behind the wall,4,12
+1069,1069,The painting behind the window,4,12
+1070,1070,The painting beside the bench,4,12
+1071,1071,The painting beside the building,4,12
+1072,1072,The painting beside the cabinet,4,12
+1073,1073,The painting beside the doors,4,12
+1074,1074,The painting beside the fence,4,12
+1075,1075,The painting beside the garden,4,12
+1076,1076,The painting beside the lamps,4,12
+1077,1077,The painting beside the machines,4,12
+1078,1078,The painting beside the offices,4,12
+1079,1079,The painting beside the shelf,4,12
+1080,1080,The painting beside the shelves,4,12
+1081,1081,The painting beside the windows,4,12
+1082,1082,The painting by the bench,4,12
+1083,1083,The painting by the desk,4,12
+1084,1084,The painting by the doors,4,12
+1085,1085,The painting by the fence,4,12
+1086,1086,The painting by the mountain,4,12
+1087,1087,The painting by the office,4,12
+1088,1088,The painting by the offices,4,12
+1089,1089,The painting by the roads,4,12
+1090,1090,The painting by the shelf,4,12
+1091,1091,The painting by the windows,4,12
+1092,1092,The painting near the garden,4,12
+1093,1093,The painting near the lamps,4,12
+1094,1094,The painting near the mountains,4,12
+1095,1095,The painting near the offices,4,12
+1096,1096,The painting near the table,4,12
+1097,1097,The painting near the windows,4,12
+1098,1098,The painting next to the bench,4,12
+1099,1099,The painting next to the buildings,4,12
+1100,1100,The painting next to the cabinet,4,12
+1101,1101,The painting next to the garden,4,12
+1102,1102,The painting next to the mountain,4,12
+1103,1103,The painting next to the office,4,12
+1104,1104,The painting next to the offices,4,12
+1105,1105,The painting next to the river,4,12
+1106,1106,The painting next to the rivers,4,12
+1107,1107,The painting next to the wall,4,12
+1108,1108,The painting next to the windows,4,12
+1109,1109,The painting that the actor knows,4,12
+1110,1110,The painting that the actor likes,4,12
+1111,1111,The painting that the actor sees,4,12
+1112,1112,The painting that the actors see,4,12
+1113,1113,The painting that the actors watch,4,12
+1114,1114,The painting that the artist helps,4,12
+1115,1115,The painting that the artist likes,4,12
+1116,1116,The painting that the artist sees,4,12
+1117,1117,The painting that the artists help,4,12
+1118,1118,The painting that the artists like,4,12
+1119,1119,The painting that the artists watch,4,12
+1120,1120,The painting that the boy knows,4,12
+1121,1121,The painting that the boy likes,4,12
+1122,1122,The painting that the boys help,4,12
+1123,1123,The painting that the boys like,4,12
+1124,1124,The painting that the boys see,4,12
+1125,1125,The painting that the chef likes,4,12
+1126,1126,The painting that the chef watches,4,12
+1127,1127,The painting that the chefs see,4,12
+1128,1128,The painting that the chefs watch,4,12
+1129,1129,The painting that the girl sees,4,12
+1130,1130,The painting that the girls know,4,12
+1131,1131,The painting that the guard helps,4,12
+1132,1132,The painting that the guards help,4,12
+1133,1133,The painting that the guards know,4,12
+1134,1134,The painting that the judge helps,4,12
+1135,1135,The painting that the judge knows,4,12
+1136,1136,The painting that the judge likes,4,12
+1137,1137,The painting that the judge watches,4,12
+1138,1138,The painting that the judges know,4,12
+1139,1139,The painting that the judges like,4,12
+1140,1140,The painting that the king helps,4,12
+1141,1141,The painting that the king sees,4,12
+1142,1142,The painting that the kings like,4,12
+1143,1143,The painting that the kings see,4,12
+1144,1144,The painting that the neighbors know,4,12
+1145,1145,The painting that the neighbors like,4,12
+1146,1146,The painting that the neighbors watch,4,12
+1147,1147,The painting that the soldier knows,4,12
+1148,1148,The painting that the soldier sees,4,12
+1149,1149,The painting that the soldiers watch,4,12
+1150,1150,The painting that the visitor helps,4,12
+1151,1151,The painting that the visitor knows,4,12
+1152,1152,The painting that the visitor watches,4,12
+1153,1153,The painting that the visitors help,4,12
+1154,1154,The painting that the visitors know,4,12
+1155,1155,The painting that the visitors see,4,12
+1156,1156,The painting that the visitors watch,4,12
+1157,1157,The paintings,4,13
+1158,1158,The paintings behind the benches,4,13
+1159,1159,The paintings behind the building,4,13
+1160,1160,The paintings behind the cabinets,4,13
+1161,1161,The paintings behind the desk,4,13
+1162,1162,The paintings behind the fences,4,13
+1163,1163,The paintings behind the lamps,4,13
+1164,1164,The paintings behind the roads,4,13
+1165,1165,The paintings behind the tree,4,13
+1166,1166,The paintings behind the trees,4,13
+1167,1167,The paintings behind the wall,4,13
+1168,1168,The paintings behind the window,4,13
+1169,1169,The paintings beside the bench,4,13
+1170,1170,The paintings beside the building,4,13
+1171,1171,The paintings beside the cabinet,4,13
+1172,1172,The paintings beside the doors,4,13
+1173,1173,The paintings beside the fence,4,13
+1174,1174,The paintings beside the garden,4,13
+1175,1175,The paintings beside the lamps,4,13
+1176,1176,The paintings beside the machines,4,13
+1177,1177,The paintings beside the offices,4,13
+1178,1178,The paintings beside the shelf,4,13
+1179,1179,The paintings beside the shelves,4,13
+1180,1180,The paintings beside the windows,4,13
+1181,1181,The paintings by the bench,4,13
+1182,1182,The paintings by the desk,4,13
+1183,1183,The paintings by the doors,4,13
+1184,1184,The paintings by the fence,4,13
+1185,1185,The paintings by the mountain,4,13
+1186,1186,The paintings by the office,4,13
+1187,1187,The paintings by the offices,4,13
+1188,1188,The paintings by the roads,4,13
+1189,1189,The paintings by the shelf,4,13
+1190,1190,The paintings by the windows,4,13
+1191,1191,The paintings near the garden,4,13
+1192,1192,The paintings near the lamps,4,13
+1193,1193,The paintings near the mountains,4,13
+1194,1194,The paintings near the offices,4,13
+1195,1195,The paintings near the table,4,13
+1196,1196,The paintings near the windows,4,13
+1197,1197,The paintings next to the bench,4,13
+1198,1198,The paintings next to the buildings,4,13
+1199,1199,The paintings next to the cabinet,4,13
+1200,1200,The paintings next to the garden,4,13
+1201,1201,The paintings next to the mountain,4,13
+1202,1202,The paintings next to the office,4,13
+1203,1203,The paintings next to the offices,4,13
+1204,1204,The paintings next to the river,4,13
+1205,1205,The paintings next to the rivers,4,13
+1206,1206,The paintings next to the wall,4,13
+1207,1207,The paintings next to the windows,4,13
+1208,1208,The paintings that the actor knows,4,13
+1209,1209,The paintings that the actor likes,4,13
+1210,1210,The paintings that the actor sees,4,13
+1211,1211,The paintings that the actors see,4,13
+1212,1212,The paintings that the actors watch,4,13
+1213,1213,The paintings that the artist helps,4,13
+1214,1214,The paintings that the artist likes,4,13
+1215,1215,The paintings that the artist sees,4,13
+1216,1216,The paintings that the artists help,4,13
+1217,1217,The paintings that the artists like,4,13
+1218,1218,The paintings that the artists watch,4,13
+1219,1219,The paintings that the boy knows,4,13
+1220,1220,The paintings that the boy likes,4,13
+1221,1221,The paintings that the boys help,4,13
+1222,1222,The paintings that the boys like,4,13
+1223,1223,The paintings that the boys see,4,13
+1224,1224,The paintings that the chef likes,4,13
+1225,1225,The paintings that the chef watches,4,13
+1226,1226,The paintings that the chefs see,4,13
+1227,1227,The paintings that the chefs watch,4,13
+1228,1228,The paintings that the girl sees,4,13
+1229,1229,The paintings that the girls know,4,13
+1230,1230,The paintings that the guard helps,4,13
+1231,1231,The paintings that the guards help,4,13
+1232,1232,The paintings that the guards know,4,13
+1233,1233,The paintings that the judge helps,4,13
+1234,1234,The paintings that the judge knows,4,13
+1235,1235,The paintings that the judge likes,4,13
+1236,1236,The paintings that the judge watches,4,13
+1237,1237,The paintings that the judges know,4,13
+1238,1238,The paintings that the judges like,4,13
+1239,1239,The paintings that the king helps,4,13
+1240,1240,The paintings that the king sees,4,13
+1241,1241,The paintings that the kings like,4,13
+1242,1242,The paintings that the kings see,4,13
+1243,1243,The paintings that the neighbors know,4,13
+1244,1244,The paintings that the neighbors like,4,13
+1245,1245,The paintings that the neighbors watch,4,13
+1246,1246,The paintings that the soldier knows,4,13
+1247,1247,The paintings that the soldier sees,4,13
+1248,1248,The paintings that the soldiers watch,4,13
+1249,1249,The paintings that the visitor helps,4,13
+1250,1250,The paintings that the visitor knows,4,13
+1251,1251,The paintings that the visitor watches,4,13
+1252,1252,The paintings that the visitors help,4,13
+1253,1253,The paintings that the visitors know,4,13
+1254,1254,The paintings that the visitors see,4,13
+1255,1255,The paintings that the visitors watch,4,13
+1256,1256,The picture,4,11
+1257,1257,The picture behind the benches,4,11
+1258,1258,The picture behind the building,4,11
+1259,1259,The picture behind the cabinets,4,11
+1260,1260,The picture behind the desk,4,11
+1261,1261,The picture behind the lamps,4,11
+1262,1262,The picture behind the roads,4,11
+1263,1263,The picture behind the tables,4,11
+1264,1264,The picture behind the tree,4,11
+1265,1265,The picture behind the wall,4,11
+1266,1266,The picture behind the walls,4,11
+1267,1267,The picture beside the bench,4,11
+1268,1268,The picture beside the building,4,11
+1269,1269,The picture beside the fence,4,11
+1270,1270,The picture beside the garden,4,11
+1271,1271,The picture beside the lamp,4,11
+1272,1272,The picture beside the lamps,4,11
+1273,1273,The picture beside the machines,4,11
+1274,1274,The picture beside the offices,4,11
+1275,1275,The picture beside the road,4,11
+1276,1276,The picture beside the roads,4,11
+1277,1277,The picture beside the shelf,4,11
+1278,1278,The picture beside the shelves,4,11
+1279,1279,The picture beside the windows,4,11
+1280,1280,The picture by the bench,4,11
+1281,1281,The picture by the desk,4,11
+1282,1282,The picture by the doors,4,11
+1283,1283,The picture by the fence,4,11
+1284,1284,The picture by the mountain,4,11
+1285,1285,The picture by the office,4,11
+1286,1286,The picture by the offices,4,11
+1287,1287,The picture by the roads,4,11
+1288,1288,The picture by the shelf,4,11
+1289,1289,The picture by the windows,4,11
+1290,1290,The picture near the benches,4,11
+1291,1291,The picture near the garden,4,11
+1292,1292,The picture near the lamps,4,11
+1293,1293,The picture near the mountains,4,11
+1294,1294,The picture near the offices,4,11
+1295,1295,The picture near the roads,4,11
+1296,1296,The picture near the window,4,11
+1297,1297,The picture near the windows,4,11
+1298,1298,The picture next to the bench,4,11
+1299,1299,The picture next to the building,4,11
+1300,1300,The picture next to the cabinet,4,11
+1301,1301,The picture next to the fences,4,11
+1302,1302,The picture next to the machines,4,11
+1303,1303,The picture next to the mountain,4,11
+1304,1304,The picture next to the office,4,11
+1305,1305,The picture next to the offices,4,11
+1306,1306,The picture next to the river,4,11
+1307,1307,The picture next to the rivers,4,11
+1308,1308,The picture next to the wall,4,11
+1309,1309,The picture next to the windows,4,11
+1310,1310,The picture that the actor helps,4,11
+1311,1311,The picture that the actor knows,4,11
+1312,1312,The picture that the actor sees,4,11
+1313,1313,The picture that the actors watch,4,11
+1314,1314,The picture that the artist helps,4,11
+1315,1315,The picture that the artist sees,4,11
+1316,1316,The picture that the artists help,4,11
+1317,1317,The picture that the artists like,4,11
+1318,1318,The picture that the artists watch,4,11
+1319,1319,The picture that the boy knows,4,11
+1320,1320,The picture that the boy likes,4,11
+1321,1321,The picture that the boy watches,4,11
+1322,1322,The picture that the boys see,4,11
+1323,1323,The picture that the boys watch,4,11
+1324,1324,The picture that the chef knows,4,11
+1325,1325,The picture that the chef likes,4,11
+1326,1326,The picture that the chef watches,4,11
+1327,1327,The picture that the chefs see,4,11
+1328,1328,The picture that the chefs watch,4,11
+1329,1329,The picture that the girl likes,4,11
+1330,1330,The picture that the girl sees,4,11
+1331,1331,The picture that the girls know,4,11
+1332,1332,The picture that the girls watch,4,11
+1333,1333,The picture that the guard helps,4,11
+1334,1334,The picture that the guards help,4,11
+1335,1335,The picture that the guards know,4,11
+1336,1336,The picture that the judge knows,4,11
+1337,1337,The picture that the judge likes,4,11
+1338,1338,The picture that the judge watches,4,11
+1339,1339,The picture that the judges know,4,11
+1340,1340,The picture that the judges like,4,11
+1341,1341,The picture that the king helps,4,11
+1342,1342,The picture that the king sees,4,11
+1343,1343,The picture that the kings help,4,11
+1344,1344,The picture that the kings like,4,11
+1345,1345,The picture that the kings see,4,11
+1346,1346,The picture that the kings watch,4,11
+1347,1347,The picture that the neighbor likes,4,11
+1348,1348,The picture that the neighbors know,4,11
+1349,1349,The picture that the neighbors watch,4,11
+1350,1350,The picture that the soldier knows,4,11
+1351,1351,The picture that the soldier sees,4,11
+1352,1352,The picture that the soldiers watch,4,11
+1353,1353,The picture that the visitor helps,4,11
+1354,1354,The picture that the visitor watches,4,11
+1355,1355,The picture that the visitors help,4,11
+1356,1356,The picture that the visitors see,4,11
+1357,1357,The picture that the visitors watch,4,11
+1358,1358,The pictures,4,12
+1359,1359,The pictures behind the benches,4,12
+1360,1360,The pictures behind the building,4,12
+1361,1361,The pictures behind the cabinets,4,12
+1362,1362,The pictures behind the desk,4,12
+1363,1363,The pictures behind the lamps,4,12
+1364,1364,The pictures behind the roads,4,12
+1365,1365,The pictures behind the tables,4,12
+1366,1366,The pictures behind the tree,4,12
+1367,1367,The pictures behind the wall,4,12
+1368,1368,The pictures behind the walls,4,12
+1369,1369,The pictures beside the bench,4,12
+1370,1370,The pictures beside the building,4,12
+1371,1371,The pictures beside the fence,4,12
+1372,1372,The pictures beside the garden,4,12
+1373,1373,The pictures beside the lamp,4,12
+1374,1374,The pictures beside the lamps,4,12
+1375,1375,The pictures beside the machines,4,12
+1376,1376,The pictures beside the offices,4,12
+1377,1377,The pictures beside the road,4,12
+1378,1378,The pictures beside the roads,4,12
+1379,1379,The pictures beside the shelf,4,12
+1380,1380,The pictures beside the shelves,4,12
+1381,1381,The pictures beside the windows,4,12
+1382,1382,The pictures by the bench,4,12
+1383,1383,The pictures by the desk,4,12
+1384,1384,The pictures by the doors,4,12
+1385,1385,The pictures by the fence,4,12
+1386,1386,The pictures by the mountain,4,12
+1387,1387,The pictures by the office,4,12
+1388,1388,The pictures by the offices,4,12
+1389,1389,The pictures by the roads,4,12
+1390,1390,The pictures by the shelf,4,12
+1391,1391,The pictures by the windows,4,12
+1392,1392,The pictures near the benches,4,12
+1393,1393,The pictures near the garden,4,12
+1394,1394,The pictures near the lamps,4,12
+1395,1395,The pictures near the mountains,4,12
+1396,1396,The pictures near the offices,4,12
+1397,1397,The pictures near the roads,4,12
+1398,1398,The pictures near the window,4,12
+1399,1399,The pictures near the windows,4,12
+1400,1400,The pictures next to the bench,4,12
+1401,1401,The pictures next to the building,4,12
+1402,1402,The pictures next to the cabinet,4,12
+1403,1403,The pictures next to the fences,4,12
+1404,1404,The pictures next to the machines,4,12
+1405,1405,The pictures next to the mountain,4,12
+1406,1406,The pictures next to the office,4,12
+1407,1407,The pictures next to the offices,4,12
+1408,1408,The pictures next to the river,4,12
+1409,1409,The pictures next to the rivers,4,12
+1410,1410,The pictures next to the wall,4,12
+1411,1411,The pictures next to the windows,4,12
+1412,1412,The pictures that the actor helps,4,12
+1413,1413,The pictures that the actor knows,4,12
+1414,1414,The pictures that the actor sees,4,12
+1415,1415,The pictures that the actors watch,4,12
+1416,1416,The pictures that the artist helps,4,12
+1417,1417,The pictures that the artist sees,4,12
+1418,1418,The pictures that the artists help,4,12
+1419,1419,The pictures that the artists like,4,12
+1420,1420,The pictures that the artists watch,4,12
+1421,1421,The pictures that the boy knows,4,12
+1422,1422,The pictures that the boy likes,4,12
+1423,1423,The pictures that the boy watches,4,12
+1424,1424,The pictures that the boys see,4,12
+1425,1425,The pictures that the boys watch,4,12
+1426,1426,The pictures that the chef knows,4,12
+1427,1427,The pictures that the chef likes,4,12
+1428,1428,The pictures that the chef watches,4,12
+1429,1429,The pictures that the chefs see,4,12
+1430,1430,The pictures that the chefs watch,4,12
+1431,1431,The pictures that the girl likes,4,12
+1432,1432,The pictures that the girl sees,4,12
+1433,1433,The pictures that the girls know,4,12
+1434,1434,The pictures that the girls watch,4,12
+1435,1435,The pictures that the guard helps,4,12
+1436,1436,The pictures that the guards help,4,12
+1437,1437,The pictures that the guards know,4,12
+1438,1438,The pictures that the judge knows,4,12
+1439,1439,The pictures that the judge likes,4,12
+1440,1440,The pictures that the judge watches,4,12
+1441,1441,The pictures that the judges know,4,12
+1442,1442,The pictures that the judges like,4,12
+1443,1443,The pictures that the king helps,4,12
+1444,1444,The pictures that the king sees,4,12
+1445,1445,The pictures that the kings help,4,12
+1446,1446,The pictures that the kings like,4,12
+1447,1447,The pictures that the kings see,4,12
+1448,1448,The pictures that the kings watch,4,12
+1449,1449,The pictures that the neighbor likes,4,12
+1450,1450,The pictures that the neighbors know,4,12
+1451,1451,The pictures that the neighbors watch,4,12
+1452,1452,The pictures that the soldier knows,4,12
+1453,1453,The pictures that the soldier sees,4,12
+1454,1454,The pictures that the soldiers watch,4,12
+1455,1455,The pictures that the visitor helps,4,12
+1456,1456,The pictures that the visitor watches,4,12
+1457,1457,The pictures that the visitors help,4,12
+1458,1458,The pictures that the visitors see,4,12
+1459,1459,The pictures that the visitors watch,4,12

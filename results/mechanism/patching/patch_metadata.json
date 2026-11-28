@@ -1,0 +1,62 @@
+{
+  "model": "EleutherAI/pythia-160m",
+  "revision": "50f5173d932e8e61f858120bcb800b97af589f46",
+  "seed": 0,
+  "same_number_donors": 3,
+  "layers": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "n_pairs": 238,
+  "n_recipients": 476,
+  "n_cases": 1904,
+  "condition_pair_counts": {
+    "pp": 112,
+    "rc": 112,
+    "simple": 14
+  },
+  "test_lemmas": [
+    "book",
+    "friend",
+    "leaf",
+    "letter",
+    "man",
+    "painting",
+    "picture"
+  ],
+  "pairing": "Same lemma/context/verb pair; only one aligned subject token differs; both donor-to-recipient directions",
+  "controls": "Three distinct other held-out lemmas; same number/context/verb pair/token length; selection independent of model outputs",
+  "activations": "Unquantized float32; layer 0 embeddings, layer L raw block L-1 output, last subject subtoken or last prefix token",
+  "device": "mps:0",
+  "batch_size": 64,
+  "bootstrap": 2000,
+  "uncertainty": "Paired recipient-lemma bootstrap, 7 clusters; donor reuse creates crossed dependence not fully represented",
+  "repository_commit": "c625120382f33b937b5982a753c877b084dd4ff5",
+  "packages": {
+    "torch": "2.15.0",
+    "transformers": "5.22.1",
+    "numpy": "2.5.4",
+    "pandas": "3.1.0"
+  },
+  "source_hashes": {
+    "src/patching.py": "033982288c06e13f1b57dcd09ae627bda3252bb1f32b1fa01f9c26b3d25035dc",
+    "src/run_patching.py": "ed15ef09a4eccfaba264e9381628035f60782e36c989c15e09b532aab6882c2a",
+    "src/interventions.py": "bdc78b6a53f1f69bcc93bd27f3562eebdb235b50301717754679979ac5401c43",
+    "src/activations.py": "1226fd0fd53304b39b4979ea59f5fc124fd28a47c361a2b837ab5f6e0e345cec",
+    "src/run_followups.py": "466d4973d7a3f919ce265a75b219d8bda88b33c1545b2c9a70ab09962d9ff588",
+    "data/agreement_template.jsonl": "e6cd5cabb0eaea603b3f9b1fbde3f23130830e6fbba0dc34c59a010c1e61bc91"
+  },
+  "cache_manifest_hash": "3ed385a131cd2cabd0beb3f089aef70ab121790e2d99bf95af2e820968186f4d",
+  "status": "complete"
+}
