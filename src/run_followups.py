@@ -1,4 +1,4 @@
-"""Track A follow-ups at the last token (docs/plan.md). Run: python -m src.run_followups <task>.
+"""Last-token follow-ups (docs/plan.md). Run: python -m src.run_followups <task>.
 
 Tasks:
   error_direction   B1: which number the model prefers after erasure (no model run)

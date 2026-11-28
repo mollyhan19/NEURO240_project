@@ -1,4 +1,4 @@
-"""CPU tests for Track A follow-ups; no model download."""
+"""CPU tests for last-token follow-ups; no model download."""
 import numpy as np
 import torch
 

@@ -1,5 +1,7 @@
 # Interventions guide
 
+This guide describes the original last-token causal runner. Position-specific erasure, attention and patching extensions are indexed in the [experimental design](plan.md) and [results catalogue](../results/README.md).
+
 Forward-pass concept erasure for grammatical number in `EleutherAI/pythia-160m`. The primary evaluation uses the controlled template test split. Numerical results and uncertainty summaries are in [interventions_results.md](interventions_results.md).
 
 ## Components
@@ -20,7 +22,7 @@ Forward-pass concept erasure for grammatical number in `EleutherAI/pythia-160m`.
 ## Layers, tokens and splits
 
 - Layer 0 is the embedding output. Layer L is output of block index L−1 (`model.gpt_neox.layers[L - 1]`), before final LayerNorm.
-- Interventions modify only the final real prefix token, `last`. Earlier tokens are not edited.
+- The original runner modifies the final real prefix token, `last`. `intervene()` also accepts a position callback, and `intervene_many()` applies simultaneous position-specific maps; see the mechanism runners for these extensions.
 - Inputs are `BOS + prefix`, without the target verb. Right padding preserves token positions; `attention_mask.sum(1) - 1` identifies the last prefix token.
 - Erasers and probes use training items only. Probe C is selected on validation nouns; behavioral results and reported probe accuracy use held-out test nouns.
 - Probe weights are already in raw activation coordinates. Do not apply an additional StandardScaler transformation during an intervention.

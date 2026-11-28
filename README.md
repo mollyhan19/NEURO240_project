@@ -2,9 +2,11 @@
 
 Neuro 240 Project #10: *Decodable vs. used: does a linear probe find what the model actually relies on?*
 
-Molly Han, Xiaoman Xu
-
 This project compares linear decodability of grammatical number with the behavioral effects of activation erasure in a causal language model. The primary experiment uses `EleutherAI/pythia-160m`, controlled subject–verb agreement templates, and noun-lemma-held-out evaluation. BLiMP provides an additional out-of-distribution probing evaluation.
+
+## Results and experiment index
+
+Start with the [verified evidence summary](results/mechanism/EVIDENCE.md), [validation checklist](results/mechanism/VALIDATION.md) and [experiment catalogue](results/README.md). The [experimental design](docs/plan.md) maps E1–E6 to implementations and outputs. Detailed methods, limitations and commands accompany each result directory.
 
 ## Layout
 
@@ -15,13 +17,23 @@ src/activations.py          residual-stream extraction and cache loaders
 src/probing.py              logistic probes, selectivity and cached re-probing
 src/erasure.py              cached LEACE and direction ablation
 src/interventions.py        forward-pass erasure and fresh linear re-probing
-src/run_interventions.py    validation, causal evaluation and controls
+src/run_interventions.py    original last-token causal sweep
+src/run_followups.py        last-token controls, layer windows and attention
+src/run_subject.py          subject-token erasure and precision checks
+src/run_joint.py            simultaneous subject/last erasure and recovery
+src/run_all_tokens.py       role-aligned all-token erasure and probes
+src/run_patching.py         bidirectional whole-state activation patching
+src/run_recovery_attention.py  joint LEACE/attention knockout
+src/run_directional_patching.py  probe-coordinate patching and controls
+src/validate_evidence.py    inference-free saved-evidence audit
 src/plots.py                probing and layer-wise result figures
 src/intervention_plots.py   behavioral and decodability figures
 notebooks/                  numbered notebooks importing from src/
 data/                       agreement template and BLiMP JSONL datasets
 results/                    baseline and probing results
-results/interventions/      causal results, erasers, checks and figures
+results/interventions/      original causal results and provenance
+results/followups/          last-token diagnostics and controls
+results/mechanism/          position, recovery and patching experiments
 docs/                       methods, results and references
 config.yaml                 model, paths and behavior-gate thresholds
 tests/                      lightweight intervention tests
@@ -39,7 +51,7 @@ tests/                      lightweight intervention tests
 
 - **Loading:** `scoring.load_model()` uses float32 and evaluation mode. The intervention runner supports `--revision` to pin model and tokenizer weights.
 - **Input:** `BOS + prefix`, without the target verb, via `scoring.encode_prefix()`.
-- **Positions:** `last` is the final real prefix token; `subj` is the last subject-noun token (templates only). `last` is the causal intervention position.
+- **Positions:** `last` is the final real prefix token; `subj` is the last subject-noun token (templates only). Experiments edit `last`, `subj`, both positions or all supported prefix positions; attention and patching experiments use the same alignment conventions.
 - **Layers:** layer 0 is embeddings; layer L is raw output of block index L−1, before final LayerNorm. Block outputs are captured with forward hooks because the final HF `hidden_states` entry includes LayerNorm.
 - **Readout:** correct-minus-incorrect verb logits at `last` for single-token targets. `scoring.continuation_logprob()` sums token log probabilities for multi-token continuations.
 - **Splits:** probes and erasers are fitted on train items, probe hyperparameters use validation items, and behavior is evaluated on test items.
@@ -55,21 +67,32 @@ Use Python 3.12 and run from the repository root:
 
 ```bash
 python3.12 -m venv .venv
-.venv/bin/python -m pip install -r results/interventions/requirements_notebook.txt
+.venv/bin/python -m pip install -r requirements.txt
 .venv/bin/python -m pytest tests/test_interventions.py -q
 .venv/bin/python -m src.run_interventions --layers 7 1 2 3 4 5 6 8 9 10 11 12 --revision 50f5173d932e8e61f858120bcb800b97af589f46 --output results/interventions_rerun
 ```
 
-The runner generates missing template/last caches, validates layer 7, evaluates all 12 blocks and saves per-item results, seeded controls, fresh post-erasure probes and figures. Use a new output directory for an independent run. Notebook `06_interventions.ipynb` displays the saved results; select the `.venv` kernel.
+The runner generates missing template/last caches, validates layer 7, evaluates all 12 blocks and saves per-item results, seeded controls, fresh post-erasure probes and figures. Use a new output directory for an independent run. Notebook `06_interventions.ipynb` displays the saved results; use a `.venv` kernel with `ipykernel` installed. The recorded notebook environment is available in `results/interventions/requirements_notebook.txt`.
 
 Notebooks 01–04 cover dataset generation, behavior gates, activation caching and probing. Notebook 05 generates the four-panel probing figure; notebook 06 presents the completed causal experiment. Colab setup cells use the repository URL and, when authentication is required, a `GITHUB_TOKEN` Colab secret. Activation-cache paths are configured in `config.yaml`.
 
 ## Results and interpretation
 
-On 238 held-out template examples, baseline agreement accuracy is 99.58%. LEACE reduces fresh same-layer linear decoding to 50% at all tested layers. Behavioral effects are small in early layers and substantially larger from layer 7 onward; at layer 12, LEACE reduces agreement accuracy to 60.92%. Random directions preserve baseline accuracy. Downstream re-probing shows recovery of linear decodability after a layer-7 intervention.
+In the original 238-item held-out template experiment, baseline agreement accuracy is 99.58%. The tested cached same-layer logistic probes reach 50% after LEACE; this is specific to the tested readout and fitting precision. Behavioral effects are small in early layers and substantially larger from layer 7 onward; at layer 12, LEACE reduces agreement accuracy to 60.92%. Random directions preserve baseline accuracy. Downstream re-probing shows recovery of linear decodability after a layer-7 intervention.
 
-Linear erasure does not remove all nonlinear information or information at unedited tokens. Targeted edits also tend to be larger than random-direction edits. These results characterize causal effects under the tested interventions, rather than establishing that a concept is globally unused when an effect is small.
+Linear erasure does not remove all nonlinear information or information at unedited tokens. Norm-matched follow-ups address edit magnitude, while calibrated probes and nonlinear diagnostics reveal remaining information in some conditions. These results characterize causal effects under the tested interventions, rather than establishing that a concept is globally unused when an effect is small.
 
 - [Intervention methods and output formats](docs/interventions_guide.md)
 - [Full numerical results, uncertainty and limitations](docs/interventions_results.md)
 - [References](docs/references.md)
+
+## Mechanism analyses and verification
+
+The mechanism experiments compare subject and last-token erasure, simultaneous and all-token edits, repeated erasure windows, bidirectional activation replacement, attention knockout after LEACE and probe-coordinate replacement. Their cohorts are distinct: 238 original templates, 224 PP/RC examples, 223 supported-frame examples, and 448 recipients from strict PP/RC pairs. Use each experiment's own matched baseline and fitting cohort.
+
+```bash
+.venv/bin/python -m pytest tests -q -p no:cacheprovider
+.venv/bin/python -m src.validate_evidence
+```
+
+Saved evidence can be checked without new language-model forward passes once the documented activation-cache dependencies are available. Experimental caches are ignored by Git and must be generated on a fresh machine. Current documentation-only source variants are described in `results/source_provenance.json`; archived run hashes remain the execution provenance. Initial probing exports do not record their original checkpoint revision, so compatibility is verified rather than assumed to be bitwise reproducible.

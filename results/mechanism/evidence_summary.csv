@@ -1,0 +1,200 @@
+experiment,cohort,metric,value,source,selection
+baseline,238 templates,accuracy,0.9957983193277311,results/interventions/baseline_scores.csv,all
+baseline,238 templates,mean_margin,3.6731585334329044,results/interventions/baseline_scores.csv,all
+E1,238 templates,acc,0.7647058823529411,results/mechanism/subject_summary.csv,L1; subj; leace; all
+E1,238 templates,effect,0.6682471688187287,results/mechanism/subject_summary.csv,L1; subj; leace; all
+E1,238 templates,acc,0.9747899159663865,results/mechanism/subject_summary.csv,L7; subj; leace; all
+E1,238 templates,effect,0.22206766209933126,results/mechanism/subject_summary.csv,L7; subj; leace; all
+E1,238 templates,acc,0.8907563025210085,results/mechanism/subject_summary.csv,L7; last; leace; all
+E1,238 templates,effect,0.513201590299855,results/mechanism/subject_summary.csv,L7; last; leace; all
+E1,238 templates,acc,0.6092436974789915,results/mechanism/subject_summary.csv,L12; last; leace; all
+E1,238 templates,effect,0.9316592759171645,results/mechanism/subject_summary.csv,L12; last; leace; all
+E2a,224 PP/RC,acc,0.7633928571428571,results/mechanism/non_simple/joint_summary.csv,L1; subj; leace; all
+E2a,224 PP/RC,effect,0.6774847754764008,results/mechanism/non_simple/joint_summary.csv,L1; subj; leace; all
+E2a,224 PP/RC,acc,0.9955357142857143,results/mechanism/non_simple/joint_summary.csv,L1; last; leace; all
+E2a,224 PP/RC,effect,-0.000789031970058085,results/mechanism/non_simple/joint_summary.csv,L1; last; leace; all
+E2a,224 PP/RC,acc,0.7633928571428571,results/mechanism/non_simple/joint_summary.csv,L1; subj+last; leace; all
+E2a,224 PP/RC,effect,0.6777326377308411,results/mechanism/non_simple/joint_summary.csv,L1; subj+last; leace; all
+E2a,224 PP/RC,acc,0.9151785714285714,results/mechanism/non_simple/joint_summary.csv,L6; subj; leace; all
+E2a,224 PP/RC,effect,0.3841976470459705,results/mechanism/non_simple/joint_summary.csv,L6; subj; leace; all
+E2a,224 PP/RC,acc,0.9821428571428571,results/mechanism/non_simple/joint_summary.csv,L6; last; leace; all
+E2a,224 PP/RC,effect,0.04375440226731375,results/mechanism/non_simple/joint_summary.csv,L6; last; leace; all
+E2a,224 PP/RC,acc,0.8928571428571429,results/mechanism/non_simple/joint_summary.csv,L6; subj+last; leace; all
+E2a,224 PP/RC,effect,0.4422595508526552,results/mechanism/non_simple/joint_summary.csv,L6; subj+last; leace; all
+E2a,224 PP/RC,acc,0.9866071428571429,results/mechanism/non_simple/joint_summary.csv,L7; subj; leace; all
+E2a,224 PP/RC,effect,0.1833736852375457,results/mechanism/non_simple/joint_summary.csv,L7; subj; leace; all
+E2a,224 PP/RC,acc,0.8616071428571429,results/mechanism/non_simple/joint_summary.csv,L7; last; leace; all
+E2a,224 PP/RC,effect,0.5706393010147861,results/mechanism/non_simple/joint_summary.csv,L7; last; leace; all
+E2a,224 PP/RC,acc,0.7455357142857143,results/mechanism/non_simple/joint_summary.csv,L7; subj+last; leace; all
+E2a,224 PP/RC,effect,0.7605263692967024,results/mechanism/non_simple/joint_summary.csv,L7; subj+last; leace; all
+E2a,224 PP/RC,acc,0.9955357142857143,results/mechanism/non_simple/joint_summary.csv,L9; subj; leace; all
+E2a,224 PP/RC,effect,0.21715479927178427,results/mechanism/non_simple/joint_summary.csv,L9; subj; leace; all
+E2a,224 PP/RC,acc,0.8258928571428571,results/mechanism/non_simple/joint_summary.csv,L9; last; leace; all
+E2a,224 PP/RC,effect,0.6105411029513741,results/mechanism/non_simple/joint_summary.csv,L9; last; leace; all
+E2a,224 PP/RC,acc,0.6919642857142857,results/mechanism/non_simple/joint_summary.csv,L9; subj+last; leace; all
+E2a,224 PP/RC,effect,0.8314175535942379,results/mechanism/non_simple/joint_summary.csv,L9; subj+last; leace; all
+E2a,224 PP/RC,acc,0.9955357142857143,results/mechanism/non_simple/joint_summary.csv,L12; subj; leace; all
+E2a,224 PP/RC,effect,0.0,results/mechanism/non_simple/joint_summary.csv,L12; subj; leace; all
+E2a,224 PP/RC,acc,0.5803571428571429,results/mechanism/non_simple/joint_summary.csv,L12; last; leace; all
+E2a,224 PP/RC,effect,0.9510012663963119,results/mechanism/non_simple/joint_summary.csv,L12; last; leace; all
+E2a,224 PP/RC,acc,0.5803571428571429,results/mechanism/non_simple/joint_summary.csv,L12; subj+last; leace; all
+E2a,224 PP/RC,effect,0.9510012663963119,results/mechanism/non_simple/joint_summary.csv,L12; subj+last; leace; all
+E2b,223 supported PP/RC,acc,0.7982062780269058,results/mechanism/all_tokens/all_token_summary.csv,L1; all; all
+E2b,223 supported PP/RC,effect,0.6609678050155818,results/mechanism/all_tokens/all_token_summary.csv,L1; all; all
+E2b,223 supported PP/RC,acc,0.7982062780269058,results/mechanism/all_tokens/all_token_summary.csv,L1; joint; all
+E2b,223 supported PP/RC,effect,0.652381643608992,results/mechanism/all_tokens/all_token_summary.csv,L1; joint; all
+E2b,223 supported PP/RC,acc,0.9955156950672646,results/mechanism/all_tokens/all_token_summary.csv,L1; norm_random; all
+E2b,223 supported PP/RC,effect,0.002315523315500556,results/mechanism/all_tokens/all_token_summary.csv,L1; norm_random; all
+E2b,223 supported PP/RC,acc,0.6905829596412556,results/mechanism/all_tokens/all_token_summary.csv,L4; all; all
+E2b,223 supported PP/RC,effect,0.7634848214858642,results/mechanism/all_tokens/all_token_summary.csv,L4; all; all
+E2b,223 supported PP/RC,acc,0.8834080717488789,results/mechanism/all_tokens/all_token_summary.csv,L4; joint; all
+E2b,223 supported PP/RC,effect,0.5115642577891442,results/mechanism/all_tokens/all_token_summary.csv,L4; joint; all
+E2b,223 supported PP/RC,acc,0.9937219730941705,results/mechanism/all_tokens/all_token_summary.csv,L4; norm_random; all
+E2b,223 supported PP/RC,effect,0.007329521879449907,results/mechanism/all_tokens/all_token_summary.csv,L4; norm_random; all
+E2b,223 supported PP/RC,acc,0.6412556053811659,results/mechanism/all_tokens/all_token_summary.csv,L6; all; all
+E2b,223 supported PP/RC,effect,0.8515509781639757,results/mechanism/all_tokens/all_token_summary.csv,L6; all; all
+E2b,223 supported PP/RC,acc,0.905829596412556,results/mechanism/all_tokens/all_token_summary.csv,L6; joint; all
+E2b,223 supported PP/RC,effect,0.4343960560289658,results/mechanism/all_tokens/all_token_summary.csv,L6; joint; all
+E2b,223 supported PP/RC,acc,0.9946188340807175,results/mechanism/all_tokens/all_token_summary.csv,L6; norm_random; all
+E2b,223 supported PP/RC,effect,0.013935218173371622,results/mechanism/all_tokens/all_token_summary.csv,L6; norm_random; all
+E2b,223 supported PP/RC,acc,0.6681614349775785,results/mechanism/all_tokens/all_token_summary.csv,L7; all; all
+E2b,223 supported PP/RC,effect,0.8479904614445196,results/mechanism/all_tokens/all_token_summary.csv,L7; all; all
+E2b,223 supported PP/RC,acc,0.7040358744394619,results/mechanism/all_tokens/all_token_summary.csv,L7; joint; all
+E2b,223 supported PP/RC,effect,0.7878222503217718,results/mechanism/all_tokens/all_token_summary.csv,L7; joint; all
+E2b,223 supported PP/RC,acc,0.9946188340807175,results/mechanism/all_tokens/all_token_summary.csv,L7; norm_random; all
+E2b,223 supported PP/RC,effect,0.00713035033745979,results/mechanism/all_tokens/all_token_summary.csv,L7; norm_random; all
+E2b,223 supported PP/RC,acc,0.6233183856502242,results/mechanism/all_tokens/all_token_summary.csv,L9; all; all
+E2b,223 supported PP/RC,effect,0.8851582643440085,results/mechanism/all_tokens/all_token_summary.csv,L9; all; all
+E2b,223 supported PP/RC,acc,0.6367713004484304,results/mechanism/all_tokens/all_token_summary.csv,L9; joint; all
+E2b,223 supported PP/RC,effect,0.8685979338864049,results/mechanism/all_tokens/all_token_summary.csv,L9; joint; all
+E2b,223 supported PP/RC,acc,0.9955156950672646,results/mechanism/all_tokens/all_token_summary.csv,L9; norm_random; all
+E2b,223 supported PP/RC,effect,0.01055896900296771,results/mechanism/all_tokens/all_token_summary.csv,L9; norm_random; all
+E2b,223 supported PP/RC,acc,0.547085201793722,results/mechanism/all_tokens/all_token_summary.csv,L12; all; all
+E2b,223 supported PP/RC,effect,0.9794254868479113,results/mechanism/all_tokens/all_token_summary.csv,L12; all; all
+E2b,223 supported PP/RC,acc,0.547085201793722,results/mechanism/all_tokens/all_token_summary.csv,L12; joint; all
+E2b,223 supported PP/RC,effect,0.9794254868479113,results/mechanism/all_tokens/all_token_summary.csv,L12; joint; all
+E2b,223 supported PP/RC,acc,0.9937219730941704,results/mechanism/all_tokens/all_token_summary.csv,L12; norm_random; all
+E2b,223 supported PP/RC,effect,0.015419619333142731,results/mechanism/all_tokens/all_token_summary.csv,L12; norm_random; all
+B3,238 templates,max_mean_margin_removal,0.006761087379991015,results/followups/sweep_summary.csv,norm_random
+B3,238 templates,min_mean_accuracy,0.9932773109243698,results/followups/sweep_summary.csv,norm_random
+B3,238 templates,max_mean_margin_removal,0.007269954149209279,results/followups/sweep_summary.csv,norm_random_data
+B3,238 templates,min_mean_accuracy,0.992436974789916,results/followups/sweep_summary.csv,norm_random_data
+E3,238 templates,acc,0.9789915966386554,results/followups/window_effects.csv,"[1,6]; leace"
+E3,238 templates,effect,0.054139790978258495,results/followups/window_effects.csv,"[1,6]; leace"
+E3,238 templates,acc,0.6470588235294118,results/followups/window_effects.csv,"[1,12]; leace"
+E3,238 templates,effect,0.8638286740273594,results/followups/window_effects.csv,"[1,12]; leace"
+E3,238 templates,acc,0.6050420168067226,results/followups/window_effects.csv,"[12,12]; leace"
+E3,238 templates,effect,0.931154904710882,results/followups/window_effects.csv,"[12,12]; leace"
+B1,224 PP/RC subset; full-cohort eraser,bias,0.7284366062709269,results/followups/error_direction_effects.csv,L7; leace
+B1,224 PP/RC subset; full-cohort eraser,subject,3.3096956525530126,results/followups/error_direction_effects.csv,L7; leace
+B1,224 PP/RC subset; full-cohort eraser,attractor,0.7071042742048005,results/followups/error_direction_effects.csv,L7; leace
+B1,224 PP/RC subset; full-cohort eraser,bias,0.1979631696428569,results/followups/error_direction_effects.csv,L7; none
+B1,224 PP/RC subset; full-cohort eraser,subject,7.182915823800221,results/followups/error_direction_effects.csv,L7; none
+B1,224 PP/RC subset; full-cohort eraser,attractor,0.9582759312221012,results/followups/error_direction_effects.csv,L7; none
+B1,224 PP/RC subset; full-cohort eraser,bias,0.5265301295689175,results/followups/error_direction_effects.csv,L12; leace
+B1,224 PP/RC subset; full-cohort eraser,subject,0.29044233049665125,results/followups/error_direction_effects.csv,L12; leace
+B1,224 PP/RC subset; full-cohort eraser,attractor,1.0254320417131702,results/followups/error_direction_effects.csv,L12; leace
+B1,224 PP/RC subset; full-cohort eraser,bias,0.1979631696428569,results/followups/error_direction_effects.csv,L12; none
+B1,224 PP/RC subset; full-cohort eraser,subject,7.182915823800221,results/followups/error_direction_effects.csv,L12; none
+B1,224 PP/RC subset; full-cohort eraser,attractor,0.9582759312221012,results/followups/error_direction_effects.csv,L12; none
+B2,238 templates,kl_other,0.022366123273968697,results/followups/collateral.csv,L7; leace
+B2,238 templates,d_good,-0.300253689289093,results/followups/collateral.csv,L7; leace
+B2,238 templates,d_bad,1.5848747491836548,results/followups/collateral.csv,L7; leace
+B2,238 templates,kl_other,0.07534586638212204,results/followups/collateral.csv,L12; leace
+B2,238 templates,d_good,-1.5553412437438965,results/followups/collateral.csv,L12; leace
+B2,238 templates,d_bad,1.8667994737625122,results/followups/collateral.csv,L12; leace
+B4,238 templates,test_acc,0.5,results/followups/downstream_reprobe_all.csv,erase7; probe7; leace
+B4,238 templates,test_acc,0.9495798319327731,results/followups/downstream_reprobe_all.csv,erase7; probe8; leace
+B4,238 templates,test_acc,0.907563025210084,results/followups/downstream_reprobe_all.csv,erase7; probe9; leace
+B4,238 templates,test_acc,0.9705882352941176,results/followups/downstream_reprobe_all.csv,erase7; probe10; leace
+B4,238 templates,test_acc,0.9663865546218487,results/followups/downstream_reprobe_all.csv,erase7; probe11; leace
+B4,238 templates,test_acc,0.9873949579831933,results/followups/downstream_reprobe_all.csv,erase7; probe12; leace
+E5 standalone,238 templates,acc,0.5462184873949579,results/followups/attention_knockout.csv,after_from; start1; subject
+E5 standalone,238 templates,effect,0.9108872008230507,results/followups/attention_knockout.csv,after_from; start1; subject
+E5 standalone,238 templates,acc,0.9705882352941176,results/followups/attention_knockout.csv,after_from; start7; subject
+E5 standalone,238 templates,effect,0.26898005877976694,results/followups/attention_knockout.csv,after_from; start7; subject
+E5 standalone,238 templates,acc,0.9957983193277311,results/followups/attention_knockout.csv,after_from; start8; subject
+E5 standalone,238 templates,effect,0.18601430843850464,results/followups/attention_knockout.csv,after_from; start8; subject
+E5 standalone,238 templates,acc,0.9831932773109243,results/followups/attention_knockout.csv,last_all; start0; subject
+E5 standalone,238 templates,effect,0.2634834887165637,results/followups/attention_knockout.csv,last_all; start0; subject
+E4,448 paired PP/RC recipients,opposite_margin_loss,0.34814712,results/mechanism/patching/patch_summary.csv,L6; last; opposite_number; pp_rc
+E4,448 paired PP/RC recipients,opposite_flip_given_correct,0.011286681715575621,results/mechanism/patching/patch_summary.csv,L6; last; opposite_number; pp_rc
+E4,448 paired PP/RC recipients,opposite_margin_loss,3.5291612,results/mechanism/patching/patch_summary.csv,L6; subj; opposite_number; pp_rc
+E4,448 paired PP/RC recipients,opposite_flip_given_correct,0.49435665914221216,results/mechanism/patching/patch_summary.csv,L6; subj; opposite_number; pp_rc
+E4,448 paired PP/RC recipients,opposite_margin_loss,4.7596,results/mechanism/patching/patch_summary.csv,L7; last; opposite_number; pp_rc
+E4,448 paired PP/RC recipients,opposite_flip_given_correct,0.8194130925507901,results/mechanism/patching/patch_summary.csv,L7; last; opposite_number; pp_rc
+E4,448 paired PP/RC recipients,opposite_margin_loss,1.8534515,results/mechanism/patching/patch_summary.csv,L7; subj; opposite_number; pp_rc
+E4,448 paired PP/RC recipients,opposite_flip_given_correct,0.09480812641083522,results/mechanism/patching/patch_summary.csv,L7; subj; opposite_number; pp_rc
+E4,448 paired PP/RC recipients,opposite_margin_loss,5.112798,results/mechanism/patching/patch_summary.csv,L9; last; opposite_number; pp_rc
+E4,448 paired PP/RC recipients,opposite_flip_given_correct,0.9142212189616253,results/mechanism/patching/patch_summary.csv,L9; last; opposite_number; pp_rc
+E4,448 paired PP/RC recipients,opposite_margin_loss,1.7398357,results/mechanism/patching/patch_summary.csv,L9; subj; opposite_number; pp_rc
+E4,448 paired PP/RC recipients,opposite_flip_given_correct,0.056433408577878104,results/mechanism/patching/patch_summary.csv,L9; subj; opposite_number; pp_rc
+E6,448 paired PP/RC recipients,margin_loss,-0.034673429079380584,results/mechanism/directional_patching/directional_summary.csv,L4; last; complement; pp_rc
+E6,448 paired PP/RC recipients,flip_given_correct,0.0,results/mechanism/directional_patching/directional_summary.csv,L4; last; complement; pp_rc
+E6,448 paired PP/RC recipients,margin_loss,0.01873533527982143,results/mechanism/directional_patching/directional_summary.csv,L4; last; full; pp_rc
+E6,448 paired PP/RC recipients,flip_given_correct,0.0,results/mechanism/directional_patching/directional_summary.csv,L4; last; full; pp_rc
+E6,448 paired PP/RC recipients,margin_loss,0.009647358622907361,results/mechanism/directional_patching/directional_summary.csv,L4; last; norm_random; pp_rc
+E6,448 paired PP/RC recipients,flip_given_correct,0.0013544018058690747,results/mechanism/directional_patching/directional_summary.csv,L4; last; norm_random; pp_rc
+E6,448 paired PP/RC recipients,margin_loss,0.057766631127441403,results/mechanism/directional_patching/directional_summary.csv,L4; last; probe; pp_rc
+E6,448 paired PP/RC recipients,flip_given_correct,0.0,results/mechanism/directional_patching/directional_summary.csv,L4; last; probe; pp_rc
+E6,448 paired PP/RC recipients,margin_loss,0.5220791845332032,results/mechanism/directional_patching/directional_summary.csv,L4; subj; complement; pp_rc
+E6,448 paired PP/RC recipients,flip_given_correct,0.011286681715575621,results/mechanism/directional_patching/directional_summary.csv,L4; subj; complement; pp_rc
+E6,448 paired PP/RC recipients,margin_loss,5.180411066517856,results/mechanism/directional_patching/directional_summary.csv,L4; subj; full; pp_rc
+E6,448 paired PP/RC recipients,flip_given_correct,0.871331828442438,results/mechanism/directional_patching/directional_summary.csv,L4; subj; full; pp_rc
+E6,448 paired PP/RC recipients,margin_loss,0.09848021384751673,results/mechanism/directional_patching/directional_summary.csv,L4; subj; norm_random; pp_rc
+E6,448 paired PP/RC recipients,flip_given_correct,0.00045146726862302486,results/mechanism/directional_patching/directional_summary.csv,L4; subj; norm_random; pp_rc
+E6,448 paired PP/RC recipients,margin_loss,4.397911061015486,results/mechanism/directional_patching/directional_summary.csv,L4; subj; probe; pp_rc
+E6,448 paired PP/RC recipients,flip_given_correct,0.7652370203160271,results/mechanism/directional_patching/directional_summary.csv,L4; subj; probe; pp_rc
+E6,448 paired PP/RC recipients,margin_loss,0.5720214736131417,results/mechanism/directional_patching/directional_summary.csv,L7; last; complement; pp_rc
+E6,448 paired PP/RC recipients,flip_given_correct,0.020316027088036117,results/mechanism/directional_patching/directional_summary.csv,L7; last; complement; pp_rc
+E6,448 paired PP/RC recipients,margin_loss,4.759599684763393,results/mechanism/directional_patching/directional_summary.csv,L7; last; full; pp_rc
+E6,448 paired PP/RC recipients,flip_given_correct,0.8194130925507901,results/mechanism/directional_patching/directional_summary.csv,L7; last; full; pp_rc
+E6,448 paired PP/RC recipients,margin_loss,0.040039841925432466,results/mechanism/directional_patching/directional_summary.csv,L7; last; norm_random; pp_rc
+E6,448 paired PP/RC recipients,flip_given_correct,0.0009029345372460497,results/mechanism/directional_patching/directional_summary.csv,L7; last; norm_random; pp_rc
+E6,448 paired PP/RC recipients,margin_loss,4.094614563125559,results/mechanism/directional_patching/directional_summary.csv,L7; last; probe; pp_rc
+E6,448 paired PP/RC recipients,flip_given_correct,0.6704288939051919,results/mechanism/directional_patching/directional_summary.csv,L7; last; probe; pp_rc
+E6,448 paired PP/RC recipients,margin_loss,0.3523863276083286,results/mechanism/directional_patching/directional_summary.csv,L7; subj; complement; pp_rc
+E6,448 paired PP/RC recipients,flip_given_correct,0.0,results/mechanism/directional_patching/directional_summary.csv,L7; subj; complement; pp_rc
+E6,448 paired PP/RC recipients,margin_loss,1.8534514504709823,results/mechanism/directional_patching/directional_summary.csv,L7; subj; full; pp_rc
+E6,448 paired PP/RC recipients,flip_given_correct,0.09480812641083522,results/mechanism/directional_patching/directional_summary.csv,L7; subj; full; pp_rc
+E6,448 paired PP/RC recipients,margin_loss,0.03588193089725167,results/mechanism/directional_patching/directional_summary.csv,L7; subj; norm_random; pp_rc
+E6,448 paired PP/RC recipients,flip_given_correct,0.0,results/mechanism/directional_patching/directional_summary.csv,L7; subj; norm_random; pp_rc
+E6,448 paired PP/RC recipients,margin_loss,1.5165125875483398,results/mechanism/directional_patching/directional_summary.csv,L7; subj; probe; pp_rc
+E6,448 paired PP/RC recipients,flip_given_correct,0.01805869074492099,results/mechanism/directional_patching/directional_summary.csv,L7; subj; probe; pp_rc
+E6,448 paired PP/RC recipients,margin_loss,0.3764163318371931,results/mechanism/directional_patching/directional_summary.csv,L9; last; complement; pp_rc
+E6,448 paired PP/RC recipients,flip_given_correct,0.009029345372460496,results/mechanism/directional_patching/directional_summary.csv,L9; last; complement; pp_rc
+E6,448 paired PP/RC recipients,margin_loss,5.112798403705357,results/mechanism/directional_patching/directional_summary.csv,L9; last; full; pp_rc
+E6,448 paired PP/RC recipients,flip_given_correct,0.9142212189616253,results/mechanism/directional_patching/directional_summary.csv,L9; last; full; pp_rc
+E6,448 paired PP/RC recipients,margin_loss,0.05973381601164899,results/mechanism/directional_patching/directional_summary.csv,L9; last; norm_random; pp_rc
+E6,448 paired PP/RC recipients,flip_given_correct,0.0013544018058690747,results/mechanism/directional_patching/directional_summary.csv,L9; last; norm_random; pp_rc
+E6,448 paired PP/RC recipients,margin_loss,4.705344461850795,results/mechanism/directional_patching/directional_summary.csv,L9; last; probe; pp_rc
+E6,448 paired PP/RC recipients,flip_given_correct,0.8126410835214447,results/mechanism/directional_patching/directional_summary.csv,L9; last; probe; pp_rc
+E6,448 paired PP/RC recipients,margin_loss,0.3612531826847099,results/mechanism/directional_patching/directional_summary.csv,L9; subj; complement; pp_rc
+E6,448 paired PP/RC recipients,flip_given_correct,0.0,results/mechanism/directional_patching/directional_summary.csv,L9; subj; complement; pp_rc
+E6,448 paired PP/RC recipients,margin_loss,1.739835733030357,results/mechanism/directional_patching/directional_summary.csv,L9; subj; full; pp_rc
+E6,448 paired PP/RC recipients,flip_given_correct,0.056433408577878104,results/mechanism/directional_patching/directional_summary.csv,L9; subj; full; pp_rc
+E6,448 paired PP/RC recipients,margin_loss,0.03861352661781529,results/mechanism/directional_patching/directional_summary.csv,L9; subj; norm_random; pp_rc
+E6,448 paired PP/RC recipients,flip_given_correct,0.0,results/mechanism/directional_patching/directional_summary.csv,L9; subj; norm_random; pp_rc
+E6,448 paired PP/RC recipients,margin_loss,1.4028761619850727,results/mechanism/directional_patching/directional_summary.csv,L9; subj; probe; pp_rc
+E6,448 paired PP/RC recipients,flip_given_correct,0.013544018058690745,results/mechanism/directional_patching/directional_summary.csv,L9; subj; probe; pp_rc
+E5 joint,224 PP/RC,interaction,0.6760360172816685,results/mechanism/recovery_attention/recovery_attention_contrasts.csv,L7; last; all_prior
+E5 joint,224 PP/RC,ci_low,0.6421172414507185,results/mechanism/recovery_attention/recovery_attention_contrasts.csv,L7; last; all_prior
+E5 joint,224 PP/RC,ci_high,0.7080465044294085,results/mechanism/recovery_attention/recovery_attention_contrasts.csv,L7; last; all_prior
+E5 joint,224 PP/RC,interaction,-0.025397436959402903,results/mechanism/recovery_attention/recovery_attention_contrasts.csv,L7; last; determiner
+E5 joint,224 PP/RC,ci_low,-0.03638308388846261,results/mechanism/recovery_attention/recovery_attention_contrasts.csv,L7; last; determiner
+E5 joint,224 PP/RC,ci_high,-0.014817919049944197,results/mechanism/recovery_attention/recovery_attention_contrasts.csv,L7; last; determiner
+E5 joint,224 PP/RC,interaction,0.12345504760742188,results/mechanism/recovery_attention/recovery_attention_contrasts.csv,L7; last; subject
+E5 joint,224 PP/RC,ci_low,0.08352229935782296,results/mechanism/recovery_attention/recovery_attention_contrasts.csv,L7; last; subject
+E5 joint,224 PP/RC,ci_high,0.16126641545976908,results/mechanism/recovery_attention/recovery_attention_contrasts.csv,L7; last; subject
+E6 baseline probe,448 paired PP/RC recipients,probe_accuracy,1.0,results/probe_directions_pythia-160m.npz,L1; subj; raw X@w+b>0; unquantized patch cache
+E6 baseline probe,448 paired PP/RC recipients,probe_accuracy,1.0,results/probe_directions_pythia-160m.npz,L4; subj; raw X@w+b>0; unquantized patch cache
+E6 baseline probe,448 paired PP/RC recipients,probe_accuracy,1.0,results/probe_directions_pythia-160m.npz,L6; subj; raw X@w+b>0; unquantized patch cache
+E6 baseline probe,448 paired PP/RC recipients,probe_accuracy,1.0,results/probe_directions_pythia-160m.npz,L7; subj; raw X@w+b>0; unquantized patch cache
+E6 baseline probe,448 paired PP/RC recipients,probe_accuracy,1.0,results/probe_directions_pythia-160m.npz,L9; subj; raw X@w+b>0; unquantized patch cache
+E6 baseline probe,448 paired PP/RC recipients,probe_accuracy,1.0,results/probe_directions_pythia-160m.npz,L12; subj; raw X@w+b>0; unquantized patch cache
+E6 baseline probe,448 paired PP/RC recipients,probe_accuracy,0.8214285714285714,results/probe_directions_pythia-160m.npz,L1; last; raw X@w+b>0; unquantized patch cache
+E6 baseline probe,448 paired PP/RC recipients,probe_accuracy,0.9709821428571429,results/probe_directions_pythia-160m.npz,L4; last; raw X@w+b>0; unquantized patch cache
+E6 baseline probe,448 paired PP/RC recipients,probe_accuracy,0.9575892857142857,results/probe_directions_pythia-160m.npz,L6; last; raw X@w+b>0; unquantized patch cache
+E6 baseline probe,448 paired PP/RC recipients,probe_accuracy,0.9977678571428571,results/probe_directions_pythia-160m.npz,L7; last; raw X@w+b>0; unquantized patch cache
+E6 baseline probe,448 paired PP/RC recipients,probe_accuracy,1.0,results/probe_directions_pythia-160m.npz,L9; last; raw X@w+b>0; unquantized patch cache
+E6 baseline probe,448 paired PP/RC recipients,probe_accuracy,0.9888392857142857,results/probe_directions_pythia-160m.npz,L12; last; raw X@w+b>0; unquantized patch cache

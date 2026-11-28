@@ -1,4 +1,4 @@
-"""Explanatory figure for the report (TA feedback): example sentences, token positions, and what
+"""Experimental setup figure: example sentences, token positions, and what
 LEACE vs. probe-direction ablation remove. Run: python -m src.setup_figure
 
 Writes results/followups/figures/fig_setup.{png,pdf}. All sentences are real dataset items;
@@ -34,10 +34,10 @@ ROWS = [
     ('probe (read number)', {SUBJ: 'probe', LAST: 'probe'}, 'done'),
     ('erase: last token (main run, B3–B5, E3)', {LAST: 'edit'}, 'done'),
     ('block attention to subject (E5)', {SUBJ: 'block'}, 'done'),
-    ('erase: subject (E1)', {SUBJ: 'edit'}, 'B'),
-    ('erase: subject + last (E2a)', {SUBJ: 'edit', LAST: 'edit'}, 'B'),
-    ('erase: all tokens (E2b)', {i: 'edit' for i in range(1, LAST + 1)}, 'B'),
-    ('patch plural → singular (E4)', {SUBJ: 'patch', LAST: 'patch'}, 'B'),
+    ('erase: subject (E1)', {SUBJ: 'edit'}, 'done'),
+    ('erase: subject + last (E2a)', {SUBJ: 'edit', LAST: 'edit'}, 'done'),
+    ('erase: all tokens (E2b)', {i: 'edit' for i in range(LAST + 1)}, 'done'),
+    ('patch both directions (E4)', {SUBJ: 'patch', LAST: 'patch'}, 'done'),
 ]
 
 
@@ -106,7 +106,7 @@ def _tokens(ax):
         x0 = -.6 + k * 2.4
         ax.plot(x0, -len(ROWS) - .35, m, ms=4.5, **kw)
         ax.text(x0 + .35, -len(ROWS) - .35, text, fontsize=6, va='center', color=INK)
-    ax.text(-.6, -len(ROWS) - 1.1, 'grey rows: Track B experiments', va='center', fontsize=6, color=MUTED)
+    ax.text(-.6, -len(ROWS) - 1.1, 'patch marks: subject OR last, one position per run', va='center', fontsize=6, color=MUTED)
 
 
 def _toy(seed=0, n=300):
@@ -136,9 +136,9 @@ def _erasure_panels(axes):
             ax.text(u[0] + lim * .08, u[1], 'probe\ndirection', color=ORANGE, fontsize=6, ha='left', va='center')
         ax.set_xlim(-lim, lim); ax.set_ylim(-lim * .6, lim * .6)
         ax.set_xticks([]); ax.set_yticks([]); ax.set_aspect('equal'); ax.grid(False)
-        ax.set_title(f'{name}\nfresh probe: {acc(Z):.0%} (chance 50%)', fontsize=7, fontweight='normal', loc='center')
+        ax.set_title(f'{name}\nin-sample probe: {acc(Z):.0%} (majority {max(y.mean(),1-y.mean()):.0%})', fontsize=7, fontweight='normal', loc='center')
     axes[1].text(0, -lim * .82, 'one direction removed;\nclass means still differ', ha='center', fontsize=6, color=MUTED)
-    axes[2].text(0, -lim * .82, 'all linear number information\nremoved; class means coincide', ha='center',
+    axes[2].text(0, -lim * .82, 'empirical class means coincide;\nresidual information not excluded', ha='center',
                  fontsize=6, color=MUTED)
 
 

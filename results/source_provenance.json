@@ -1,0 +1,29 @@
+{
+  "description": "Source identities for archived experiment execution and current documented code. Docstrings/comments are excluded only from the executable AST fingerprint; execution byte hashes remain unchanged in run metadata.",
+  "sources": [
+    {
+      "path": "src/run_followups.py",
+      "execution_sha256": "466d4973d7a3f919ce265a75b219d8bda88b33c1545b2c9a70ab09962d9ff588",
+      "source_sha256": "9a47adf8ac0395e65c55c2942d7fabe4a323be3b9a4143a8a528de9343ce11f0",
+      "executable_ast_sha256": "e942a506100eb6521919fa9e3fc2871e614e71c4c9f9b54447782f690a8e4814",
+      "scope": "Docstring-only source variation; executable AST unchanged.",
+      "ast_format_python": "3.12"
+    },
+    {
+      "path": "tests/test_followups.py",
+      "execution_sha256": "af0656d624903ac9048927db8c52f643287cfe0033e662a674478837a03a3de4",
+      "source_sha256": "b5dea397d30201ee7be4288a7e9b1b10ccbf4e5c8234970ca65d5c72e297fecf",
+      "executable_ast_sha256": "630e8ddeeda6148ea927e57f764128f9bd076d02117c25985ae14f7086465ac2",
+      "scope": "Docstring-only source variation; executable AST unchanged.",
+      "ast_format_python": "3.12"
+    },
+    {
+      "path": "src/setup_figure.py",
+      "execution_sha256": "143aaa110cb5c8e11bb038bec11108a294e479cfd85f7dd507f442c6bfbf9f15",
+      "source_sha256": "9f2879dc5350b9e795bebf360f1075d59596057ada355ba4281262718ff57ed9",
+      "executable_ast_sha256": "1ea378deadab42e53f229f178c3b451e9e2535d4735b0305a73dc34ea734ab86",
+      "scope": "Docstring-only source variation; executable AST unchanged.",
+      "ast_format_python": "3.12"
+    }
+  ]
+}
