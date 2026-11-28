@@ -103,7 +103,7 @@ Two independent tracks, split by **which token is edited**. Neither track uses t
 ### Rules that keep the tracks independent
 
 - **Code:** only Person B edits `src/interventions.py`. Person A puts new code in a separate module (e.g. `src/run_followups.py`) and implements the norm-matched control as a wrapper around `AffineEdit`. Neither person edits README or shared notebooks until Monday.
-- **Outputs:** A → `results/followups/`, B → `results/mechanism/`, each with its own figures. Commit to your own branch and merge whenever ready; no file overlaps, so no conflicts.
+- **Outputs:** A → `results/followups/`, B → `results/mechanism/`, each with its own figures. Both commit directly to `main`, working at the same time; since the tracks touch no common files, run `git pull --rebase origin main` before each `git push` and there will be no conflicts.
 - **Done means:** by Sunday night, each person's folder has result CSVs, figures, and a short `NOTES.md` (what was run, 3–5 bullet findings, one-sentence caption per figure). This makes Monday assembly, not analysis.
 
 ### Monday: report together
