@@ -39,8 +39,8 @@ The [evidence summary](../results/mechanism/EVIDENCE.md) gives verified findings
 | Question | Addressed by | State |
 |---|---|---|
 | Which heads or local transformations transfer number to the last token and contribute to recovery after erasure? | H2–H4 | Transfer: mainly head L7H4 (H2–H3, direct projection); causal test (H4) pending. Recovery: late subject-reading heads are candidates. |
-| How much recovery reflects weak residual linear information versus nonlinear information? | R1 | Open |
-| How do recovered number directions differ geometrically and causally from the original probe directions? | H1 (geometry) | Geometry answered: same direction, at about one-third strength. Causal comparison not run. |
+| How much recovery reflects weak residual linear information versus nonlinear information? | R1 (after erasure, and with later attention blocked) | Open |
+| How do recovered number directions differ geometrically and causally from the original probe directions? | H1 (geometry), R4 (causal) | Geometry answered: same direction, at about one-third strength. Causal comparison planned (R4). |
 
 Out of scope: see [Future directions](#future-directions-report-only-not-run). BLiMP is used for probing and baseline behavior only.
 
@@ -71,24 +71,33 @@ Each task writes to its own folder; every folder has a `NOTES.md` that opens wit
 | H4 | **Causal head test.** Patch top-k heads' outputs at the last token from the opposite-number donor (E4 strict pairs), and mean-ablate them separately. Compare with k random heads from the same layers. Report margin loss and flip rate as functions of k. Build the infrastructure first, using heads selected by attention to the subject; switch to the H2 ranking when it is available. | Person B | `src/patching.py` pairs; H2 ranking | Figure: margin loss vs k (top vs random heads) | Not started. **H2 ranking ready:** `results/mechanism/heads/head_scores.csv` (column `rank`); suggested contrasts in [notes](../results/mechanism/heads/NOTES.md#handoff-to-h4). |
 | F1 | **Erasure split by attractor congruence.** For subject and last-token LEACE separately: accuracy and mean margin vs erasure layer, split into congruent and incongruent attractors. Distinguish failure modes: mean margin near 0 (blind guess) versus negative margin on incongruent items (shift to attractor number). Show the item margin distribution at representative layers. No new runs required. | Person B | `results/followups/sweep_item_scores.csv`, `results/mechanism/subject_item_scores.csv` (both include `congruent`) | Two-panel figure | Not started |
 | F2 | **Missing knockout condition and per-item knockout scores.** Rerun the Fig. 2 knockouts, saving item-level scores, and add *last token → subject, layers L–12*. Apply the F1 congruence split to the all-later-tokens curve. | Person B | `src/mechanisms.py` / attention knockout runner | Updated Fig. 2 (4 conditions) plus congruence panel | Not started |
+| F3 | **Figure inventory** (TF: numbers scattered in the text should be figures). List every number in the interim report text and map it to an existing figure (`results/followups/figures`, `results/mechanism/*/figures`) or a needed new one. Covers joint erasure, all-token erasure (85% vs 43%), recovery decoding (95% / 99%), attention knockout × LEACE (E5), subject vs attractor influence (7.2 → 3.3 logits) and patching flip rates. Make missing figures that existing results support; list the rest for R2. | Person A | Interim report; existing results and figures | Inventory table (number → figure) plus any new figures | Not started |
 
 Status values: Not started / In progress / **Done** (date, one-line result, link to notes).
 
 Dependencies and checkpoints:
 - **Sat 12-05 evening sync:** Person A hands the H2 ranking to Person B for H4. Review H1 and F1 together.
 - **Sun 12-06 12:00:** figures frozen for the slides. After that, both prepare slides.
-- Planned presentation figures: setup (existing), erasure dissociation with F1 congruence split, Fig. 2 with F2, directional patching (existing Fig. 3), H1 geometry, H2–H4 head results.
+- Planned presentation figures: setup (existing), erasure dissociation with F1 congruence split, Fig. 2 with F2, directional patching (existing Fig. 3), H1 geometry, H2–H4 head results, plus figures identified by F3.
 
 ## Phase 2 — 12-07 to 12-14
 
 | ID | Task | Owner | Deliverable | Status |
 |---|---|---|---|---|
-| R1 | **Residual information after LEACE.** On held-out sentences immediately after erasure: class-mean difference versus within-class variance and norm differences, per layer. Distinguishes weak residual linear information (small mean gap) from equal-mean spread differences that LayerNorm or MLPs can make decodable again. Time limit: about half a day. | Person B | Small panel or table | Not started |
+| R1 | **Residual information after LEACE.** On held-out sentences immediately after erasure: class-mean difference versus within-class variance and norm differences, per layer. Distinguishes weak residual linear information (small mean gap) from equal-mean spread differences that LayerNorm or MLPs can make decodable again. Run in two conditions: (a) right after layer-7 last-token LEACE; (b) LEACE plus blocking all later last-token attention to earlier tokens (E5; final-layer decoding still 87.95%), as asked in interim next step 2. Time limit: about half a day. | Person B | Small panel or table | Not started |
 | R2 | **Unified summary figure.** Decodability and causal effect by position × layer in one figure, consolidating probing, erasure, patching and head results. | Person A | Summary figure (report Fig. 1 or closing figure) | Not started |
 | R3 | Full tokenization rerun, **only if** P1 shows a material difference. | Person A | Updated results | **Not needed** (P1: no material difference). |
+| R4 | **Causal effect of the recovered direction** (interim next step 1). After layer-7 last-token LEACE, patch only the component along the recovered direction (H1) at layers 8–11 from opposite-number donors, as in E6. Compare with the orthogonal complement and norm-matched random directions. Question: does the weak recovered signal (about 1/3 strength) still drive the remaining agreement? If not run, move to Future directions. | Person A | Margin loss vs layer, recovered direction vs controls | Not started |
 | W1 | **Final report** in LaTeX (NeurIPS template): abstract, introduction, related work, methods (cite software, model, LEACE, BLiMP), results, discussion, AI reflection (tools used, what for, where they helped or did not, how output was checked, e.g. `tests/` and `VALIDATION.md`), references. Each person writes the methods and results for their own tasks. | Person A + Person B | PDF on Canvas | Not started |
 | W2 | **Code bonus:** README describing each file and how to run it; verify that the public repo opens in a private browser window. | Person A + Person B | Repo link | Not started |
 | W3 | **Demo video bonus (optional):** 2–3 min screen recording running one erasure and one patch in a notebook. | Person A + Person B | Video | Not started |
+
+## Optional extensions (only if time allows)
+
+| ID | Task | Owner | Why | Status |
+|---|---|---|---|---|
+| H5 | **Upstream writers.** Which heads write subject number onto the word right after the subject (preposition / "that") before layer 7? Same direct-projection and source decomposition as H2–H3, at that position. | Person A | L7H4 reads more than half its number from that word; this would complete the route subject → following word → last token. | Not started |
+| H4b | **Late heads and recovery.** After layer-7 last-token LEACE, ablate the late subject-reading heads (L10H3, L12H7, L12H11) and measure how much decoding and agreement recovery remains. | Person B | Tests a candidate mechanism for the recovery that E5 left unresolved. | Not started |
 
 ## Future directions (report only, not run)
 
