@@ -14,6 +14,44 @@
 | [mechanism/patching](mechanism/patching/NOTES.md) | Strict bidirectional whole-state replacement and same-number lexical controls | 448 PP/RC recipients; 28 simple recipients are separate checks |
 | [mechanism/recovery_attention](mechanism/recovery_attention/NOTES.md) | LEACE × downstream last-query attention knockout | 224 PP/RC items, with existing PP/RC train-fitted erasers |
 | [mechanism/directional_patching](mechanism/directional_patching/NOTES.md) | Original probe coordinate, complementary coordinate and norm-matched random patches | Same 448 PP/RC recipients as full patching |
+| [mechanism/geometry](mechanism/geometry/NOTES.md) | H1: number-direction geometry across positions and layers; direction after layer-7 erasure | Directions fit on train; transfer scored on held-out (val + test) items |
+| [mechanism/heads](mechanism/heads/NOTES.md) | H2/H3: per-head number written into the last token and the tokens each head reads | PP/RC; 927 train, 416 held-out (val + test) |
+| [mechanism/tokenization](mechanism/tokenization/NOTES.md) | P1: multi-token noun audit; probe and headline-result robustness | All templates; 69 affected items (7 test) |
+| [mechanism/figure_inventory](mechanism/figure_inventory/NOTES.md) | F3: interim-report numbers mapped to figures; two new figures | Reuses the E5 and E6 cohorts |
+
+## Story map
+
+Which results carry the argument, which are controls, and which are kept only for reproducibility. Paths are under `results/`. Figure choices for slides are tracked in [figure_inventory](mechanism/figure_inventory/NOTES.md).
+
+### Core story (slides and main text)
+
+| Question | Answer in one line | Figures | Notes |
+|---|---|---|---|
+| Is number decodable, and is it used? | Decodable at every layer; erasing it at the last token only hurts agreement from layer 7 on | `figures/fig_main.png` (a–b), `interventions/figures/fig_decodability_causal.png`, `interventions/figures/fig_causal.png` | [archived E1 write-up](../docs/interventions_results.md) |
+| Does erased number come back? | Yes, within one layer, in the original direction at reduced strength | `followups/figures/fig_recovery_heatmap.png`, `mechanism/geometry/figures/fig_direction_summary.png`, `fig_direction_geometry.png` | [followups](followups/NOTES.md), [geometry](mechanism/geometry/NOTES.md) |
+| Where does the model read number from? | Subject token early (layers 1–6), last token from layer 7; both together matter most | `mechanism/figures/fig_subject.png`, `mechanism/non_simple/figures/fig_joint.png`, `mechanism/all_tokens/figures/fig_all_tokens.png`, `mechanism/patching/figures/fig_patching.png` | [subject](mechanism/NOTES.md), [all_tokens](mechanism/all_tokens/NOTES.md), [patching](mechanism/patching/NOTES.md) |
+| How does it reach the verb? | Attention from the last token to the subject, mostly head L7H4; the probe direction carries most of the causal effect | `followups/figures/fig_attention_knockout.png`, `mechanism/recovery_attention/figures/fig_recovery_attention.png`, `mechanism/heads/figures/fig_heads.png`, `mechanism/directional_patching/figures/fig_directional_patching.png` | [recovery_attention](mechanism/recovery_attention/NOTES.md), [heads](mechanism/heads/NOTES.md), [directional_patching](mechanism/directional_patching/NOTES.md) |
+
+### Controls and robustness (appendix)
+
+- Edit size and side effects: `followups/figures/fig_norm_matched.png`, `fig_collateral.png`, `fig_error_direction.png`.
+- Erasure windows (E3): `followups/figures/fig_windows.png`.
+- Joint erasure detail: `mechanism/non_simple/figures/fig_factorial.png`, `fig_joint_recovery.png`.
+- Per-position probes after erasure: `mechanism/all_tokens/figures/fig_position_erasure.png`.
+- Patching by structure: `mechanism/patching/figures/fig_patching_conditions.png`.
+- New figures for interim numbers: `mechanism/figure_inventory/figures/fig_recovery_decoding.png`, `fig_directional_asymmetry.png`.
+- Robustness: [tokenization](mechanism/tokenization/NOTES.md) (multi-token nouns), precision checks in [subject notes](mechanism/NOTES.md#precision-check).
+- Setup diagram: `followups/figures/fig_setup.png` (interim Fig. 1).
+
+### Kept for reproducibility, do not cite
+
+- `mechanism/figures/fig_joint.png`, `fig_joint_recovery.png` and the `joint_*` files at the top of `mechanism/`: all 238 items, including simple sentences where the subject is the last token. Use the `non_simple` versions instead.
+- `mechanism/precision_*`, `subject_precision.csv`: fitting-precision compatibility checks.
+- `followups/figures/fig_attention.png`: panel c repeats `fig_attention_knockout.png`.
+- `erasers/` folders: fitted maps reused by later runs.
+- `source_provenance.json`, `mechanism/evidence_summary.csv`, `mechanism/evidence_validation.json`: audit records from `src/validate_evidence.py`.
+
+Do not move or rename result files: `src/validate_evidence.py` and later runners read them by path.
 
 ## File conventions
 

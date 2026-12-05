@@ -1,5 +1,7 @@
 # Causal interventions + controls
 
+> **Archived (2026-11-03).** This is the write-up of the first last-token causal sweep (E1), kept for its full tables and method details. For current cross-experiment numbers use [EVIDENCE.md](../results/mechanism/EVIDENCE.md); for how results fit the story see the [story map](../results/README.md#story-map).
+
 Last updated: 2026-11-03.
 
 ## TL;DR

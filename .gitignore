@@ -13,3 +13,8 @@ __pycache__/
 # local session history and test cache
 .Rhistory
 .pytest_cache/
+
+# local course documents (not part of the code deliverable)
+PHY240 Interim Report.md
+PHY240 Midterm Report.md
+NEURO240_PHYS240_Final_Report_Instructions_share.pdf

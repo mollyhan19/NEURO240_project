@@ -6,37 +6,49 @@ This project compares linear decodability of grammatical number with the behavio
 
 ## Results and experiment index
 
-Start with the [verified evidence summary](results/mechanism/EVIDENCE.md), [validation checklist](results/mechanism/VALIDATION.md) and [experiment catalogue](results/README.md). The [experimental design](docs/plan.md) maps E1–E6 to implementations and outputs. Detailed methods, limitations and commands accompany each result directory.
+Start with the [story map](results/README.md#story-map), which says which results carry the argument and which are controls or archive. Then see the [verified evidence summary](results/mechanism/EVIDENCE.md), [validation checklist](results/mechanism/VALIDATION.md) and [experiment catalogue](results/README.md). The [experimental design](docs/plan.md) maps E1–E6 to implementations and outputs. Detailed methods, limitations and commands accompany each result directory.
 
 ## Layout
 
 ```text
+Shared code
+src/config.py               paths and settings from config.yaml
 src/data.py                 agreement datasets, splits and control labels
 src/scoring.py              model loading, token positions and behavioral scoring
 src/activations.py          residual-stream extraction and cache loaders
 src/probing.py              logistic probes, selectivity and cached re-probing
 src/erasure.py              cached LEACE and direction ablation
 src/interventions.py        forward-pass erasure and fresh linear re-probing
-src/run_interventions.py    original last-token causal sweep
-src/run_followups.py        last-token controls, layer windows and attention
-src/run_subject.py          subject-token erasure and precision checks
-src/run_joint.py            simultaneous subject/last erasure and recovery
-src/run_all_tokens.py       role-aligned all-token erasure and probes
-src/run_patching.py         bidirectional whole-state activation patching
-src/run_recovery_attention.py  joint LEACE/attention knockout
-src/run_directional_patching.py  probe-coordinate patching and controls
-src/validate_evidence.py    inference-free saved-evidence audit
-src/plots.py                probing and layer-wise result figures
+src/token_roles.py          role- and subtoken-aligned prefix slots (all-token erasure)
+src/patching.py             strict number minimal pairs and whole-activation replacement
+src/mechanisms.py           recovery-pathway masks and patch components
+src/plots.py                shared plot style; probing and layer-wise figures
 src/intervention_plots.py   behavioral and decodability figures
-notebooks/                  numbered notebooks importing from src/
+
+Experiment runners (outputs in results/, see results/README.md)
+src/run_interventions.py    E1: original last-token causal sweep
+src/run_followups.py        last-token controls, layer windows and attention knockout
+src/run_subject.py          subject-token erasure and precision checks
+src/run_joint.py            E2a: simultaneous subject + last erasure and recovery
+src/factorial.py            E2a: 2 x 2 interaction from saved scores (no model runs)
+src/run_all_tokens.py       E2b: role-aligned all-token erasure and probes
+src/run_patching.py         E4: bidirectional whole-state activation patching
+src/run_recovery_attention.py  E5: LEACE x downstream attention knockout
+src/run_directional_patching.py  E6: probe-coordinate patching and controls
+src/run_geometry.py         H1: number-direction geometry across positions and layers
+src/run_heads.py            H2/H3: attention heads that write number into the last token
+src/run_tokenization.py     P1: multi-token noun audit and robustness
+src/fig_inventory.py        F3: figures for interim numbers that had none
+src/setup_figure.py         experimental setup figure (interim Fig. 1)
+src/validate_evidence.py    inference-free saved-evidence audit
+
+notebooks/                  01-02 build the dataset and activation cache; 03-06 probes, figures, interventions
 data/                       agreement template and BLiMP JSONL datasets
-results/                    baseline and probing results
-results/interventions/      original causal results and provenance
-results/followups/          last-token diagnostics and controls
-results/mechanism/          position, recovery and patching experiments
-docs/                       methods, results and references
+results/                    all saved results; start at results/README.md
+docs/plan.md                experiment design, final-phase plan and status
+docs/                       also references and the archived E1 write-up
 config.yaml                 model, paths and behavior-gate thresholds
-tests/                      lightweight intervention tests
+tests/                      lightweight CPU tests (no model download)
 ```
 
 ## Data and evaluation
@@ -83,7 +95,7 @@ In the original 238-item held-out template experiment, baseline agreement accura
 Linear erasure does not remove all nonlinear information or information at unedited tokens. Norm-matched follow-ups address edit magnitude, while calibrated probes and nonlinear diagnostics reveal remaining information in some conditions. These results characterize causal effects under the tested interventions, rather than establishing that a concept is globally unused when an effect is small.
 
 - [Intervention methods and output formats](docs/interventions_guide.md)
-- [Full numerical results, uncertainty and limitations](docs/interventions_results.md)
+- [Archived E1 write-up: numerical results, uncertainty and limitations](docs/interventions_results.md) (superseded by `results/mechanism/EVIDENCE.md` for cross-experiment numbers)
 - [References](docs/references.md)
 
 ## Mechanism analyses and verification
