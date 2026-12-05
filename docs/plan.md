@@ -11,7 +11,9 @@ The project tests whether grammatical number that is linearly decodable from Pyt
 - Evaluation: noun-lemma-held-out splits, matched per-item baselines, agreement accuracy and correct-minus-incorrect verb logit margins. Cohort sizes differ by experiment and must remain explicit.
 - Statistical summaries: paired noun-lemma bootstrap intervals, with seed variability reported separately. Seven held-out lemmas limit generalization.
 
-## Experiments and outputs
+## Completed experiments (through the interim report)
+
+All experiments below are complete. Final-phase tasks and their status are tracked in the [final phase plan](#final-phase-plan-post-interim).
 
 | Experiment | Intervention or diagnostic | Implementation | Results |
 |---|---|---|---|
@@ -32,10 +34,56 @@ Directly measured effects establish causal sensitivity under the specified inter
 
 The [evidence summary](../results/mechanism/EVIDENCE.md) gives verified findings; the [validation checklist](../results/mechanism/VALIDATION.md) records cohort definitions, precision checks, control limitations and reproducibility qualifications.
 
-## Open scientific questions
+## Open scientific questions (from the interim report)
 
-- Which heads or local transformations contribute to recovery after erasure?
-- How much recovery reflects weak residual linear readout versus nonlinear information?
-- How do recovered number directions differ geometrically and causally from the original probe directions?
+| Question | Addressed by | State |
+|---|---|---|
+| Which heads or local transformations transfer number to the last token and contribute to recovery after erasure? | H2–H4 | Open |
+| How much recovery reflects weak residual linear information versus nonlinear information? | R1 | Open |
+| How do recovered number directions differ geometrically and causally from the original probe directions? | H1 (geometry) | Geometry answered: same direction, at about one-third strength. Causal comparison not run. |
 
-Additional models, concepts and training dynamics are outside the completed experiment scope. BLiMP is used for probing and baseline behavior; forward-pass BLiMP intervention evaluation has not been performed.
+Out of scope: see [Future directions](#future-directions-report-only-not-run). BLiMP is used for probing and baseline behavior only.
+
+# Final phase plan (post-interim)
+
+Milestones: **Phase 1 complete Sun 2026-12-06 12:00** (presentation on Mon 2026-12-07); Phase 2 from 2026-12-07 until the final report deadline (Mon 2026-12-14, LaTeX, 8–10 pages NeurIPS style). Phase 1 covers the interim-feedback requirements needed for the presentation; Phase 2 covers the additional analyses and the report. Remaining items are reported as future directions.
+
+Central claim: a linear probe can identify a causally effective number direction, but the causal relevance of that direction depends on position and layer. Number is carried at the subject through layers 1–6 and transferred to the last token around layers 6–7, which explains why early last-token erasure has little behavioral effect.
+
+## Phase 1 — required by Sun 12-06 12:00
+
+| ID | Task | Owner | Inputs | Deliverable | Status |
+|---|---|---|---|---|---|
+| P1 | **Tokenization audit.** Four nouns are multi-token under the GPT-NeoX tokenizer: *geese* (subject; 17 train items), *benches*, *desks*, *fences* (attractors; 55 items, 7 test). All test subjects and all verbs are single tokens. Refit subject and last probes after excluding affected items and compare accuracy and direction cosine with the original probes. | Person A | `data/agreement_template.jsonl`, `src/probing.py` | Audit table and robustness check. If results change materially, replace the nouns and rerun in Phase 2. | Not started |
+| H1 | **Direction geometry.** Cosine-similarity matrix of probe directions across positions (subject, last) and layers (0–12). Include the direction recovered after layer-7 last-token erasure (from the post-erasure fresh probe). Question: is the subject direction at layers 1–6 the same as the last-token direction at layers 7–12, and is the recovered direction the original one? | Person A | `results/probe_directions_pythia-160m.npz`, cached activations in `acts/` | Heatmap figure plus short note | **Done** 2026-12-04. Mostly no: number reaches the last token in a new direction; after erasure it returns in the original direction at about 1/3 strength. See [notes](../results/mechanism/geometry/NOTES.md). |
+| H2 | **Per-head direct projection.** For each head in layers 3–8, project its output at the last token onto the number direction (last-token probe direction at the next layer), separated by subject number. Rank heads by the singular–plural difference. | Person A | Model hooks on per-head attention outputs before `dense` | Ranked head table plus heatmap (layer × head) | Not started |
+| H3 | **Attention check.** For the top-ranked heads, measure attention from the last token to the subject, compared with attention to the attractor and to `The`. | Person A | Same forward pass as H2 | Bar plot or table | Not started |
+| H4 | **Causal head test.** Patch top-k heads' outputs at the last token from the opposite-number donor (E4 strict pairs), and mean-ablate them separately. Compare with k random heads from the same layers. Report margin loss and flip rate as functions of k. Build the infrastructure first, using heads selected by attention to the subject; switch to the H2 ranking when it is available. | Person B | `src/patching.py` pairs; H2 ranking | Figure: margin loss vs k (top vs random heads) | Not started |
+| F1 | **Erasure split by attractor congruence.** For subject and last-token LEACE separately: accuracy and mean margin vs erasure layer, split into congruent and incongruent attractors. Distinguish failure modes: mean margin near 0 (blind guess) versus negative margin on incongruent items (shift to attractor number). Show the item margin distribution at representative layers. No new runs required. | Person B | `results/followups/sweep_item_scores.csv`, `results/mechanism/subject_item_scores.csv` (both include `congruent`) | Two-panel figure | Not started |
+| F2 | **Missing knockout condition and per-item knockout scores.** Rerun the Fig. 2 knockouts, saving item-level scores, and add *last token → subject, layers L–12*. Apply the F1 congruence split to the all-later-tokens curve. | Person B | `src/mechanisms.py` / attention knockout runner | Updated Fig. 2 (4 conditions) plus congruence panel | Not started |
+
+Status values: Not started / In progress / **Done** (date, one-line result, link to notes).
+
+Dependencies and checkpoints:
+- **Sat 12-05 evening sync:** Person A hands the H2 ranking to Person B for H4. Review H1 and F1 together.
+- **Sun 12-06 12:00:** figures frozen for the slides. After that, both prepare slides.
+- Planned presentation figures: setup (existing), erasure dissociation with F1 congruence split, Fig. 2 with F2, directional patching (existing Fig. 3), H1 geometry, H2–H4 head results.
+
+## Phase 2 — 12-07 to 12-14
+
+| ID | Task | Owner | Deliverable | Status |
+|---|---|---|---|---|
+| R1 | **Residual information after LEACE.** On held-out sentences immediately after erasure: class-mean difference versus within-class variance and norm differences, per layer. Distinguishes weak residual linear information (small mean gap) from equal-mean spread differences that LayerNorm or MLPs can make decodable again. Time limit: about half a day. | Person B | Small panel or table | Not started |
+| R2 | **Unified summary figure.** Decodability and causal effect by position × layer in one figure, consolidating probing, erasure, patching and head results. | Person A | Summary figure (report Fig. 1 or closing figure) | Not started |
+| R3 | Full tokenization rerun, **only if** P1 shows a material difference. | Person A | Updated results | Not started |
+| W1 | **Final report** in LaTeX (NeurIPS template): abstract, introduction, related work, methods (cite software, model, LEACE, BLiMP), results, discussion, AI reflection (tools used, what for, where they helped or did not, how output was checked, e.g. `tests/` and `VALIDATION.md`), references. Each person writes the methods and results for their own tasks. | Person A + Person B | PDF on Canvas | Not started |
+| W2 | **Code bonus:** README describing each file and how to run it; verify that the public repo opens in a private browser window. | Person A + Person B | Repo link | Not started |
+| W3 | **Demo video bonus (optional):** 2–3 min screen recording running one erasure and one patch in a notebook. | Person A + Person B | Video | Not started |
+
+## Future directions (report only, not run)
+
+- Additional models (other Pythia sizes, GPT-2) and other concepts (truth, sentiment).
+- Training dynamics across Pythia checkpoints.
+- Forward-pass intervention evaluation on BLiMP.
+- Full path patching or circuit discovery beyond the top-k head analysis.
+- MLP contributions to recovery after erasure.

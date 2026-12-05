@@ -1,0 +1,6 @@
+{
+  "n_train": 985,
+  "n_test": 238,
+  "n_perm": 200,
+  "random_direction_sd": 0.036084391824351615
+}

@@ -1,0 +1,8 @@
+{
+  "erase_layer": 7,
+  "revision": "50f5173d932e8e61f858120bcb800b97af589f46",
+  "clean_vs_cache_max_abs": 0.007808685302734375,
+  "device": "mps:0",
+  "eraser": "layer07_leace_seed0.npz",
+  "finished": "2026-12-04 20:43"
+}
