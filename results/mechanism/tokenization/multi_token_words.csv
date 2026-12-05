@@ -1,0 +1,9 @@
+word,tokens,role,split,n_items
+benches,Ġb enches,attractor,train,16
+benches,Ġb enches,attractor,test,5
+desks,Ġdes ks,attractor,train,13
+desks,Ġdes ks,attractor,val,5
+fences,Ġf ences,attractor,train,13
+fences,Ġf ences,attractor,test,2
+fences,Ġf ences,attractor,val,1
+geese,Ġge ese,subject,train,17

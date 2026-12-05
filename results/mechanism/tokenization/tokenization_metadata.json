@@ -1,0 +1,20 @@
+{
+  "n_distinct_prefix_words": 161,
+  "multi_token_words": [
+    "benches",
+    "desks",
+    "fences",
+    "geese"
+  ],
+  "n_affected_items": 69,
+  "n_affected_by_split": {
+    "train": 56,
+    "val": 6,
+    "test": 7
+  },
+  "verbs_single_token": true,
+  "refit_reproduces_probe_results_max_abs": 0.0,
+  "min_probe_cosine": 0.9458642075135408,
+  "max_clean_test_acc_change": 0.03463203463203468,
+  "max_result_abs_change": 0.007654020586610022
+}
