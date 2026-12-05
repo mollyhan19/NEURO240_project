@@ -1,0 +1,15 @@
+{
+  "model": "EleutherAI/pythia-160m",
+  "revision": "50f5173d932e8e61f858120bcb800b97af589f46",
+  "ref_layer": 8,
+  "cohort": "pp+rc",
+  "n_heldout": 416,
+  "n_train": 927,
+  "decomposition_max_abs_error": 3.814697265625e-06,
+  "hooked_vs_cache_max_abs": 0.00785064697265625,
+  "null_max_abs_gap_ref_q95": 0.17363289613276725,
+  "n_perm": 1000,
+  "rank_stability_spearman_train_vs_heldout": 0.8481874447391688,
+  "device": "mps:0",
+  "finished": "2026-12-04 21:02"
+}

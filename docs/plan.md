@@ -38,7 +38,7 @@ The [evidence summary](../results/mechanism/EVIDENCE.md) gives verified findings
 
 | Question | Addressed by | State |
 |---|---|---|
-| Which heads or local transformations transfer number to the last token and contribute to recovery after erasure? | H2–H4 | Open |
+| Which heads or local transformations transfer number to the last token and contribute to recovery after erasure? | H2–H4 | Transfer: mainly head L7H4 (H2–H3, direct projection); causal test (H4) pending. Recovery: late subject-reading heads are candidates. |
 | How much recovery reflects weak residual linear information versus nonlinear information? | R1 | Open |
 | How do recovered number directions differ geometrically and causally from the original probe directions? | H1 (geometry) | Geometry answered: same direction, at about one-third strength. Causal comparison not run. |
 
@@ -50,15 +50,24 @@ Milestones: **Phase 1 complete Sun 2026-12-06 12:00** (presentation on Mon 2026-
 
 Central claim: a linear probe can identify a causally effective number direction, but the causal relevance of that direction depends on position and layer. Number is carried at the subject through layers 1–6 and transferred to the last token around layers 6–7, which explains why early last-token erasure has little behavioral effect.
 
+## Results index (final phase)
+
+Each task writes to its own folder; every folder has a `NOTES.md` that opens with a summary table. Add a row here when a task produces results.
+
+| Task | Notes | Figures | Code |
+|---|---|---|---|
+| H1 direction geometry | [geometry/NOTES.md](../results/mechanism/geometry/NOTES.md) | `fig_direction_geometry`, `fig_direction_summary` | `src/run_geometry.py` |
+| H2 + H3 heads and their sources | [heads/NOTES.md](../results/mechanism/heads/NOTES.md) | `fig_heads` | `src/run_heads.py` |
+
 ## Phase 1 — required by Sun 12-06 12:00
 
 | ID | Task | Owner | Inputs | Deliverable | Status |
 |---|---|---|---|---|---|
 | P1 | **Tokenization audit.** Four nouns are multi-token under the GPT-NeoX tokenizer: *geese* (subject; 17 train items), *benches*, *desks*, *fences* (attractors; 55 items, 7 test). All test subjects and all verbs are single tokens. Refit subject and last probes after excluding affected items and compare accuracy and direction cosine with the original probes. | Person A | `data/agreement_template.jsonl`, `src/probing.py` | Audit table and robustness check. If results change materially, replace the nouns and rerun in Phase 2. | Not started |
 | H1 | **Direction geometry.** Cosine-similarity matrix of probe directions across positions (subject, last) and layers (0–12). Include the direction recovered after layer-7 last-token erasure (from the post-erasure fresh probe). Question: is the subject direction at layers 1–6 the same as the last-token direction at layers 7–12, and is the recovered direction the original one? | Person A | `results/probe_directions_pythia-160m.npz`, cached activations in `acts/` | Heatmap figure plus short note | **Done** 2026-12-04. Mostly no: number reaches the last token in a new direction; after erasure it returns in the original direction at about 1/3 strength. See [notes](../results/mechanism/geometry/NOTES.md). |
-| H2 | **Per-head direct projection.** For each head in layers 3–8, project its output at the last token onto the number direction (last-token probe direction at the next layer), separated by subject number. Rank heads by the singular–plural difference. | Person A | Model hooks on per-head attention outputs before `dense` | Ranked head table plus heatmap (layer × head) | Not started |
-| H3 | **Attention check.** For the top-ranked heads, measure attention from the last token to the subject, compared with attention to the attractor and to `The`. | Person A | Same forward pass as H2 | Bar plot or table | Not started |
-| H4 | **Causal head test.** Patch top-k heads' outputs at the last token from the opposite-number donor (E4 strict pairs), and mean-ablate them separately. Compare with k random heads from the same layers. Report margin loss and flip rate as functions of k. Build the infrastructure first, using heads selected by attention to the subject; switch to the H2 ranking when it is available. | Person B | `src/patching.py` pairs; H2 ranking | Figure: margin loss vs k (top vs random heads) | Not started |
+| H2 | **Per-head direct projection.** For each head in layers 3–8, project its output at the last token onto the number direction (last-token probe direction at the next layer), separated by subject number. Rank heads by the singular–plural difference. | Person A | Model hooks on per-head attention outputs before `dense` | Ranked head table plus heatmap (layer × head) | **Done** 2026-12-04. One head, L7H4, writes 74% of the late number signal and accounts for the layer 6→7 jump; 6 heads exceed the null. See [notes](../results/mechanism/heads/NOTES.md). |
+| H3 | **Attention check.** For the top-ranked heads, measure attention from the last token to the subject, compared with attention to the attractor and to `The`. | Person A | Same forward pass as H2 | Bar plot or table | **Done** 2026-12-04 (same run as H2). L7H4 reads number from the subject and from the word right after it (preposition / "that"); late heads L10H3, L12H7, L12H11 read from the subject only. Added a source-token decomposition, because attention weight alone understates the subject's role. |
+| H4 | **Causal head test.** Patch top-k heads' outputs at the last token from the opposite-number donor (E4 strict pairs), and mean-ablate them separately. Compare with k random heads from the same layers. Report margin loss and flip rate as functions of k. Build the infrastructure first, using heads selected by attention to the subject; switch to the H2 ranking when it is available. | Person B | `src/patching.py` pairs; H2 ranking | Figure: margin loss vs k (top vs random heads) | Not started. **H2 ranking ready:** `results/mechanism/heads/head_scores.csv` (column `rank`); suggested contrasts in [notes](../results/mechanism/heads/NOTES.md#handoff-to-h4). |
 | F1 | **Erasure split by attractor congruence.** For subject and last-token LEACE separately: accuracy and mean margin vs erasure layer, split into congruent and incongruent attractors. Distinguish failure modes: mean margin near 0 (blind guess) versus negative margin on incongruent items (shift to attractor number). Show the item margin distribution at representative layers. No new runs required. | Person B | `results/followups/sweep_item_scores.csv`, `results/mechanism/subject_item_scores.csv` (both include `congruent`) | Two-panel figure | Not started |
 | F2 | **Missing knockout condition and per-item knockout scores.** Rerun the Fig. 2 knockouts, saving item-level scores, and add *last token → subject, layers L–12*. Apply the F1 congruence split to the all-later-tokens curve. | Person B | `src/mechanisms.py` / attention knockout runner | Updated Fig. 2 (4 conditions) plus congruence panel | Not started |
 
