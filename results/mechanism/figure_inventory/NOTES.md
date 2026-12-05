@@ -52,14 +52,14 @@ Status: ✅ existing figure · 🆕 new here · ➡️ F2 (Person B) · 📝 tex
 
 ## Existing figures that need relabeling before slides
 
-| Figure | Issue | Fix |
+| Figure | Issue | Status |
 |---|---|---|
-| `fig_recovery_attention.png` | Legend uses code names (`none`, `subject`, `determiner`, `all_prior`); unclear that these are knockouts | Relabel as in `fig_recovery_decoding` ("no knockout", "block → subject", …) |
-| `fig_position_erasure.png` | Role frames named `f00`–`f03` | Name the frames, or use only in the appendix |
+| `fig_recovery_attention.png` | Legend used code names (`none`, `subject`, `determiner`, `all_prior`); unclear they were knockouts; bottom y-label did not match the plotted interaction | **Fixed** 2026-12-04 (`src/run_recovery_attention.py --plot-only`): readable legend, panel titles, caption defining the interaction |
+| `fig_position_erasure.png` | Role frames named `f00`–`f03` | **Fixed** 2026-12-04 (`src/run_all_tokens.py --plot-only`): frames named by structure with test n, plus a caption |
 | `fig_attention_knockout.png` | Very large fonts relative to other figures | Will be replaced by F2's updated Fig. 2 |
 
 ## Duplicates
 
-- `mechanism/figures/fig_joint.png` (all items) and `mechanism/non_simple/figures/fig_joint.png` (matched PP/RC cohort). The interim numbers come from the **non_simple** version.
+- `mechanism/figures/fig_joint.png` (all 238 items, including simple sentences) and `mechanism/non_simple/figures/fig_joint.png` (matched PP/RC cohort). **Use the non_simple version** in slides and the report. The interim numbers come from it, and `VALIDATION.md` names it the primary joint figure. In simple sentences the subject is the last token, so "subject + last" erasure is not a two-position edit there. The all-items version is kept only as a compatibility check. The same applies to `fig_joint_recovery.png`.
 - `followups/figures/fig_attention.png` c duplicates `fig_attention_knockout.png`.
 - `figures/fig_main.png` c–d overlap with `interventions/figures/fig_decodability_causal.png` and `fig_causal.png`.

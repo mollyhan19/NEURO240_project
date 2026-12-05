@@ -85,19 +85,26 @@ def plot(out):
     import matplotlib.pyplot as plt
     from .plots import AQUA,BLUE,GRAY,ORANGE,LINE
     s=pd.read_csv(out/'recovery_attention_summary.csv');c=pd.read_csv(out/'recovery_attention_contrasts.csv')
+    label={'none':'no knockout','subject':'block → subject','determiner':'block → "The" (control)',
+           'all_prior':'block → all earlier tokens'}
+    title={'last':'last-token LEACE','joint':'subject + last-token LEACE'}
     fig,axes=plt.subplots(2,2,figsize=(8,6),constrained_layout=True)
     for j,mode in enumerate(['last','joint']):
         for target,color in [('none',AQUA),('subject',BLUE),('determiner',GRAY),('all_prior',ORANGE)]:
             g=s[(s.condition=='pp_rc')&(s.erase_mode==mode)&(s.knockout==target)]
-            axes[0,j].plot(g.erase_layer,g.accuracy,color=color,label=target,**LINE)
-        axes[0,j].set(title=mode+' LEACE',ylabel='agreement accuracy',xlabel='erasure layer',ylim=(0,1.05))
+            axes[0,j].plot(g.erase_layer,g.accuracy,color=color,label=label[target],**LINE)
+        axes[0,j].set(title=f'{"ab"[j]}  {title[mode]}',ylabel='agreement accuracy',xlabel='erasure layer',ylim=(0,1.05))
         for target,color in [('subject',BLUE),('determiner',GRAY),('all_prior',ORANGE)]:
             g=c[(c.condition=='pp_rc')&(c.erase_mode==mode)&(c.knockout==target)]
-            axes[1,j].plot(g.erase_layer,g.interaction,color=color,label=target,**LINE)
+            axes[1,j].plot(g.erase_layer,g.interaction,color=color,label=label[target],**LINE)
             axes[1,j].fill_between(g.erase_layer,g.ci_low,g.ci_high,color=color,alpha=.1)
         axes[1,j].axhline(0,color=GRAY,ls='--',lw=.8)
-        axes[1,j].set(xlabel='erasure layer',ylabel='extra erasure loss under KO (logits)')
-    axes[0,0].legend(fontsize=8);axes[1,0].legend(fontsize=8)
+        axes[1,j].set(title=f'{"cd"[j]}  extra loss from knockout after erasure',xlabel='erasure layer',
+                      ylabel='interaction (logits)')
+    axes[0,0].legend(fontsize=7,title='attention knockout (last token, after erasure)',title_fontsize=7)
+    fig.text(0,-.04,'PP + RC test cohort (n = 224). Interaction = margin loss from erasure with the knockout minus margin loss '
+             'from erasure without it; positive = attention was compensating for erasure. Bands: noun-cluster bootstrap 95% intervals.',
+             color=GRAY,fontsize=6.5)
     for ext in ['png','pdf']:fig.savefig(out/'figures'/f'fig_recovery_attention.{ext}',dpi=200)
     plt.close(fig)
 

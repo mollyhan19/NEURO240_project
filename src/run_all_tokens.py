@@ -134,22 +134,42 @@ def plot(out):
     plt.close(fig)
     p=pd.read_csv(out/'position_probes.csv')
     q=p[(p.state=='erased')&(p.probe=='linear')]
+    names=frame_labels(out)
     fig,axes=plt.subplots(1,2,figsize=(9,2.7),constrained_layout=True,sharey=True)
     for frame,g in q.groupby('frame_id'):
         values=g.groupby('layer').balanced_acc.max()
-        axes[0].plot(values.index,values.to_numpy(),marker='o',ms=4,label=frame)
+        axes[0].plot(values.index,values.to_numpy(),marker='o',ms=4,label=names.get(frame,frame))
     audit_path=out/'linear_probe_audit.csv'
     if audit_path.exists():
         audit=pd.read_csv(audit_path)
         for frame,g in audit[audit.slot.astype(str)!='concat'].groupby('frame_id'):
             values=g.groupby('layer').test_threshold_balanced_acc.max()
-            axes[1].plot(values.index,values.to_numpy(),marker='o',ms=4,label=frame)
+            axes[1].plot(values.index,values.to_numpy(),marker='o',ms=4,label=names.get(frame,frame))
     for ax,title in zip(axes,['Default threshold','Validation-calibrated threshold']):
         ax.axhline(.5,color=GRAY,lw=.8,ls='--');ax.set(xlabel='erasure layer',title=title,ylim=(.4,.8))
-        ax.legend(title='role frame',ncol=4,fontsize=6)
+        ax.legend(title='sentence frame',ncol=2,fontsize=6,title_fontsize=6)
     axes[0].set_ylabel('max single-slot balanced accuracy')
+    fig.text(0,-.06,'After LEACE at every prefix token: fresh linear probe at each token position, best position per '
+             'sentence frame (held-out nouns). Frames with few test items (n = 6) are noisy.',color=GRAY,fontsize=6.5)
     for ext in ['png','pdf']:fig.savefig(out/'figures'/f'fig_position_erasure.{ext}')
     plt.close(fig)
+
+
+def frame_labels(out):
+    """Readable names for role frames in frames.json, e.g. 'PP, 2-word prep.' or 'RC'."""
+    path=out/'frames.json'
+    if not path.exists():return {}
+    names={}
+    for fid,f in json.loads(path.read_text()).items():
+        roles=[r.split(':') for r in f['roles']]
+        if f['frame'].startswith('rc/'):name='RC'
+        else:
+            preps=len({r for r,_ in roles if r.startswith('prep_')})
+            name=f'PP, {preps}-word prep.'
+        attractor=sum(r=='attractor' for r,_ in roles)
+        if attractor>1:name+=f', {attractor}-token attractor'
+        names[fid]=f'{name} (n test {f["counts"]["test_0"]+f["counts"]["test_1"]})'
+    return names
 
 
 def linear_audit(out,batch_size=None):
