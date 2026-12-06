@@ -1,0 +1,56 @@
+{
+  "model": "EleutherAI/pythia-160m",
+  "revision": "50f5173d932e8e61f858120bcb800b97af589f46",
+  "commit": "1a463cf6af7d0b82522c4a7e1960b2f2dd0f2e65",
+  "device": "mps:0",
+  "dtype": "torch.float32",
+  "train_n": 927,
+  "n_recipients": 448,
+  "primary_top6": [
+    "L7H4",
+    "L12H7",
+    "L10H3",
+    "L12H11",
+    "L5H2",
+    "L8H1"
+  ],
+  "selection": "abs(gap_ref_train), fixed top 6; no test behavior used",
+  "random_seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "random_policy": "same layer counts, without replacement; exclude all primary top6",
+  "n_boot": 2000,
+  "bootstrap_seed": 0,
+  "old_baseline_max_abs": 0.0016479570312499803,
+  "validation": {
+    "identity_max_abs": 0.0,
+    "patch_max_abs": 0.0,
+    "batching_max_abs": 0.00103759765625,
+    "train_projection_gap_recomputed_max_abs": 0.0,
+    "train_ranking_recomputed_n": 927,
+    "csv_float32_margin_arithmetic_max_abs": 6.000000016825879e-07,
+    "per_item_alignment_checks": "PASS: unique cells, finite values, correctness signs, matched baselines"
+  },
+  "coordinates": "pre-W_O head-major z chunk, L=block index+1, zero-based head",
+  "mean": "unconditional average over 927 original PP/RC training last-token head outputs, float64 accumulation",
+  "patch": "clean donor cache at every targeted layer, without patching donor trajectory",
+  "edit_magnitude": "root sum of squared per-layer residual-space edit L2 norms, not a combined-vector norm",
+  "hashes": {
+    "src/run_head_validation.py": "d4aa68ac15037356ef836adeda1c6090df07643a3cf0b7daa15623cf2a499675",
+    "src/head_interventions.py": "ceb9d41230a4a9e91f8217344b7cf4657ed7bd266a617df2709f74ee774cc4bd",
+    "src/patching.py": "033982288c06e13f1b57dcd09ae627bda3252bb1f32b1fa01f9c26b3d25035dc",
+    "results/mechanism/heads/head_scores.csv": "05f1a3e28cb6b6cfaa04e11bce8e06f877c692312020195e7cc4a7fdab602b54",
+    "data/agreement_template.jsonl": "e6cd5cabb0eaea603b3f9b1fbde3f23130830e6fbba0dc34c59a010c1e61bc91"
+  },
+  "versions": {
+    "torch": "2.15.0",
+    "transformers": "5.22.1",
+    "numpy": "2.5.4",
+    "pandas": "3.1.0",
+    "matplotlib": "3.11.2"
+  }
+}

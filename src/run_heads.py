@@ -231,7 +231,7 @@ def plot(output=OUT, top=10):
         axes[0].text(r.head_index, r.layer, str(r.rank), ha='center', va='center', fontsize=5.5, color=INK)
     ax = axes[2]
     show = heads[heads.exceeds_null].head(top).iloc[::-1]
-    groups = {'subject': (['subject'], INK), 'word after subject (prep / "that")': (['prep', 'relative_marker'], ORANGE),
+    groups = {'subject': (['subject'], INK), 'intermediate (preps / "that")': (['prep', 'relative_marker'], ORANGE),
               'attractor + its "the"': (['attractor', 'attractor_det'], AQUA),
               'other (BOS, first "the", self)': (['bos', 'subject_det', 'relative_verb', 'self'], GRAY)}
     left_pos, left_neg = np.zeros(len(show)), np.zeros(len(show))
@@ -242,7 +242,7 @@ def plot(output=OUT, top=10):
         left_pos += np.clip(v, 0, None); left_neg += np.clip(v, None, 0)
     ax.set_yticks(range(len(show)), [f'{r.head}  (attn→subj {r.attn_subject:.2f})' for r in show.itertuples()])
     ax.axvline(0, color=MUTED, lw=.8); ax.grid(axis='y', visible=False)
-    ax.set_xlabel('number written, by source token'); ax.set_title('c  where each head reads number from')
+    ax.set_xlabel('projected number gap by source group'); ax.set_title('c  clean source-value projections')
     ax.legend(loc='lower right', fontsize=6)
     fig.text(0, -.07, f"Held-out nouns (val + test), PP and RC templates, n = {meta['n_heldout']}. Head LxHh writes into "
              f"residual layer x. Numbers in a: rank by |gap|. Train/held-out rank stability: Spearman "

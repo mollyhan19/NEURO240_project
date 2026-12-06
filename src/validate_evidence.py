@@ -20,13 +20,36 @@ def executable_digest(path):
     return hashlib.sha256(ast.dump(tree,include_attributes=False).encode()).hexdigest()
 
 
+def rendering_digest(source,excluded):
+    """Fingerprint every module statement except named, reviewed rendering helpers."""
+    tree=ast.parse(source)
+    tree.body=[n for n in tree.body if not (isinstance(n,(ast.FunctionDef,ast.AsyncFunctionDef)) and n.name in excluded)]
+    return hashlib.sha256(ast.dump(tree,include_attributes=False).encode()).hexdigest()
+
+
+def rendering_variant_matches(path,execution_hash,current,manifest):
+    """Verify archived bytes plus unchanged non-rendering code; never rewrite run hashes."""
+    import subprocess
+    for row in manifest.get('rendering_variants',[]):
+        if row['path']!=path or row['execution_sha256']!=execution_hash or row['source_sha256']!=current:continue
+        try:old=subprocess.check_output(['git','show',row['archive_commit']+':'+path],stderr=subprocess.DEVNULL)
+        except subprocess.CalledProcessError:return False
+        if hashlib.sha256(old).hexdigest()!=execution_hash:return False
+        a=rendering_digest(old,row['reviewed_rendering_functions'])
+        b=rendering_digest(Path(path).read_text(),row['reviewed_rendering_functions'])
+        return a==b==row['non_rendering_ast_sha256']
+    return False
+
+
 def source_matches(path,execution_hash):
-    """Require exact bytes or an explicitly documented, verified docstring-only variant."""
+    """Require exact bytes or explicitly verified documentation/rendering-only variants."""
     current=hashlib.sha256(Path(path).read_bytes()).hexdigest()
     if current==execution_hash:return True
     manifest=ROOT/'results/source_provenance.json'
     if not manifest.exists():return False
-    for row in json.loads(manifest.read_text()).get('sources',[]):
+    entries=json.loads(manifest.read_text())
+    if rendering_variant_matches(path,execution_hash,current,entries):return True
+    for row in entries.get('sources',[]):
         if row['path']==path and row['execution_sha256']==execution_hash and row['source_sha256']==current:
             return executable_digest(path)==row['executable_ast_sha256']
     return False
@@ -154,7 +177,7 @@ def audit(output):
         p=Path('results/mechanism')/folder;meta=json.loads((p/f'{prefix}_metadata.json').read_text())
         for section in ['source_hashes','input_hashes','eraser_hashes']:
             for f,h in meta.get(section,{}).items():check(str(p)+': '+f+' source provenance',source_matches(f,h),
-                    'Exact archived byte hash' if hashlib.sha256(Path(f).read_bytes()).hexdigest()==h else 'Recorded documentation-only variant; archived byte hash preserved and executable AST verified')
+                    'Exact archived byte hash' if hashlib.sha256(Path(f).read_bytes()).hexdigest()==h else ('Verified documentation/rendering-only variant; archived execution bytes preserved' if source_matches(f,h) else 'Byte hash differs and no verified source variant matches'))
         v=json.loads((p/f'{prefix}_validation.json').read_text());check(str(p)+': saved numerical checks',all(x['passed'] for x in v.values()),str(len(v)))
     d=read('results/mechanism/recovery_attention/recovery_attention_items.csv');actual,_,contrasts=recovery_summaries(d)
     check('E5 joint unique complete',len(d)==16128 and not d.duplicated(['erase_layer','erase_mode','knockout','item_id']).any())
@@ -216,7 +239,7 @@ def audit(output):
         n_checks=len(checks),checks=checks,figures=figures,historical_source_differences=historical,
         scientific_status={'complete_information_removal':'PARTIAL','unique_recovery_pathway':'UNVERIFIED','exclusive_probe_causal_share':'UNVERIFIED'},
         auditor_sha256=hashlib.sha256(Path(__file__).read_bytes()).hexdigest(),
-        limitations=['Original Last-token follow-up window/attention/collateral per-item outputs are not saved; aggregate-only checks cannot independently reconstruct those metrics.',
+        limitations=['Historical window/attention/collateral per-item outputs are not all saved; the new F2 extension independently supplies per-item attention results, while original window/collateral claims remain aggregate-only.',
             'Historical source hashes may describe earlier implementations; this audit verifies current E4/E5-joint/E6 recorded sources, not bitwise reproduction of every historical run.',
             'Scientific erasure and mechanism claims remain qualified; numerical consistency is not proof of complete information removal.'])
     (output/'evidence_validation.json').write_text(json.dumps(result,indent=2)+'\n')

@@ -1,0 +1,44 @@
+{
+  "commit": "1a463cf6af7d0b82522c4a7e1960b2f2dd0f2e65",
+  "inputs": {
+    "results/mechanism/non_simple/joint_item_scores.csv": "5ca246aa77d7f918ad5ca6f7ebd2a016241ad3fde55c4faaa35884a5d22ec158",
+    "results/mechanism/subject_item_scores.csv": "b776e5bb4ec39d0c883a6a6d624325f2a1352c235819d518980f044c9039bc19",
+    "data/agreement_template.jsonl": "e6cd5cabb0eaea603b3f9b1fbde3f23130830e6fbba0dc34c59a010c1e61bc91",
+    "src/erasure_failure.py": "5ae7795c3cbb605888ebf45549ea5d1f5c6f7805bdf3ddd49eee61b8cbaf3d34"
+  },
+  "n_items": 224,
+  "layers": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "positions": [
+    "subj",
+    "last"
+  ],
+  "n_boot": 5000,
+  "seed": 0,
+  "no_model_forward_passes": true,
+  "primary": "E2a matched PP/RC train-only float32-activation fits; float64 fitting statistics",
+  "baseline": "Matched per-item baseline from the same primary run",
+  "near_zero_thresholds_logits": [
+    0.25,
+    0.5
+  ],
+  "interpretation": "Near-zero bins are descriptive, not evidence of blind guessing; two-verb conditional preference only.",
+  "runner_portability_variant": {
+    "execution_sha256": "5ae7795c3cbb605888ebf45549ea5d1f5c6f7805bdf3ddd49eee61b8cbaf3d34",
+    "current_sha256": "3149cc7fe2016af3dba852f742164e9ad586f728efcf57fa10a83ccb00a5c0df",
+    "scope": "Only metadata source-key formatting changed from an absolute path to repository-relative; score computation and plots unchanged."
+  }
+}

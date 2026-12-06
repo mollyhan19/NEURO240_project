@@ -1,0 +1,55 @@
+{
+  "model": "EleutherAI/pythia-160m",
+  "revision": "50f5173d932e8e61f858120bcb800b97af589f46",
+  "commit": "1a463cf6af7d0b82522c4a7e1960b2f2dd0f2e65",
+  "device": "mps:0",
+  "dtype": "torch.float32",
+  "attention": "eager",
+  "n_items": 238,
+  "n_pp_rc": 224,
+  "seed": 0,
+  "n_boot": 5000,
+  "baseline_max_abs_error": 0.00177001953125,
+  "batched_singleton_max_abs_error": 0.0009765625,
+  "simple_noop_max_abs_error": 0.0,
+  "blocked_weight_max_abs": {
+    "last_single": 0.0,
+    "last_from": 0.0,
+    "after_single": 0.0,
+    "after_from": 0.0,
+    "determiner_from": 0.0
+  },
+  "historical_endpoint_checks": [
+    {
+      "condition": "last_from",
+      "old_accuracy": 0.9831932773109243,
+      "new_accuracy": 0.9831932773109243,
+      "old_fraction_removed": 0.2634834887165637,
+      "new_fraction_removed": 0.2634748549105601
+    },
+    {
+      "condition": "after_from",
+      "old_accuracy": 0.5462184873949579,
+      "new_accuracy": 0.5462184873949579,
+      "old_fraction_removed": 0.9108872008230507,
+      "new_fraction_removed": 0.9108867452699578
+    }
+  ],
+  "layers": "L is attention in block L-1, writing residual layer L; suffix includes L through 12",
+  "queries": "last real prefix token, or every real query strictly after final key subtoken",
+  "keys": "all subject subtokens; determiner control The at index 1; all heads",
+  "versions": {
+    "torch": "2.15.0",
+    "transformers": "5.22.1",
+    "numpy": "2.5.4",
+    "pandas": "3.1.0",
+    "matplotlib": "3.11.2"
+  },
+  "hashes": {
+    "src/run_attention_extension.py": "8db58442b58e856c28d8376b4a7902d7285221c7bd74f79787c7d27cb2785348",
+    "src/run_followups.py": "9a47adf8ac0395e65c55c2942d7fabe4a323be3b9a4143a8a528de9343ce11f0",
+    "data/agreement_template.jsonl": "e6cd5cabb0eaea603b3f9b1fbde3f23130830e6fbba0dc34c59a010c1e61bc91",
+    "results/interventions/baseline_scores.csv": "9a464c76686ebcb69863d7ec27ced6f7d4f8d68e6b13aaf0b677284c9da8d23e",
+    "src/erasure_failure.py": "5ae7795c3cbb605888ebf45549ea5d1f5c6f7805bdf3ddd49eee61b8cbaf3d34"
+  }
+}

@@ -199,23 +199,25 @@ def plot(output=OUT, erase_layer=7):
     same = md[(md.pos_a == 'subj') & (md.pos_b == 'last') & (md.layer_a == md.layer_b)].sort_values('layer_a')
     fig, axes = plt.subplots(1, 2, figsize=(7.6, 2.6), constrained_layout=True)
     ax = axes[0]
-    ax.plot(same.layer_a, same.cosine, color=INK, label='cosine, subject vs last direction', **LINE)
+    ax.plot(same.layer_a, same.cosine, color=INK, label='mean-diff cosine, subject vs last', **LINE)
     ax.plot(same.layer_a, same.null_abs_cosine_q95, color=MUTED, lw=.9, ls=':', label='permutation null (q95)')
-    ax.plot(same.layer_a, same.transfer_auc, color=AQUA, label='subject direction on last acts (AUC)', **LINE)
+    ax.plot(same.layer_a, same.transfer_auc, color=AQUA, label='subject mean-diff transfer AUC', **LINE)
     _layers(ax); ax.set_ylim(0, 1.02); ax.set_title('a  subject vs last token, same layer')
     ax.legend(loc='upper center', bbox_to_anchor=(.5, -.22), ncol=1)
     ax = axes[1]
     path = out / f'recovery_layer{erase_layer:02d}.csv'
     if path.exists():
         rec = pd.read_csv(path)
-        later = rec[rec.layer > erase_layer]      # at erase_layer the class-mean gap is zero by construction
+        later = rec[rec.layer > erase_layer]      # immediate post-erasure mean difference is tiny; its direction is unstable
         ax.plot(rec.layer, rec.fresh_probe_test_acc, color=INK, label='fresh probe accuracy', **LINE)
-        ax.plot(rec.layer, rec.orig_meandiff_auc_on_erased, color=BLUE, label='original direction, AUC', **LINE)
-        ax.plot(later.layer, later.cos_meandiff_rec_vs_orig_last, color=ORANGE, label='cos(recovered, original)', **LINE)
-        ax.plot(later.layer, later.meandiff_norm_ratio_rec_vs_orig, color=GRAY, label='class-mean gap, erased / clean', **LINE)
+        ax.plot(rec.layer, rec.orig_meandiff_auc_on_erased, color=BLUE, label='clean mean-diff direction, AUC', **LINE)
+        ax.plot(later.layer, later.cos_meandiff_rec_vs_orig_last, color=ORANGE, label='mean-diff cos(recovered, clean)', **LINE)
+        ax.plot(later.layer, later.meandiff_norm_ratio_rec_vs_orig, color=GRAY, label='mean-diff norm, erased / clean', **LINE)
         ax.set_xticks(range(erase_layer, N_LAYERS)); ax.set_xlabel('layer'); ax.set_ylim(0, 1.02)
         ax.legend(loc='upper center', bbox_to_anchor=(.5, -.22), ncol=2)
     ax.set_title(f'b  last token after layer-{erase_layer} LEACE')
+    for axis in axes:axis.axvspan(11.6,12.4,color=MUTED,alpha=.08,zorder=0)
+    fig.text(0,-.18,'Geometry curves describe class-mean differences, not logistic weights. Shading marks layer 12, where mean-difference geometry is sensitive.',color=MUTED,fontsize=6)
     for ext in ('png', 'pdf'):
         fig.savefig(out / 'figures' / f'fig_direction_summary.{ext}')
     plt.close(fig)

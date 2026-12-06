@@ -1,5 +1,5 @@
 {
-  "description": "Source identities for archived experiment execution and current documented code. Docstrings/comments are excluded only from the executable AST fingerprint; execution byte hashes remain unchanged in run metadata.",
+  "description": "Source identities for archived experiment execution and current documented code. Docstrings/comments are excluded only from the executable AST fingerprint; execution byte hashes remain unchanged in run metadata. Rendering variants additionally verify archived execution bytes from Git and identical ASTs outside the explicitly reviewed rendering functions.",
   "sources": [
     {
       "path": "src/run_followups.py",
@@ -23,6 +23,33 @@
       "source_sha256": "9f2879dc5350b9e795bebf360f1075d59596057ada355ba4281262718ff57ed9",
       "executable_ast_sha256": "1ea378deadab42e53f229f178c3b451e9e2535d4735b0305a73dc34ea734ab86",
       "scope": "Docstring-only source variation; executable AST unchanged.",
+      "ast_format_python": "3.12"
+    }
+  ],
+  "rendering_variants": [
+    {
+      "path": "src/run_recovery_attention.py",
+      "execution_sha256": "5f5368a8d8eb6b35123fa9d9cfb8643efc664b37ee74c64b3a4743119e2f5d8d",
+      "source_sha256": "46170d9e87b58fb6f933f01cfae88f8b565db222448804296d301000f8f5575e",
+      "archive_commit": "cd0fc45b8031ca89e301498a2e5efcf33db6459c",
+      "reviewed_rendering_functions": [
+        "plot"
+      ],
+      "non_rendering_ast_sha256": "c42e73efa0f1b3c95c9dcea4eb1fec1628ccebac7755f365a5c823c0a7d52906",
+      "scope": "Reviewed legend/caption/frame-name rendering changes only; all non-rendering statements match the archived source.",
+      "ast_format_python": "3.12"
+    },
+    {
+      "path": "src/run_all_tokens.py",
+      "execution_sha256": "79c153ee6b017ac779a13d07759b950f30da0594ec80d29ddd14cbb01f4532b8",
+      "source_sha256": "5c4f6a04ed7d8285655e61acdc9bdb59912cd15120f8603c826bf5ce4e1aa87e",
+      "archive_commit": "cd0fc45b8031ca89e301498a2e5efcf33db6459c",
+      "reviewed_rendering_functions": [
+        "plot",
+        "frame_labels"
+      ],
+      "non_rendering_ast_sha256": "60d25ceb982594956406e84b4b9c8cf49f1764c13644cf4af94b8210f2768e13",
+      "scope": "Reviewed legend/caption/frame-name rendering changes only; all non-rendering statements match the archived source.",
       "ast_format_python": "3.12"
     }
   ]

@@ -1,0 +1,83 @@
+{
+  "model": "EleutherAI/pythia-160m",
+  "revision": "50f5173d932e8e61f858120bcb800b97af589f46",
+  "commit": "1a463cf6af7d0b82522c4a7e1960b2f2dd0f2e65",
+  "device": "mps:0",
+  "dtype": "torch.float32",
+  "n_train": 927,
+  "n_val": 192,
+  "n_test": 224,
+  "indexing": "LEACE after block L; head LxHy is block x-1, head y; all ablated heads strictly later than erased block",
+  "mean": "fixed clean unconditional PP/RC training means; same intervention in head-only and LEACE+head cells",
+  "probe": "fresh train-fit, validation-C-selected logistic probe in each condition; default threshold plus validation-calibrated and AUC diagnostics",
+  "all_prior": "all heads: last query cannot read any earlier token in blocks L+1..12; self remains allowed",
+  "validation": {
+    "source_decomposition_max_abs": 4.5902561396360397e-07,
+    "saved_baseline_max_abs": 0.00164794921875,
+    "source_identity_max_abs": 0.00140380859375,
+    "source_none": {
+      "blocked_max_abs": 0.0,
+      "attention_sum_error": 2.384185791015625e-07
+    },
+    "source_subject": {
+      "blocked_max_abs": 0.0,
+      "attention_sum_error": 2.384185791015625e-07
+    },
+    "source_intermediate": {
+      "blocked_max_abs": 0.0,
+      "attention_sum_error": 2.384185791015625e-07
+    },
+    "source_attractor": {
+      "blocked_max_abs": 0.0,
+      "attention_sum_error": 2.384185791015625e-07
+    },
+    "source_opening_determiner": {
+      "blocked_max_abs": 0.0,
+      "attention_sum_error": 2.384185791015625e-07
+    },
+    "source_self": {
+      "blocked_max_abs": 0.0,
+      "attention_sum_error": 2.384185791015625e-07
+    },
+    "immediate_post_edit_max_abs": 0,
+    "cleanup_max_abs": 0.0,
+    "subject_non_target_attention_max_abs": 0.0,
+    "source_batching_max_abs": 0.0013427734375,
+    "intermediate_non_target_attention_max_abs": 0.0,
+    "attractor_non_target_attention_max_abs": 0.0,
+    "opening_determiner_non_target_attention_max_abs": 0.0,
+    "self_non_target_attention_max_abs": 0.0,
+    "all_prior_blocked_weight_max_abs": 0.0
+  },
+  "hashes": {
+    "src/run_source_recovery.py": "de63e5cec186932f78a516cac70b78763c854e4060f4ce13bfa4649cd8dcfb59",
+    "src/source_heads.py": "e0f778d244dc8cfff3b19339442b82000582139da9314352366eb67e4b6d1add",
+    "src/head_interventions.py": "ceb9d41230a4a9e91f8217344b7cf4657ed7bd266a617df2709f74ee774cc4bd",
+    "src/run_recovery_attention.py": "46170d9e87b58fb6f933f01cfae88f8b565db222448804296d301000f8f5575e",
+    "src/run_all_tokens.py": "5c4f6a04ed7d8285655e61acdc9bdb59912cd15120f8603c826bf5ce4e1aa87e",
+    "results/mechanism/heads/head_items.npz": "9264bd678e884b4916d4884dc2b7017f2b4f35c6573edb1055eff9146eb2d2b6",
+    "results/mechanism/head_validation/train_means.npz": "d432a2cd16c6f0cb4e76ffca57ec297be450fe73240a4bb4d33da1950b608ddb",
+    "data/agreement_template.jsonl": "e6cd5cabb0eaea603b3f9b1fbde3f23130830e6fbba0dc34c59a010c1e61bc91",
+    "results/mechanism/non_simple/erasers/layer06_last_float32fit_leace.npz": "9893f62a1893b9ab469918f8cec98e89e82b731e75379366bab267e0ffd47075",
+    "results/mechanism/non_simple/erasers/layer07_last_float32fit_leace.npz": "4a0c15aaa674ac8e5e410940f418ca8c34a89249a4cafbd374d4d832fc27380f"
+  },
+  "versions": {
+    "torch": "2.15.0",
+    "transformers": "5.22.1",
+    "numpy": "2.5.4",
+    "pandas": "3.1.0",
+    "scikit-learn": "1.9.1"
+  },
+  "bootstrap": {
+    "n_draws": 2000,
+    "seed": 0,
+    "cluster": "subject_lemma"
+  },
+  "random_seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ]
+}

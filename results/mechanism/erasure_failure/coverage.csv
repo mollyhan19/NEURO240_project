@@ -1,0 +1,9 @@
+condition,congruent,subject_number,n,n_lemmas
+pp,False,0,28,7
+pp,False,1,28,7
+pp,True,0,28,7
+pp,True,1,28,7
+rc,False,0,28,7
+rc,False,1,28,7
+rc,True,0,28,7
+rc,True,1,28,7
