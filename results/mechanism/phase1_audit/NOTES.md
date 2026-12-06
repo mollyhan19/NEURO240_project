@@ -6,7 +6,7 @@ All Phase 1 model experiments are complete. This consolidation uses saved scores
 
 The evidence supports a position- and layer-dependent dissociation between decodability and behavior, a prominent causal effect of train-selected L7H4, and persistent downstream decodability after the tested erasure/head interventions. It does not establish a unique number-transfer circuit, complete concept removal or an exclusive causal contribution of a probe direction.
 
-**Audit status: PARTIAL for exact H1 cache replay; other checked Phase 1 results are numerically consistent.** Strict failed replay checks remain in `audit.json`; no tolerances were relaxed and no original scientific results were overwritten. The existing evidence validator passes after explicitly verifying the two rendering-only source variants against archived source. The lightweight suite passes 55 tests. The legacy validator passes 2,540 saved-evidence checks; the consolidation retains 17 failed strict H1 replay checks, reported as PARTIAL rather than waived.
+**Audit status: PARTIAL for exact H1 cache replay; other checked Phase 1 results are numerically consistent.** *Update 2026-12-06:* on the original machine's cache, which H1 actually used, the static H1 checks pass exactly (0/17 failures); see [H1 provenance](h1_provenance/NOTES.md#original-cache-replay). The remaining open item is H1's unexported recovery states and weights. Strict failed replay checks remain in `audit.json`; no tolerances were relaxed and no original scientific results were overwritten. The existing evidence validator passes after explicitly verifying the two rendering-only source variants against archived source. The lightweight suite passes 55 tests. The legacy validator passes 2,540 saved-evidence checks; the consolidation retains 17 failed strict H1 replay checks, reported as PARTIAL rather than waived.
 
 ## Evidence and numerical traceability
 
@@ -66,6 +66,8 @@ H4 random heads match layers/counts and exclude selected candidates; they are **
 
 ### Exact H1 cache replay: PARTIAL
 
+*Update 2026-12-06:* the discrepancies below arise from replaying against a separately extracted cache. On the original machine's cache, all 26 mean directions and 1,352 transfer AUCs match exactly ([details](h1_provenance/NOTES.md#original-cache-replay)). The strict failures in `audit.json` are retained as a record of cache sensitivity across machines.
+
 Saved H1 directions reproduce all 1,352 saved cosines at the strict audit tolerance. Recomputing train directions from the current local activation caches instead gives coordinate differences up to 0.000270; their normalized directions remain extremely close. Replaying transfer AUCs from the current cache differs for 90/1,352 entries beyond the strict 2e−6 check, with a maximum discrepancy of 0.00120048 (0.120 percentage points of AUC); the largest observed discrepancies are in layer-0 readouts. The archived H1 execution cache manifest is absent, so a precision/cache-history cause cannot be proven. The strict failures are retained in `audit.json`, with full diagnostics in `h1_cache_replay.csv` and `h1_transfer_replay.csv`. The saved outputs and current-cache replay are reported separately.
 
 H1's recovered raw states and fitted recovered probe weights were not exported by its runner. R4 must explicitly choose its cohort, recovered direction type and condition-matched donor/recipient states; H4b does not supply a recovered-direction causal experiment.
@@ -103,7 +105,7 @@ The [canonical progress and future-work plan](../../../docs/plan.md) records com
 ## Essential corrections versus blockers
 
 - **Before presenting:** use corrected cohort/direction/source labels; avoid 74%-causal-share, uniform-blind-guessing, complete-erasure or unique-circuit claims. Preserve the contrast between behavior and recovered decoding.
-- **Exact reproducibility qualification:** H1's current-cache replay is partial, and its execution manifest/recovered weights are missing. Cite the saved source CSVs; do not claim a bitwise rerun. This does not require another Phase 1 inference run for presentation.
+- **Exact reproducibility qualification:** static H1 replays exactly on the original machine's cache; on the other machine's cache it differs by at most 0.0012 AUC. H1's recovered states and weights are missing, so the recovery numbers are a single unreplicated run. This does not require another Phase 1 inference run for presentation.
 - **Phase 1 model experiments are complete.** Remaining presentation work concerns figure selection and readable layouts.
 
 ## Reproduce this audit without model inference

@@ -1,0 +1,16 @@
+{
+  "cache_files": 27,
+  "cache_files_matching_audit_cache": 3,
+  "mean_direction_failures": 0,
+  "mean_direction_checks": 26,
+  "mean_direction_max_abs_diff": 0.0,
+  "pair_checks": 1352,
+  "auc_failures": 0,
+  "max_abs_auc_diff": 0.0,
+  "max_abs_cosine_diff": 1.5543122344752192e-15,
+  "tolerances": {
+    "mean_direction": "atol=1e-5, rtol=1e-6",
+    "auc": "atol=2e-6, rtol=1e-6"
+  },
+  "scope": "Static H1 geometry only; recovery states and weights were not exported by the original run."
+}

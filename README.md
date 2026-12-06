@@ -52,6 +52,7 @@ src/source_heads.py         head-specific source attention masks
 src/run_source_recovery.py  source interventions and conditioned head ablation
 src/validate_evidence.py    inference-free saved-evidence audit
 src/validate_phase1.py      final Phase 1 numerical/figure/provenance consolidation
+src/h1_original_cache_check.py  H1 strict replay on the local (original) template cache
 src/residual_diagnostics.py R1: cache-only class means, variance and norm diagnostics
 
 notebooks/                  01-02 build the dataset and activation cache; 03-06 probes, figures, interventions
@@ -122,4 +123,4 @@ The mechanism experiments compare subject and last-token erasure, simultaneous a
 
 Saved evidence can be checked without new language-model forward passes once the documented activation-cache dependencies are available. Experimental caches are ignored by Git and must be generated on a fresh machine. Verified documentation/rendering-only source variants are described in `results/source_provenance.json`; archived run hashes remain the execution provenance. Initial probing exports do not record their original checkpoint revision, so compatibility is verified rather than assumed to be bitwise reproducible.
 
-The Phase 1 consolidation retains strict H1 cache-replay discrepancies as PARTIAL. See the audit report for the numerical extent and missing-manifest qualification; this is not a claim that every historical result is bitwise reproduced.
+The Phase 1 consolidation retains strict H1 cache-replay discrepancies as PARTIAL. Those discrepancies came from a separately extracted cache: on the original machine's cache, static H1 replays exactly (`python -m src.h1_original_cache_check`). H1's recovery numbers have not been independently replayed; see the audit report.

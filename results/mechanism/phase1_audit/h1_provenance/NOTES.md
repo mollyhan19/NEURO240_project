@@ -4,6 +4,8 @@
 
 H1's principal static geometry conclusions are stable under recomputation from the current caches. Exact historical reproduction remains **PARTIAL** because the original execution did not record cache hashes, cache generation manifests, package versions or an executed-source fingerprint. No historical measurement is replaced by this sensitivity analysis.
 
+**Update 2026-12-06: static H1 reproduces exactly on the original machine's cache.** H1 was run on Molly's machine (commit `25fc4a0`), and the audit above ran on a different machine's template cache. 24 of the 27 template cache files differ in bytes between the two machines; only `layer00_*` and `item_ids.npy` match. Replaying the same strict checks against the original machine's cache gives **0/26 mean-direction failures (max difference 0) and 0/1,352 transfer-AUC failures (max difference 0)**; the maximum cosine difference is 1.6×10⁻¹⁵. The 17 strict failures therefore come from the cache used by the audit, not from H1's code or saved outputs. The [original-cache replay](#original-cache-replay) section gives details. Recovery remains unverified, because its erased states and fitted weights were not exported.
+
 | Scientific summary | Saved H1 | Current-cache recomputation |
 |---|---:|---:|
 | Mean class-mean-direction cosine: subject L1–6 versus last L7–11 | 0.195487 | 0.195486 |
@@ -64,6 +66,21 @@ For recovery, a complete rerun is not possible without the original erased state
 Changing mean accumulation on the current caches between float16, float32 and float64 does not recover the saved nonmatching vectors. Float16 accumulation introduces substantially larger errors; float32 and float64 both retain discrepancies. The difference therefore cannot be established as merely the loader's dtype conversion or fixed by changing accumulation precision. Missing historical input hashes prevent deciding among different cache bytes, extraction history or an unrecorded execution variant. AUC can additionally be sensitive to near-tied score rankings and numerical backends; this is a possible explanation, not a verified cause here.
 
 **Conclusion:** current-cache recomputation supports the original static scientific interpretation, but does not resolve exact execution provenance. Keep the strict failures and the PARTIAL status. Do not present float16 quantization as a proven sole cause or treat the recovery-reference bound as a full recovery rerun.
+
+## Original-cache replay
+
+`src/h1_original_cache_check.py` repeats the strict static checks (same tolerances: mean directions `atol=1e-5, rtol=1e-6`; AUC `atol=2e-6, rtol=1e-6`) against the local `acts/pythia-160m/template/` cache, without modifying any file above. Outputs are in `original_cache/`:
+
+- `cache_hashes.csv`: SHA-256 of all 27 template cache files on the original machine, beside the hashes from `cache_inventory.csv`.
+- `mean_direction_replay.csv`: all 26 training class-mean directions; every check passes with zero difference.
+- `pair_replay.csv`: all 1,352 cosine/transfer-AUC pairs; every AUC check passes with zero difference.
+- `summary.json`: totals and scope.
+
+Both caches are float16 activations of the same 1,427 template items; they were extracted separately on the two machines. That separate extraction explains why the earlier replay did not match exactly. The exact source of the byte differences (device, batching, library versions) is not recorded. Static H1 conclusions hold on both caches. The recovery analysis (recovered class-mean cosines 0.55–0.89 and norm ratios 29–41% at layers 8–11) remains a single unreplicated run until its states and weights are regenerated and saved.
+
+```bash
+.venv/bin/python -m src.h1_original_cache_check
+```
 
 ## Outputs and reproduction
 
