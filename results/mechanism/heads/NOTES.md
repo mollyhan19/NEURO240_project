@@ -7,12 +7,12 @@ Code: `src/run_heads.py` (`run`, `plot`). Tests: `tests/test_heads.py`. Directio
 | Question | Answer | Key numbers | Figure |
 |---|---|---|---|
 | Which heads write subject number into the last token? | **One dominant head, L7H4**, then five smaller ones. | L7H4 gap 1.82 = 74% of the layer-8 signal; 6 heads exceed the family-wise null (0.17) | `fig_heads` a |
-| Does that explain the layer 6→7 handoff? | **Yes.** L7H4 accounts for nearly all of the jump at layer 7. | Signal 0.65 (layer 6) → 2.32 (layer 7); all layer-7 heads add 1.90, L7H4 alone 1.82 | `layer_gaps.csv` |
+| Does that explain the layer 6→7 handoff? | **In this projection.** L7H4 is the dominant attention contribution at layer 7; behavioral causality is tested separately in H4. | Signal 0.65 (layer 6) → 2.32 (layer 7); all layer-7 heads add 1.90, L7H4 alone 1.82 | `layer_gaps.csv` |
 | Do the top heads attend to the subject? | L7H4 only partly (0.23); the late heads strongly (0.54–0.72). | See table below | `fig_heads` b |
-| Where do the top heads read number from? | L7H4: from the subject **and from the word right after it** (preposition / "that"). Late heads: from the subject only. | L7H4: subject 0.69, following word 1.03 | `fig_heads` c |
+| Where do the top heads read number from? | L7H4: from the subject **and from intermediate preposition words or the relative marker** (preposition / "that"). Late heads: predominantly from the subject. | L7H4: subject 0.69, pooled intermediate tokens 1.03 | `fig_heads` c |
 | Is the ranking stable? | Yes. | Spearman 0.85, train vs held-out nouns | — |
 
-Contents: [Method](#method) · [Results](#results) · [Handoff to H4](#handoff-to-h4) · [Interpretation](#interpretation) · [Caveats](#caveats) · [Files](#files)
+Contents: [Method](#method) · [Results](#results) · [Relation to causal validation](#relation-to-causal-validation) · [Interpretation](#interpretation) · [Caveats](#caveats) · [Files](#files)
 
 ## Method
 
@@ -28,7 +28,7 @@ Contents: [Method](#method) · [Results](#results) · [Handoff to H4](#handoff-t
 
 Top heads, held-out nouns (sorted by |gap|; `*` = exceeds family-wise null):
 
-| head | gap (ref) | % of layer-8 signal | attention → subject | read from subject | read from following word (prep / "that") | read from attractor + its "the" |
+| head | gap (ref) | % of layer-8 signal | attention → subject | read from subject | read from intermediate prepositions / "that" | read from attractor + its "the" |
 |---|---|---|---|---|---|---|
 | L7H4* | 1.82 | 74% | 0.23 | 0.69 | 1.03 | 0.09 |
 | L12H7* | 0.48 | 19% | 0.72 | 0.47 | 0.00 | 0.00 |
@@ -40,32 +40,30 @@ Top heads, held-out nouns (sorted by |gap|; `*` = exceeds family-wise null):
 | L6H8 | 0.14 | 6% | 0.15 | 0.16 | 0.03 | −0.06 |
 | L4H8 | 0.13 | 5% | 0.13 | 0.07 | 0.06 | 0.00 |
 
-- **L7H4 by structure.** PP: subject 0.69, prepositions 1.10. RC: subject 0.69, "that" 0.96. The same head serves both constructions, through the word immediately after the subject in each.
+- **L7H4 by structure.** PP: subject 0.69, prepositions 1.10. RC: subject 0.69, "that" 0.96. Both constructions have number-related projections from intermediate source values; the PP category pools its preposition words.
 - **L7H4 attention profile.** BOS 0.15, subject 0.23, preposition(s) 0.26, "that" 0.15, attractor "the" 0.10, attractor 0.05.
 - **Layer totals (ref direction).** Last-token signal by layer: 0.06 (3), 0.28 (4), 0.48 (5), 0.65 (6), **2.32 (7)**, 2.45 (8), 3.05 (9), 4.90 (12). The MLPs add little at layer 7.
 - **Earlier writing (layers 4–6) is smaller and partly in the earlier direction.** For example, L4H8 writes 50% of its own layer's signal (`frac_dest`) but only 5% in the late direction. This matches H1: the early last-token direction differs from the late one.
 
-## Handoff to H4
+## Relation to causal validation
 
-- **Rank for top-k patching:** `head_scores.csv`, sorted by `rank` (|gap_ref| on held-out nouns). The heads above the null, in order: L7H4, L12H7, L10H3, L12H11, L5H2, L8H1.
-- **Restricted to the TF's layer 4–7 window:** L7H4, L5H2, L6H1, L6H8, L4H8.
-- **Suggested contrasts:**
-  1. L7H4 alone versus k random heads from layers 4–8.
-  2. The late subject-reading heads (L10H3, L12H7, L12H11) as a separate group. These are candidates for the recovery after layer-7 erasure seen in E5.
+The exploratory ordering in `head_scores.csv` uses validation + test projections and is descriptive. The completed [H4 causal validation](../head_validation/NOTES.md) fixes its candidates using **training-only** absolute projection gaps, before evaluating test behavior. The top six training-selected heads are L7H4, L12H7, L10H3, L12H11, L5H2 and L8H1. H4 compares individual and cumulative top-k opposite-number patching and mean ablation with same-number donors and layer/count-matched random heads.
+
+The [source-specific and conditioned analyses](../source_recovery/NOTES.md) separately test L7H4 input sources and the late head group. L7H4 precedes layer-7 erasure; its conditioned experiment therefore erases at layer 6. Heads in blocks 8–12 are tested after layer-7 erasure.
 
 ## Interpretation
 
-The handoff at layers 6→7 is carried mainly by one head, L7H4. It does not read number only from the subject: about 60% of what it writes comes from the word just after the subject (preposition or "that"). Number must therefore already be on that word before layer 7, written by an earlier step. This two-step route (subject → following word → last token) is consistent with the interim all-token result that layer-6 erasure at all prefix tokens removes far more of the margin than joint subject + last-token erasure (85% vs 43%).
+Along the shared reference direction, L7H4 is the dominant layer-7 attention contributor. Its clean projected number gap includes 0.69 from the subject and 1.03 from pooled intermediate preposition / "that" sources. These are projection components, not independent behavioral shares. This identifies number-related input from pooled intermediate-token values before the layer-7 attention output. It does not identify a particular first-word writer. A route through intermediate positions is consistent with the interim all-token result that layer-6 erasure at all prefix tokens removes far more of the margin than joint subject + last-token erasure (85% vs 43%).
 
-Later heads (L10H3, L12H7, L12H11) read number directly and almost only from the subject. They provide a second, direct route after the handoff, and a candidate mechanism for recovery after erasure.
+Later heads (L10H3, L12H7, L12H11) have clean number projections predominantly from the subject. They are candidate contributors through direct subject attention after the handoff. The [conditioned head experiment](../source_recovery/NOTES.md) shows behavioral effects while substantial recovered decodability persists.
 
-These are direct-path projections, so they show what each head writes, not what the model uses. H4 tests causality.
+These are direct-path projections, so they show what each head writes, not what the model uses. The completed [H4 interventions](../head_validation/NOTES.md) test behavior with train-only head selection.
 
 ## Caveats
 
 - Projections onto one direction ignore anything a head writes outside it. The direction is a train-noun class-mean difference.
 - Attention weights and source decomposition use clean runs only; nothing here tests the erased runs.
-- Which heads write number onto the following word (the first step of the two-step route) is not yet identified.
+- Which upstream heads write number-related information onto individual intermediate positions is not identified; a unique two-step route has not been established.
 - One model, one dataset; held-out nouns: val + test lemmas.
 
 ## Files
@@ -75,3 +73,7 @@ These are direct-path projections, so they show what each head writes, not what 
 - `head_items.npz`: per-item projections (`proj_ref`, `proj_dest`), attention and source decomposition by role, residual projections.
 - `heads_metadata.json`: sanity checks, null threshold, rank stability.
 - `figures/fig_heads.*`: (a) number written per head; (b) attention to subject; (c) source decomposition of the heads above the null.
+
+## Presentation clarification
+
+The source category `prep` pools all PP preposition words, not only the first word after the subject. The `fig_heads` source legend now uses pooled intermediate prepositions / “that”; it was corrected from saved results only. Ranking in that figure is exploratory (validation + test); H4 independently uses its saved training scores. The approximately 74% value is a projection ratio, not a causal share of behavior.

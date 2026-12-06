@@ -1,0 +1,58 @@
+source,selector,metric,scale,reported,actual,tolerance,status
+results/interventions/causal_method_summary.csv,"layer==6 and erasure==""leace""",acc,100,98.32,98.31932773109243,0.0051,PASS
+results/interventions/causal_method_summary.csv,"layer==6 and erasure==""leace""",effect,100,5.09,5.09499175631507,0.0051,PASS
+results/interventions/causal_method_summary.csv,"layer==7 and erasure==""leace""",acc,100,89.08,89.07563025210085,0.0051,PASS
+results/interventions/causal_method_summary.csv,"layer==7 and erasure==""leace""",effect,100,51.32,51.320159029985504,0.0051,PASS
+results/interventions/causal_method_summary.csv,"layer==12 and erasure==""leace""",acc,100,60.92,60.924369747899156,0.0051,PASS
+results/interventions/causal_method_summary.csv,"layer==12 and erasure==""leace""",effect,100,93.17,93.16592759171644,0.0051,PASS
+results/mechanism/subject_summary.csv,"layer==1 and position==""subj"" and erasure==""leace"" and condition==""all""",acc,100,76.47,76.47058823529412,0.0051,PASS
+results/mechanism/subject_summary.csv,"layer==1 and position==""last"" and erasure==""leace"" and condition==""all""",acc,100,99.58,99.57983193277312,0.0051,PASS
+results/mechanism/subject_summary.csv,"layer==7 and position==""subj"" and erasure==""leace"" and condition==""all""",acc,100,97.48,97.47899159663865,0.0051,PASS
+results/mechanism/non_simple/joint_summary.csv,"layer==7 and position==""subj+last"" and erasure==""leace"" and condition==""all""",acc,100,74.55,74.55357142857143,0.0051,PASS
+results/mechanism/non_simple/joint_summary.csv,"layer==7 and position==""subj"" and erasure==""leace"" and condition==""all""",acc,100,98.66,98.66071428571429,0.0051,PASS
+results/mechanism/non_simple/joint_summary.csv,"layer==7 and position==""last"" and erasure==""leace"" and condition==""all""",acc,100,86.16,86.16071428571429,0.0051,PASS
+results/mechanism/patching/patch_summary.csv,"layer==6 and position==""subj"" and condition==""pp_rc"" and recipient_number==-1",opposite_flip_given_correct,100,49.44,49.43566591422122,0.0051,PASS
+results/mechanism/patching/patch_summary.csv,"layer==7 and position==""subj"" and condition==""pp_rc"" and recipient_number==-1",opposite_flip_given_correct,100,9.48,9.480812641083523,0.0051,PASS
+results/mechanism/patching/patch_summary.csv,"layer==6 and position==""last"" and condition==""pp_rc"" and recipient_number==-1",opposite_flip_given_correct,100,1.13,1.1286681715575622,0.0051,PASS
+results/mechanism/patching/patch_summary.csv,"layer==7 and position==""last"" and condition==""pp_rc"" and recipient_number==-1",opposite_flip_given_correct,100,81.94,81.941309255079,0.0051,PASS
+results/mechanism/directional_patching/directional_summary.csv,"layer==7 and position==""last"" and condition==""pp_rc"" and recipient_number==-1 and method==""full""",margin_loss,1,4.76,4.759599684763393,0.00051,PASS
+results/mechanism/directional_patching/directional_summary.csv,"layer==7 and position==""last"" and condition==""pp_rc"" and recipient_number==-1 and method==""probe""",margin_loss,1,4.095,4.094614563125559,0.00051,PASS
+results/mechanism/directional_patching/directional_summary.csv,"layer==7 and position==""last"" and condition==""pp_rc"" and recipient_number==-1 and method==""complement""",margin_loss,1,0.572,0.5720214736131417,0.00051,PASS
+results/mechanism/directional_patching/directional_summary.csv,"layer==7 and position==""last"" and condition==""pp_rc"" and recipient_number==-1 and method==""norm_random""",margin_loss,1,0.04,0.040039841925432466,0.00051,PASS
+results/mechanism/directional_patching/directional_summary.csv,"layer==7 and position==""last"" and condition==""pp_rc"" and recipient_number==-1 and method==""probe""",ci_low,1,3.811,3.811215177703334,0.00051,PASS
+results/mechanism/directional_patching/directional_summary.csv,"layer==7 and position==""last"" and condition==""pp_rc"" and recipient_number==-1 and method==""probe""",ci_high,1,4.394,4.393553392890454,0.00051,PASS
+results/mechanism/erasure_failure/summary.csv,"layer==12 and position==""last"" and structure==""pp+rc"" and congruent==True",accuracy,100,75.0,75.0,0.0051,PASS
+results/mechanism/erasure_failure/summary.csv,"layer==12 and position==""last"" and structure==""pp+rc"" and congruent==True",mean_margin,1,0.68,0.6801937648228237,0.00051,PASS
+results/mechanism/erasure_failure/summary.csv,"layer==12 and position==""last"" and structure==""pp+rc"" and congruent==False",accuracy,100,41.07,41.07142857142857,0.0051,PASS
+results/mechanism/erasure_failure/summary.csv,"layer==12 and position==""last"" and structure==""pp+rc"" and congruent==False",mean_margin,1,-0.328,-0.328239985874721,0.00051,PASS
+results/mechanism/attention_extension/summary.csv,"layer==1 and cohort==""all"" and knockout==""last_from""",accuracy,100,98.32,98.31932773109243,0.0051,PASS
+results/mechanism/attention_extension/summary.csv,"layer==1 and cohort==""pp+rc"" and knockout==""last_from""",accuracy,100,98.21,98.21428571428571,0.0051,PASS
+results/mechanism/attention_extension/summary.csv,"layer==1 and cohort==""pp+rc"" and knockout==""after_from""",accuracy,100,51.79,51.78571428571429,0.0051,PASS
+results/mechanism/attention_extension/summary.csv,"layer==1 and cohort==""all"" and knockout==""last_from""",margin_removed,100,26.35,26.347485491056013,0.0051,PASS
+results/mechanism/head_validation/summary.csv,"head_set==""individual_L7H4"" and selection==""train_top"" and method==""patch"" and donor_type==""opposite_number"" and structure==""pp+rc"" and recipient_number==-1",margin_loss,1,4.375,4.375353677120535,0.00051,PASS
+results/mechanism/head_validation/summary.csv,"head_set==""individual_L7H4"" and selection==""train_top"" and method==""patch"" and donor_type==""opposite_number"" and structure==""pp+rc"" and recipient_number==-1",accuracy,100,24.78,24.776785714285715,0.0051,PASS
+results/mechanism/head_validation/summary.csv,"head_set==""individual_L7H4"" and selection==""train_top"" and method==""patch"" and donor_type==""opposite_number"" and structure==""pp+rc"" and recipient_number==-1",flip_rate,100,74.94,74.94356659142211,0.0051,PASS
+results/mechanism/head_validation/summary.csv,"head_set==""individual_L7H4"" and selection==""train_top"" and method==""mean"" and donor_type==""train_mean"" and structure==""pp+rc"" and recipient_number==-1",margin_loss,1,1.95,1.9501224243973214,0.00051,PASS
+results/mechanism/head_validation/summary.csv,"head_set==""individual_L7H4"" and selection==""train_top"" and method==""mean"" and donor_type==""train_mean"" and structure==""pp+rc"" and recipient_number==-1",accuracy,100,88.39,88.39285714285714,0.0051,PASS
+results/mechanism/head_validation/summary.csv,"head_set==""top_6"" and selection==""train_top"" and method==""patch"" and donor_type==""opposite_number"" and structure==""pp+rc"" and recipient_number==-1",margin_loss,1,6.564,6.564051218303571,0.00051,PASS
+results/mechanism/head_validation/summary.csv,"head_set==""top_6"" and selection==""train_top"" and method==""patch"" and donor_type==""opposite_number"" and structure==""pp+rc"" and recipient_number==-1",flip_rate,100,97.97,97.96839729119638,0.0051,PASS
+results/mechanism/head_validation/summary.csv,"head_set==""top_6"" and selection==""train_top"" and method==""mean"" and donor_type==""train_mean"" and structure==""pp+rc"" and recipient_number==-1",margin_loss,1,3.188,3.1875630769375,0.00051,PASS
+results/mechanism/head_validation/summary.csv,"head_set==""top_6"" and selection==""train_top"" and method==""mean"" and donor_type==""train_mean"" and structure==""pp+rc"" and recipient_number==-1",accuracy,100,61.61,61.60714285714286,0.0051,PASS
+results/mechanism/source_recovery/source_summary.csv,"source==""subject"" and structure==""pp+rc""",margin_loss,1,0.267,0.26699801853724886,0.00051,PASS
+results/mechanism/source_recovery/source_summary.csv,"source==""intermediate"" and structure==""pp+rc""",margin_loss,1,0.338,0.3379584721156529,0.00051,PASS
+results/mechanism/source_recovery/source_summary.csv,"source==""attractor"" and structure==""pp+rc""",margin_loss,1,-0.091,-0.09069442749023438,0.00051,PASS
+results/mechanism/source_recovery/source_summary.csv,"source==""opening_determiner"" and structure==""pp+rc""",margin_loss,1,-0.035,-0.03488758632114956,0.00051,PASS
+results/mechanism/source_recovery/source_summary.csv,"source==""self"" and structure==""pp+rc""",margin_loss,1,-0.032,-0.03220176696777344,0.00051,PASS
+results/mechanism/source_recovery/recovery_summary.csv,"erase_layer==7 and head_set==""none"" and all_prior==False and erased==True and structure==""pp+rc""",accuracy,100,86.16,86.16071428571429,0.0051,PASS
+results/mechanism/source_recovery/recovery_summary.csv,"erase_layer==7 and head_set==""late_group"" and all_prior==False and erased==True and structure==""pp+rc""",accuracy,100,60.71,60.71428571428571,0.0051,PASS
+results/mechanism/source_recovery/recovery_summary.csv,"erase_layer==7 and head_set==""none"" and all_prior==True and erased==True and structure==""pp+rc""",accuracy,100,55.36,55.35714285714286,0.0051,PASS
+results/mechanism/source_recovery/recovery_summary.csv,"erase_layer==7 and head_set==""late_group"" and all_prior==True and erased==True and structure==""pp+rc""",accuracy,100,55.8,55.80357142857143,0.0051,PASS
+results/mechanism/source_recovery/recovery_probes.csv,"erase_layer==7 and head_set==""none"" and all_prior==False and erased==True and probe_layer==12",test_acc,100,98.21,98.21428571428571,0.0051,PASS
+results/mechanism/source_recovery/recovery_probes.csv,"erase_layer==7 and head_set==""late_group"" and all_prior==False and erased==True and probe_layer==12",test_acc,100,92.86,92.85714285714286,0.0051,PASS
+results/mechanism/source_recovery/recovery_probes.csv,"erase_layer==7 and head_set==""none"" and all_prior==True and erased==True and probe_layer==12",test_acc,100,87.95,87.94642857142857,0.0051,PASS
+results/mechanism/source_recovery/recovery_probes.csv,"erase_layer==7 and head_set==""late_group"" and all_prior==True and erased==True and probe_layer==12",test_acc,100,86.16,86.16071428571429,0.0051,PASS
+results/mechanism/residual_diagnostics/summary.csv,"condition==""leace"" and layer==7 and structure==""pp+rc"" and split==""test""",standardized_mean_gap,1,0.1366,0.136620965551988,5.1e-05,PASS
+results/mechanism/residual_diagnostics/summary.csv,"condition==""leace"" and layer==8 and structure==""pp+rc"" and split==""test""",standardized_mean_gap,1,0.1452,0.1451721632059035,5.1e-05,PASS
+results/mechanism/residual_diagnostics/summary.csv,"condition==""leace"" and layer==12 and structure==""pp+rc"" and split==""test""",standardized_mean_gap,1,0.1887,0.18868888673180415,5.1e-05,PASS
+results/mechanism/residual_diagnostics/summary.csv,"condition==""leace_attention_block"" and layer==8 and structure==""pp+rc"" and split==""test""",standardized_mean_gap,1,0.1256,0.1255917941968962,5.1e-05,PASS
+results/mechanism/residual_diagnostics/summary.csv,"condition==""leace_attention_block"" and layer==12 and structure==""pp+rc"" and split==""test""",standardized_mean_gap,1,0.1474,0.14742436971930592,5.1e-05,PASS

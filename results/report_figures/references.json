@@ -1,0 +1,78 @@
+{
+  "verification_date": "2026-12-05",
+  "source_types": "Publisher/conference proceedings, ACL Anthology, JMLR and original arXiv records",
+  "references": [
+    {
+      "entry": "[1] G. Alain and Y. Bengio. Understanding intermediate layers using linear classifier probes. arXiv:1610.01644, 2016.",
+      "url": "https://arxiv.org/abs/1610.01644"
+    },
+    {
+      "entry": "[2] J. Hewitt and C. D. Manning. A Structural Probe for Finding Syntax in Word Representations. NAACL-HLT, 2019.",
+      "url": "https://aclanthology.org/N19-1419/"
+    },
+    {
+      "entry": "[3] J. Hewitt and P. Liang. Designing and Interpreting Probes with Control Tasks. EMNLP-IJCNLP, 2019.",
+      "url": "https://aclanthology.org/D19-1275/"
+    },
+    {
+      "entry": "[4] S. Ravfogel, Y. Elazar, H. Gonen, M. Twiton, and Y. Goldberg. Null It Out: Guarding Protected Attributes by Iterative Nullspace Projection. ACL, 2020.",
+      "url": "https://aclanthology.org/2020.acl-main.647/"
+    },
+    {
+      "entry": "[5] Y. Elazar, S. Ravfogel, A. Jacovi, and Y. Goldberg. Amnesic Probing: Behavioral Explanation with Amnesic Counterfactuals. TACL, 2021.",
+      "url": "https://aclanthology.org/2021.tacl-1.10/"
+    },
+    {
+      "entry": "[6] N. Belrose, D. Schneider-Joseph, S. Ravfogel, R. Cotterell, E. Raff, and S. Biderman. LEACE: Perfect linear concept erasure in closed form. NeurIPS, 2023.",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2023/hash/d066d21c619d0a78c5b557fa3291a8f4-Abstract-Conference.html"
+    },
+    {
+      "entry": "[7] T. Linzen, E. Dupoux, and Y. Goldberg. Assessing the Ability of LSTMs to Learn Syntax-Sensitive Dependencies. TACL, 2016.",
+      "url": "https://aclanthology.org/Q16-1037/"
+    },
+    {
+      "entry": "[8] K. Gulordava, P. Bojanowski, E. Grave, T. Linzen, and M. Baroni. Colorless Green Recurrent Networks Dream Hierarchically. NAACL-HLT, 2018.",
+      "url": "https://aclanthology.org/N18-1108/"
+    },
+    {
+      "entry": "[9] A. Warstadt et al. BLiMP: The Benchmark of Linguistic Minimal Pairs for English. TACL, 2020.",
+      "url": "https://aclanthology.org/2020.tacl-1.25/"
+    },
+    {
+      "entry": "[10] K. Meng, D. Bau, A. Andonian, and Y. Belinkov. Locating and Editing Factual Associations in GPT. NeurIPS, 2022.",
+      "url": "https://arxiv.org/abs/2202.05262"
+    },
+    {
+      "entry": "[11] K. Wang, A. Variengien, A. Conmy, B. Shlegeris, and J. Steinhardt. Interpretability in the Wild: a Circuit for Indirect Object Identification in GPT-2 small. ICLR, 2023.",
+      "url": "https://arxiv.org/abs/2211.00593"
+    },
+    {
+      "entry": "[12] F. Zhang and N. Nanda. Towards Best Practices of Activation Patching in Language Models: Metrics and Methods. ICLR, 2024.",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2024/hash/06a52a54c8ee03cd86771136bc91eb1f-Abstract-Conference.html"
+    },
+    {
+      "entry": "[13] S. Biderman et al. Pythia: A Suite for Analyzing Large Language Models Across Training and Scaling. ICML, PMLR 202, 2023.",
+      "url": "https://proceedings.mlr.press/v202/biderman23a.html"
+    },
+    {
+      "entry": "[14] A. Vaswani et al. Attention Is All You Need. NeurIPS, 2017.",
+      "url": "https://arxiv.org/abs/1706.03762"
+    },
+    {
+      "entry": "[15] A. Paszke et al. PyTorch: An Imperative Style, High-Performance Deep Learning Library. NeurIPS, 2019.",
+      "url": "https://arxiv.org/abs/1912.01703"
+    },
+    {
+      "entry": "[16] T. Wolf et al. Transformers: State-of-the-Art Natural Language Processing. EMNLP: System Demonstrations, 2020.",
+      "url": "https://aclanthology.org/2020.emnlp-demos.6/"
+    },
+    {
+      "entry": "[17] F. Pedregosa et al. Scikit-learn: Machine Learning in Python. JMLR 12:2825–2830, 2011.",
+      "url": "https://www.jmlr.org/papers/v12/pedregosa11a.html"
+    },
+    {
+      "entry": "[18] K. Lasri, T. Pimentel, A. Lenci, T. Poibeau, and R. Cotterell. Probing for the Usage of Grammatical Number. ACL, 2022.",
+      "url": "https://aclanthology.org/2022.acl-long.603/"
+    }
+  ]
+}

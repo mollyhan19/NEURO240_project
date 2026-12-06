@@ -8,6 +8,10 @@ This project compares linear decodability of grammatical number with the behavio
 
 Start with the [story map](results/README.md#story-map), which says which results carry the argument and which are controls or archive. Then see the [verified evidence summary](results/mechanism/EVIDENCE.md), [validation checklist](results/mechanism/VALIDATION.md) and [experiment catalogue](results/README.md). The [experimental design](docs/plan.md) maps E1–E6 to implementations and outputs. Detailed methods, limitations and commands accompany each result directory.
 
+The [progress and future-work plan](docs/plan.md#phase-2--12-07-to-12-14) separates completed presentation evidence from remaining report work. [R1 residual diagnostics](results/mechanism/residual_diagnostics/NOTES.md) compare post-erasure moments with and without later cross-token attention.
+
+Current final-phase readiness, strict replay qualifications and presentation figures are summarized in the [Phase 1 consolidation audit](results/mechanism/phase1_audit/NOTES.md).
+
 ## Layout
 
 ```text
@@ -26,7 +30,7 @@ src/plots.py                shared plot style; probing and layer-wise figures
 src/intervention_plots.py   behavioral and decodability figures
 
 Experiment runners (outputs in results/, see results/README.md)
-src/run_interventions.py    E1: original last-token causal sweep
+src/run_interventions.py    original last-token causal sweep
 src/run_followups.py        last-token controls, layer windows and attention knockout
 src/run_subject.py          subject-token erasure and precision checks
 src/run_joint.py            E2a: simultaneous subject + last erasure and recovery
@@ -40,7 +44,15 @@ src/run_heads.py            H2/H3: attention heads that write number into the la
 src/run_tokenization.py     P1: multi-token noun audit and robustness
 src/fig_inventory.py        F3: figures for interim numbers that had none
 src/setup_figure.py         experimental setup figure (interim Fig. 1)
+src/erasure_failure.py      F1: congruence-specific failure analysis (saved scores only)
+src/run_attention_extension.py  F2: matched query/layer scope knockouts
+src/head_interventions.py   isolated last-token head-output edits
+src/run_head_validation.py  H4: train-selected patching and mean ablation
+src/source_heads.py         head-specific source attention masks
+src/run_source_recovery.py  source interventions and conditioned head ablation
 src/validate_evidence.py    inference-free saved-evidence audit
+src/validate_phase1.py      final Phase 1 numerical/figure/provenance consolidation
+src/residual_diagnostics.py R1: cache-only class means, variance and norm diagnostics
 
 notebooks/                  01-02 build the dataset and activation cache; 03-06 probes, figures, interventions
 data/                       agreement template and BLiMP JSONL datasets
@@ -104,7 +116,10 @@ The mechanism experiments compare subject and last-token erasure, simultaneous a
 
 ```bash
 .venv/bin/python -m pytest tests -q -p no:cacheprovider
-.venv/bin/python -m src.validate_evidence
+.venv/bin/python -m src.validate_evidence --output results/mechanism/phase1_audit/legacy
+.venv/bin/python -m src.validate_phase1
 ```
 
-Saved evidence can be checked without new language-model forward passes once the documented activation-cache dependencies are available. Experimental caches are ignored by Git and must be generated on a fresh machine. Current documentation-only source variants are described in `results/source_provenance.json`; archived run hashes remain the execution provenance. Initial probing exports do not record their original checkpoint revision, so compatibility is verified rather than assumed to be bitwise reproducible.
+Saved evidence can be checked without new language-model forward passes once the documented activation-cache dependencies are available. Experimental caches are ignored by Git and must be generated on a fresh machine. Verified documentation/rendering-only source variants are described in `results/source_provenance.json`; archived run hashes remain the execution provenance. Initial probing exports do not record their original checkpoint revision, so compatibility is verified rather than assumed to be bitwise reproducible.
+
+The Phase 1 consolidation retains strict H1 cache-replay discrepancies as PARTIAL. See the audit report for the numerical extent and missing-manifest qualification; this is not a claim that every historical result is bitwise reproduced.
