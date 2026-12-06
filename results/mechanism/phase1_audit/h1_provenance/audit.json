@@ -1,0 +1,21 @@
+{
+  "scope": "Static H1 replay and recovery reference sensitivity; no inference or new classifier fitting",
+  "original_runner_commit": "25fc4a090288bc3215476b2e62069e87add5b53b",
+  "current_source_sha256": "071c9388fffdab376e2b8ed8615d0a24c813a875d4a74c48392e2318c8e84f72",
+  "archived_vs_current_nonplot_ast_identical": true,
+  "saved_direction_replay_auc_mismatches": 90,
+  "saved_direction_replay_max_auc_difference": 0.0012004801920768027,
+  "minimum_saved_vs_current_mean_direction_cosine": 0.9999999961779674,
+  "max_pairwise_cosine_difference": 1.2532201935755438e-05,
+  "max_auc_difference": 0.0011298637101899711,
+  "auc_entries_above_original_tolerance": 102,
+  "original_execution_cache_hashes_available": false,
+  "historical_full_float32_or_recovery_cache_found": false,
+  "caveat": "Filesystem birth/mtime are not authenticated generation times; hashes inventory current bytes only.",
+  "versions": {
+    "numpy": "2.5.4",
+    "pandas": "3.1.0"
+  },
+  "seed": 0,
+  "n_perm": 200
+}

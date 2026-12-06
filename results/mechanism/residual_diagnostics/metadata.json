@@ -1,0 +1,22 @@
+{
+  "source_commit": "1a463cf6af7d0b82522c4a7e1960b2f2dd0f2e65",
+  "cache_sha256": {
+    "acts/pythia-160m/source_recovery_float32/L7_none_erased0_prior0.npz": "d63e368799a4904106829b002b8a6de1ffc969b9ff4bce2cd6cc714f3103ed0c",
+    "acts/pythia-160m/source_recovery_float32/L7_none_erased0_prior1.npz": "be97952e990d95de3a6d85ca2b279e4822279c6428a134ef6587debe8d14ea17",
+    "acts/pythia-160m/source_recovery_float32/L7_none_erased1_prior0.npz": "0519ff173701c70108646f5722dd31ba4cb90e4200385b01cebd21bba9a31e8b",
+    "acts/pythia-160m/source_recovery_float32/L7_none_erased1_prior1.npz": "926071e487ac92a3907e2b5d531b0b47af1d94951db46403f6ff2c66c2008a21"
+  },
+  "cache_manifest_sha256": "e6692bdff54384f3c997548f5e077c6dc8e09562c580186a65a1f4c9cac9183c",
+  "data_sha256": "e6cd5cabb0eaea603b3f9b1fbde3f23130830e6fbba0dc34c59a010c1e61bc91",
+  "runner_sha256": "dcf68760e483a6b194478db6da68ac0ee31b8e3f667152ae1eef47a83cc6ccae",
+  "numpy": "2.5.4",
+  "pandas": "3.1.0",
+  "dtype": "float32 cache; float64 diagnostics",
+  "estimator": "population variance ddof=0; no fitting or model inference",
+  "immediate_layer7_block_identity": true,
+  "split_counts": {
+    "train": 927,
+    "test": 224,
+    "val": 192
+  }
+}

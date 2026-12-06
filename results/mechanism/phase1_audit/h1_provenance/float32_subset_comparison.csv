@@ -1,0 +1,4 @@
+layer,n,max_float32_vs_template_abs,float16_equal_fraction,same_cohort,scope
+7,1343,0.0039806365966796875,0.9537610138992306,False,1343 PP/RC subset; not the complete 1427-row H1 input
+8,1343,0.007877349853515625,0.9348570519980144,False,1343 PP/RC subset; not the complete 1427-row H1 input
+12,1343,0.0039196014404296875,0.9880592268552991,False,1343 PP/RC subset; not the complete 1427-row H1 input

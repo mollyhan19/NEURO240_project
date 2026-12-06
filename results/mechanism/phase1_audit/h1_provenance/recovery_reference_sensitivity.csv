@@ -1,0 +1,7 @@
+layer,saved_norm_ratio,current_denominator_norm_ratio,recovered_cosine_change_upper_bound,scope
+7,0.0001316872993755848,0.00013168727074089375,2.3597911288495732e-05,Fixed unavailable recovered vector; denominator/reference sensitivity only
+8,0.3372616061374954,0.3372615175438901,3.657229540536248e-05,Fixed unavailable recovered vector; denominator/reference sensitivity only
+9,0.28677189439074696,0.2867723671340547,2.9602477378985885e-05,Fixed unavailable recovered vector; denominator/reference sensitivity only
+10,0.4077417472095864,0.40774240559048225,3.0130682957422947e-05,Fixed unavailable recovered vector; denominator/reference sensitivity only
+11,0.3377125938827956,0.3377124865244443,2.4342369332782844e-05,Fixed unavailable recovered vector; denominator/reference sensitivity only
+12,0.4626936449519245,0.4626952388800582,6.061053798434748e-05,Fixed unavailable recovered vector; denominator/reference sensitivity only

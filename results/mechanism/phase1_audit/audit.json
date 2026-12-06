@@ -1,0 +1,2138 @@
+{
+  "status": "PARTIAL",
+  "scope": "Saved Phase 1 numerical/traceability and inventory checks; no inference or classifier fitting",
+  "n_checks": 415,
+  "n_strict_failures": 17,
+  "h1_cache_replay_only": true,
+  "n_evidence": 146,
+  "n_figures": 37,
+  "checks": [
+    {
+      "check": "PP/RC split counts",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "PP/RC congruence \u00d7 number \u00d7 structure",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "held-out seven lemmas",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "F1 summaries index",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "F1 summaries numeric columns",
+      "status": "PASS",
+      "detail": "max_abs=0; atol=2e-06; rtol=1e-6"
+    },
+    {
+      "check": "results/mechanism/attention_extension/item_scores.csv unique rows",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "results/mechanism/attention_extension/item_scores.csv score sign",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "results/mechanism/attention_extension/item_scores.csv finite",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "results/mechanism/attention_extension/item_scores.csv matched baseline",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "F2 summaries index",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "F2 summaries numeric columns",
+      "status": "PASS",
+      "detail": "max_abs=0; atol=2e-06; rtol=1e-6"
+    },
+    {
+      "check": "F2 congruence index",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "F2 congruence numeric columns",
+      "status": "PASS",
+      "detail": "max_abs=0; atol=2e-06; rtol=1e-6"
+    },
+    {
+      "check": "F2 complete five \u00d7 twelve \u00d7 238",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "F2 final-block four-way equivalence",
+      "status": "PASS",
+      "detail": "max_abs=0; atol=0; rtol=1e-6"
+    },
+    {
+      "check": "F2 simple no-op",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "H1 train mean direction ('subj', 0)",
+      "status": "PASS",
+      "detail": "max_abs=0; atol=1e-05; rtol=1e-6"
+    },
+    {
+      "check": "H1 train mean direction ('subj', 1)",
+      "status": "PASS",
+      "detail": "max_abs=8.50165763e-06; atol=1e-05; rtol=1e-6"
+    },
+    {
+      "check": "H1 train mean direction ('subj', 2)",
+      "status": "FAIL",
+      "detail": "max_abs=1.68715066e-05; atol=1e-05; rtol=1e-6"
+    },
+    {
+      "check": "H1 train mean direction ('subj', 3)",
+      "status": "FAIL",
+      "detail": "max_abs=1.980857e-05; atol=1e-05; rtol=1e-6"
+    },
+    {
+      "check": "H1 train mean direction ('subj', 4)",
+      "status": "FAIL",
+      "detail": "max_abs=1.68715066e-05; atol=1e-05; rtol=1e-6"
+    },
+    {
+      "check": "H1 train mean direction ('subj', 5)",
+      "status": "FAIL",
+      "detail": "max_abs=3.37430132e-05; atol=1e-05; rtol=1e-6"
+    },
+    {
+      "check": "H1 train mean direction ('subj', 6)",
+      "status": "FAIL",
+      "detail": "max_abs=0.000134698276; atol=1e-05; rtol=1e-6"
+    },
+    {
+      "check": "H1 train mean direction ('subj', 7)",
+      "status": "FAIL",
+      "detail": "max_abs=6.74860264e-05; atol=1e-05; rtol=1e-6"
+    },
+    {
+      "check": "H1 train mean direction ('subj', 8)",
+      "status": "FAIL",
+      "detail": "max_abs=5.92625572e-05; atol=1e-05; rtol=1e-6"
+    },
+    {
+      "check": "H1 train mean direction ('subj', 9)",
+      "status": "FAIL",
+      "detail": "max_abs=8.4357533e-05; atol=1e-05; rtol=1e-6"
+    },
+    {
+      "check": "H1 train mean direction ('subj', 10)",
+      "status": "FAIL",
+      "detail": "max_abs=0.000269944106; atol=1e-05; rtol=1e-6"
+    },
+    {
+      "check": "H1 train mean direction ('subj', 11)",
+      "status": "FAIL",
+      "detail": "max_abs=0.000136573447; atol=1e-05; rtol=1e-6"
+    },
+    {
+      "check": "H1 train mean direction ('subj', 12)",
+      "status": "FAIL",
+      "detail": "max_abs=0.000269944106; atol=1e-05; rtol=1e-6"
+    },
+    {
+      "check": "H1 train mean direction ('last', 0)",
+      "status": "PASS",
+      "detail": "max_abs=0; atol=1e-05; rtol=1e-6"
+    },
+    {
+      "check": "H1 train mean direction ('last', 1)",
+      "status": "PASS",
+      "detail": "max_abs=1.98536674e-06; atol=1e-05; rtol=1e-6"
+    },
+    {
+      "check": "H1 train mean direction ('last', 2)",
+      "status": "PASS",
+      "detail": "max_abs=3.95366173e-06; atol=1e-05; rtol=1e-6"
+    },
+    {
+      "check": "H1 train mean direction ('last', 3)",
+      "status": "PASS",
+      "detail": "max_abs=7.93148026e-06; atol=1e-05; rtol=1e-6"
+    },
+    {
+      "check": "H1 train mean direction ('last', 4)",
+      "status": "PASS",
+      "detail": "max_abs=3.96976626e-06; atol=1e-05; rtol=1e-6"
+    },
+    {
+      "check": "H1 train mean direction ('last', 5)",
+      "status": "PASS",
+      "detail": "max_abs=7.92342799e-06; atol=1e-05; rtol=1e-6"
+    },
+    {
+      "check": "H1 train mean direction ('last', 6)",
+      "status": "PASS",
+      "detail": "max_abs=7.90732346e-06; atol=1e-05; rtol=1e-6"
+    },
+    {
+      "check": "H1 train mean direction ('last', 7)",
+      "status": "PASS",
+      "detail": "max_abs=8.91385649e-06; atol=1e-05; rtol=1e-6"
+    },
+    {
+      "check": "H1 train mean direction ('last', 8)",
+      "status": "FAIL",
+      "detail": "max_abs=3.1725921e-05; atol=1e-05; rtol=1e-6"
+    },
+    {
+      "check": "H1 train mean direction ('last', 9)",
+      "status": "FAIL",
+      "detail": "max_abs=4.7572777e-05; atol=1e-05; rtol=1e-6"
+    },
+    {
+      "check": "H1 train mean direction ('last', 10)",
+      "status": "FAIL",
+      "detail": "max_abs=4.16422844e-05; atol=1e-05; rtol=1e-6"
+    },
+    {
+      "check": "H1 train mean direction ('last', 11)",
+      "status": "FAIL",
+      "detail": "max_abs=3.9649349e-05; atol=1e-05; rtol=1e-6"
+    },
+    {
+      "check": "H1 train mean direction ('last', 12)",
+      "status": "FAIL",
+      "detail": "max_abs=7.53772454e-05; atol=1e-05; rtol=1e-6"
+    },
+    {
+      "check": "H1 all 1352 cosines",
+      "status": "PASS",
+      "detail": "max_abs=1.55431223e-15; atol=2e-06; rtol=1e-6"
+    },
+    {
+      "check": "H1 all 1352 transfer AUCs",
+      "status": "FAIL",
+      "detail": "max_abs=0.00120048019; atol=2e-06; rtol=1e-6"
+    },
+    {
+      "check": "H1 per-cell nulls present",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "H2 all training head gaps",
+      "status": "PASS",
+      "detail": "max_abs=0; atol=2e-06; rtol=1e-6"
+    },
+    {
+      "check": "H2 all exploratory held-out head gaps",
+      "status": "PASS",
+      "detail": "max_abs=0; atol=2e-06; rtol=1e-6"
+    },
+    {
+      "check": "H3 all source sums",
+      "status": "PASS",
+      "detail": "max_abs=4.59025614e-07; atol=5e-06; rtol=1e-6"
+    },
+    {
+      "check": "H3 source gap bos",
+      "status": "PASS",
+      "detail": "max_abs=0; atol=2e-06; rtol=1e-6"
+    },
+    {
+      "check": "H3 source gap subject_det",
+      "status": "PASS",
+      "detail": "max_abs=0; atol=2e-06; rtol=1e-6"
+    },
+    {
+      "check": "H3 source gap subject",
+      "status": "PASS",
+      "detail": "max_abs=0; atol=2e-06; rtol=1e-6"
+    },
+    {
+      "check": "H3 source gap prep",
+      "status": "PASS",
+      "detail": "max_abs=0; atol=2e-06; rtol=1e-6"
+    },
+    {
+      "check": "H3 source gap relative_marker",
+      "status": "PASS",
+      "detail": "max_abs=0; atol=2e-06; rtol=1e-6"
+    },
+    {
+      "check": "H3 source gap attractor_det",
+      "status": "PASS",
+      "detail": "max_abs=0; atol=2e-06; rtol=1e-6"
+    },
+    {
+      "check": "H3 source gap attractor",
+      "status": "PASS",
+      "detail": "max_abs=0; atol=2e-06; rtol=1e-6"
+    },
+    {
+      "check": "H3 source gap relative_verb",
+      "status": "PASS",
+      "detail": "max_abs=0; atol=2e-06; rtol=1e-6"
+    },
+    {
+      "check": "H3 source gap self",
+      "status": "PASS",
+      "detail": "max_abs=0; atol=2e-06; rtol=1e-6"
+    },
+    {
+      "check": "H2 projection ratios",
+      "status": "PASS",
+      "detail": "max_abs=0; atol=2e-06; rtol=1e-6"
+    },
+    {
+      "check": "H3 all source attention sums",
+      "status": "PASS",
+      "detail": "max_abs=2.38418579e-07; atol=2e-06; rtol=1e-6"
+    },
+    {
+      "check": "H2 reference direction layer",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "H4 means shape and training rows",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "H4 train order",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "H4 complete unique cases",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "H4 same baseline",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "H4 correctness and finite",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "H4 float32 arithmetic",
+      "status": "PASS",
+      "detail": "6.000000016825879e-07"
+    },
+    {
+      "check": "H4 summaries index",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "H4 summaries numeric columns",
+      "status": "PASS",
+      "detail": "max_abs=0; atol=2e-06; rtol=1e-6"
+    },
+    {
+      "check": "H4 paired contrasts index",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "H4 paired contrasts numeric columns",
+      "status": "PASS",
+      "detail": "max_abs=0; atol=2e-06; rtol=1e-6"
+    },
+    {
+      "check": "H4 layer/count/exclusions individual_L10H30",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "H4 layer/count/exclusions individual_L10H31",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "H4 layer/count/exclusions individual_L10H32",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "H4 layer/count/exclusions individual_L10H33",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "H4 layer/count/exclusions individual_L10H34",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "H4 layer/count/exclusions individual_L12H110",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "H4 layer/count/exclusions individual_L12H111",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "H4 layer/count/exclusions individual_L12H112",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "H4 layer/count/exclusions individual_L12H113",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "H4 layer/count/exclusions individual_L12H114",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "H4 layer/count/exclusions individual_L12H70",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "H4 layer/count/exclusions individual_L12H71",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "H4 layer/count/exclusions individual_L12H72",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "H4 layer/count/exclusions individual_L12H73",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "H4 layer/count/exclusions individual_L12H74",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "H4 layer/count/exclusions individual_L5H20",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "H4 layer/count/exclusions individual_L5H21",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "H4 layer/count/exclusions individual_L5H22",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "H4 layer/count/exclusions individual_L5H23",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "H4 layer/count/exclusions individual_L5H24",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "H4 layer/count/exclusions individual_L7H40",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "H4 layer/count/exclusions individual_L7H41",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "H4 layer/count/exclusions individual_L7H42",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "H4 layer/count/exclusions individual_L7H43",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "H4 layer/count/exclusions individual_L7H44",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "H4 layer/count/exclusions individual_L8H10",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "H4 layer/count/exclusions individual_L8H11",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "H4 layer/count/exclusions individual_L8H12",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "H4 layer/count/exclusions individual_L8H13",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "H4 layer/count/exclusions individual_L8H14",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "H4 layer/count/exclusions top_20",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "H4 layer/count/exclusions top_21",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "H4 layer/count/exclusions top_22",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "H4 layer/count/exclusions top_23",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "H4 layer/count/exclusions top_24",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "H4 layer/count/exclusions top_30",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "H4 layer/count/exclusions top_31",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "H4 layer/count/exclusions top_32",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "H4 layer/count/exclusions top_33",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "H4 layer/count/exclusions top_34",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "H4 layer/count/exclusions top_40",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "H4 layer/count/exclusions top_41",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "H4 layer/count/exclusions top_42",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "H4 layer/count/exclusions top_43",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "H4 layer/count/exclusions top_44",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "H4 layer/count/exclusions top_50",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "H4 layer/count/exclusions top_51",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "H4 layer/count/exclusions top_52",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "H4 layer/count/exclusions top_53",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "H4 layer/count/exclusions top_54",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "H4 layer/count/exclusions top_60",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "H4 layer/count/exclusions top_61",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "H4 layer/count/exclusions top_62",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "H4 layer/count/exclusions top_63",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "H4 layer/count/exclusions top_64",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "results/mechanism/source_recovery/source_items.csv unique rows",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "results/mechanism/source_recovery/source_items.csv score sign",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "results/mechanism/source_recovery/source_items.csv finite",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "results/mechanism/source_recovery/source_items.csv matched baseline",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "results/mechanism/source_recovery/recovery_items.csv unique rows",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "results/mechanism/source_recovery/recovery_items.csv score sign",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "results/mechanism/source_recovery/recovery_items.csv finite",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "results/mechanism/source_recovery/recovery_items.csv matched baseline",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "source summaries index",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "source summaries numeric columns",
+      "status": "PASS",
+      "detail": "max_abs=0; atol=2e-06; rtol=1e-6"
+    },
+    {
+      "check": "conditioned summaries index",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "conditioned summaries numeric columns",
+      "status": "PASS",
+      "detail": "max_abs=0; atol=2e-06; rtol=1e-6"
+    },
+    {
+      "check": "conditioned unique complete cells",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "strict temporal ordering (7, 'none', False)",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "strict temporal ordering (7, 'L8H1', False)",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "strict temporal ordering (7, 'L10H3', False)",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "strict temporal ordering (7, 'L12H7', False)",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "strict temporal ordering (7, 'L12H11', False)",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "strict temporal ordering (7, 'late_group', False)",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "strict temporal ordering (7, 'random_0', False)",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "strict temporal ordering (7, 'random_1', False)",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "strict temporal ordering (7, 'random_2', False)",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "strict temporal ordering (7, 'random_3', False)",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "strict temporal ordering (7, 'random_4', False)",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "strict temporal ordering (6, 'none', False)",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "strict temporal ordering (6, 'L7H4', False)",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "strict temporal ordering (6, 'random_0', False)",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "strict temporal ordering (6, 'random_1', False)",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "strict temporal ordering (6, 'random_2', False)",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "strict temporal ordering (6, 'random_3', False)",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "strict temporal ordering (6, 'random_4', False)",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "strict temporal ordering (7, 'none', True)",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "strict temporal ordering (7, 'late_group', True)",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "fresh probe counts",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "balanced test number",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "conditioned factorial 0",
+      "status": "PASS",
+      "detail": "max_abs=0; atol=2e-06; rtol=1e-6"
+    },
+    {
+      "check": "conditioned factorial 1",
+      "status": "PASS",
+      "detail": "max_abs=0; atol=2e-06; rtol=1e-6"
+    },
+    {
+      "check": "conditioned factorial 2",
+      "status": "PASS",
+      "detail": "max_abs=0; atol=2e-06; rtol=1e-6"
+    },
+    {
+      "check": "conditioned factorial 3",
+      "status": "PASS",
+      "detail": "max_abs=0; atol=2e-06; rtol=1e-6"
+    },
+    {
+      "check": "conditioned factorial 4",
+      "status": "PASS",
+      "detail": "max_abs=0; atol=2e-06; rtol=1e-6"
+    },
+    {
+      "check": "conditioned factorial 5",
+      "status": "PASS",
+      "detail": "max_abs=0; atol=2e-06; rtol=1e-6"
+    },
+    {
+      "check": "conditioned factorial 6",
+      "status": "PASS",
+      "detail": "max_abs=0; atol=2e-06; rtol=1e-6"
+    },
+    {
+      "check": "conditioned factorial 7",
+      "status": "PASS",
+      "detail": "max_abs=0; atol=2e-06; rtol=1e-6"
+    },
+    {
+      "check": "conditioned factorial 8",
+      "status": "PASS",
+      "detail": "max_abs=0; atol=2e-06; rtol=1e-6"
+    },
+    {
+      "check": "conditioned factorial 9",
+      "status": "PASS",
+      "detail": "max_abs=0; atol=2e-06; rtol=1e-6"
+    },
+    {
+      "check": "conditioned factorial 10",
+      "status": "PASS",
+      "detail": "max_abs=0; atol=2e-06; rtol=1e-6"
+    },
+    {
+      "check": "conditioned factorial 11",
+      "status": "PASS",
+      "detail": "max_abs=0; atol=2e-06; rtol=1e-6"
+    },
+    {
+      "check": "conditioned factorial 12",
+      "status": "PASS",
+      "detail": "max_abs=0; atol=2e-06; rtol=1e-6"
+    },
+    {
+      "check": "conditioned factorial 13",
+      "status": "PASS",
+      "detail": "max_abs=0; atol=2e-06; rtol=1e-6"
+    },
+    {
+      "check": "conditioned factorial 14",
+      "status": "PASS",
+      "detail": "max_abs=0; atol=2e-06; rtol=1e-6"
+    },
+    {
+      "check": "conditioned factorial 15",
+      "status": "PASS",
+      "detail": "max_abs=0; atol=2e-06; rtol=1e-6"
+    },
+    {
+      "check": "conditioned factorial 16",
+      "status": "PASS",
+      "detail": "max_abs=0; atol=2e-06; rtol=1e-6"
+    },
+    {
+      "check": "conditioned factorial 17",
+      "status": "PASS",
+      "detail": "max_abs=0; atol=2e-06; rtol=1e-6"
+    },
+    {
+      "check": "conditioned factorial 18",
+      "status": "PASS",
+      "detail": "max_abs=0; atol=2e-06; rtol=1e-6"
+    },
+    {
+      "check": "conditioned factorial 19",
+      "status": "PASS",
+      "detail": "max_abs=0; atol=2e-06; rtol=1e-6"
+    },
+    {
+      "check": "conditioned factorial 20",
+      "status": "PASS",
+      "detail": "max_abs=0; atol=2e-06; rtol=1e-6"
+    },
+    {
+      "check": "conditioned factorial 21",
+      "status": "PASS",
+      "detail": "max_abs=0; atol=2e-06; rtol=1e-6"
+    },
+    {
+      "check": "conditioned factorial 22",
+      "status": "PASS",
+      "detail": "max_abs=0; atol=2e-06; rtol=1e-6"
+    },
+    {
+      "check": "conditioned factorial 23",
+      "status": "PASS",
+      "detail": "max_abs=0; atol=2e-06; rtol=1e-6"
+    },
+    {
+      "check": "conditioned factorial 24",
+      "status": "PASS",
+      "detail": "max_abs=0; atol=2e-06; rtol=1e-6"
+    },
+    {
+      "check": "conditioned factorial 25",
+      "status": "PASS",
+      "detail": "max_abs=0; atol=2e-06; rtol=1e-6"
+    },
+    {
+      "check": "conditioned factorial 26",
+      "status": "PASS",
+      "detail": "max_abs=0; atol=2e-06; rtol=1e-6"
+    },
+    {
+      "check": "conditioned factorial 27",
+      "status": "PASS",
+      "detail": "max_abs=0; atol=2e-06; rtol=1e-6"
+    },
+    {
+      "check": "conditioned factorial 28",
+      "status": "PASS",
+      "detail": "max_abs=0; atol=2e-06; rtol=1e-6"
+    },
+    {
+      "check": "conditioned factorial 29",
+      "status": "PASS",
+      "detail": "max_abs=0; atol=2e-06; rtol=1e-6"
+    },
+    {
+      "check": "conditioned factorial 30",
+      "status": "PASS",
+      "detail": "max_abs=0; atol=2e-06; rtol=1e-6"
+    },
+    {
+      "check": "conditioned factorial 31",
+      "status": "PASS",
+      "detail": "max_abs=0; atol=2e-06; rtol=1e-6"
+    },
+    {
+      "check": "conditioned factorial 32",
+      "status": "PASS",
+      "detail": "max_abs=0; atol=2e-06; rtol=1e-6"
+    },
+    {
+      "check": "conditioned factorial 33",
+      "status": "PASS",
+      "detail": "max_abs=0; atol=2e-06; rtol=1e-6"
+    },
+    {
+      "check": "conditioned factorial 34",
+      "status": "PASS",
+      "detail": "max_abs=0; atol=2e-06; rtol=1e-6"
+    },
+    {
+      "check": "conditioned factorial 35",
+      "status": "PASS",
+      "detail": "max_abs=0; atol=2e-06; rtol=1e-6"
+    },
+    {
+      "check": "conditioned factorial 36",
+      "status": "PASS",
+      "detail": "max_abs=0; atol=2e-06; rtol=1e-6"
+    },
+    {
+      "check": "conditioned factorial 37",
+      "status": "PASS",
+      "detail": "max_abs=0; atol=2e-06; rtol=1e-6"
+    },
+    {
+      "check": "conditioned factorial 38",
+      "status": "PASS",
+      "detail": "max_abs=0; atol=2e-06; rtol=1e-6"
+    },
+    {
+      "check": "conditioned factorial 39",
+      "status": "PASS",
+      "detail": "max_abs=0; atol=2e-06; rtol=1e-6"
+    },
+    {
+      "check": "conditioned factorial 40",
+      "status": "PASS",
+      "detail": "max_abs=0; atol=2e-06; rtol=1e-6"
+    },
+    {
+      "check": "conditioned factorial 41",
+      "status": "PASS",
+      "detail": "max_abs=0; atol=2e-06; rtol=1e-6"
+    },
+    {
+      "check": "conditioned factorial 42",
+      "status": "PASS",
+      "detail": "max_abs=0; atol=2e-06; rtol=1e-6"
+    },
+    {
+      "check": "conditioned factorial 43",
+      "status": "PASS",
+      "detail": "max_abs=0; atol=2e-06; rtol=1e-6"
+    },
+    {
+      "check": "conditioned factorial 44",
+      "status": "PASS",
+      "detail": "max_abs=0; atol=2e-06; rtol=1e-6"
+    },
+    {
+      "check": "conditioned factorial 45",
+      "status": "PASS",
+      "detail": "max_abs=0; atol=2e-06; rtol=1e-6"
+    },
+    {
+      "check": "conditioned factorial 46",
+      "status": "PASS",
+      "detail": "max_abs=0; atol=2e-06; rtol=1e-6"
+    },
+    {
+      "check": "conditioned factorial 47",
+      "status": "PASS",
+      "detail": "max_abs=0; atol=2e-06; rtol=1e-6"
+    },
+    {
+      "check": "conditioned factorial 48",
+      "status": "PASS",
+      "detail": "max_abs=0; atol=2e-06; rtol=1e-6"
+    },
+    {
+      "check": "conditioned factorial 49",
+      "status": "PASS",
+      "detail": "max_abs=0; atol=2e-06; rtol=1e-6"
+    },
+    {
+      "check": "conditioned factorial 50",
+      "status": "PASS",
+      "detail": "max_abs=0; atol=2e-06; rtol=1e-6"
+    },
+    {
+      "check": "source group projection gap 0",
+      "status": "PASS",
+      "detail": "max_abs=0; atol=2e-06; rtol=1e-6"
+    },
+    {
+      "check": "source group projection gap 1",
+      "status": "PASS",
+      "detail": "max_abs=0; atol=2e-06; rtol=1e-6"
+    },
+    {
+      "check": "source group projection gap 2",
+      "status": "PASS",
+      "detail": "max_abs=0; atol=2e-06; rtol=1e-6"
+    },
+    {
+      "check": "source group projection gap 3",
+      "status": "PASS",
+      "detail": "max_abs=0; atol=2e-06; rtol=1e-6"
+    },
+    {
+      "check": "source group projection gap 4",
+      "status": "PASS",
+      "detail": "max_abs=0; atol=2e-06; rtol=1e-6"
+    },
+    {
+      "check": "source group projection gap 5",
+      "status": "PASS",
+      "detail": "max_abs=0; atol=2e-06; rtol=1e-6"
+    },
+    {
+      "check": "source group projection gap 6",
+      "status": "PASS",
+      "detail": "max_abs=0; atol=2e-06; rtol=1e-6"
+    },
+    {
+      "check": "source group projection gap 7",
+      "status": "PASS",
+      "detail": "max_abs=0; atol=2e-06; rtol=1e-6"
+    },
+    {
+      "check": "source group projection gap 8",
+      "status": "PASS",
+      "detail": "max_abs=0; atol=2e-06; rtol=1e-6"
+    },
+    {
+      "check": "source group projection gap 9",
+      "status": "PASS",
+      "detail": "max_abs=0; atol=2e-06; rtol=1e-6"
+    },
+    {
+      "check": "source group projection gap 10",
+      "status": "PASS",
+      "detail": "max_abs=0; atol=2e-06; rtol=1e-6"
+    },
+    {
+      "check": "source group projection gap 11",
+      "status": "PASS",
+      "detail": "max_abs=0; atol=2e-06; rtol=1e-6"
+    },
+    {
+      "check": "source group projection gap 12",
+      "status": "PASS",
+      "detail": "max_abs=0; atol=2e-06; rtol=1e-6"
+    },
+    {
+      "check": "source group projection gap 13",
+      "status": "PASS",
+      "detail": "max_abs=0; atol=2e-06; rtol=1e-6"
+    },
+    {
+      "check": "source group projection gap 14",
+      "status": "PASS",
+      "detail": "max_abs=0; atol=2e-06; rtol=1e-6"
+    },
+    {
+      "check": "source group projection gap 15",
+      "status": "PASS",
+      "detail": "max_abs=0; atol=2e-06; rtol=1e-6"
+    },
+    {
+      "check": "source group projection gap 16",
+      "status": "PASS",
+      "detail": "max_abs=0; atol=2e-06; rtol=1e-6"
+    },
+    {
+      "check": "source group projection gap 17",
+      "status": "PASS",
+      "detail": "max_abs=0; atol=2e-06; rtol=1e-6"
+    },
+    {
+      "check": "source group projection gap 18",
+      "status": "PASS",
+      "detail": "max_abs=0; atol=2e-06; rtol=1e-6"
+    },
+    {
+      "check": "source group projection gap 19",
+      "status": "PASS",
+      "detail": "max_abs=0; atol=2e-06; rtol=1e-6"
+    },
+    {
+      "check": "source group projection gap 20",
+      "status": "PASS",
+      "detail": "max_abs=0; atol=2e-06; rtol=1e-6"
+    },
+    {
+      "check": "source group projection gap 21",
+      "status": "PASS",
+      "detail": "max_abs=0; atol=2e-06; rtol=1e-6"
+    },
+    {
+      "check": "source group projection gap 22",
+      "status": "PASS",
+      "detail": "max_abs=0; atol=2e-06; rtol=1e-6"
+    },
+    {
+      "check": "source group projection gap 23",
+      "status": "PASS",
+      "detail": "max_abs=0; atol=2e-06; rtol=1e-6"
+    },
+    {
+      "check": "source group projection gap 24",
+      "status": "PASS",
+      "detail": "max_abs=0; atol=2e-06; rtol=1e-6"
+    },
+    {
+      "check": "source group projection gap 25",
+      "status": "PASS",
+      "detail": "max_abs=0; atol=2e-06; rtol=1e-6"
+    },
+    {
+      "check": "source group projection gap 26",
+      "status": "PASS",
+      "detail": "max_abs=0; atol=2e-06; rtol=1e-6"
+    },
+    {
+      "check": "source group projection gap 27",
+      "status": "PASS",
+      "detail": "max_abs=0; atol=2e-06; rtol=1e-6"
+    },
+    {
+      "check": "source group projection gap 28",
+      "status": "PASS",
+      "detail": "max_abs=0; atol=2e-06; rtol=1e-6"
+    },
+    {
+      "check": "source group projection gap 29",
+      "status": "PASS",
+      "detail": "max_abs=0; atol=2e-06; rtol=1e-6"
+    },
+    {
+      "check": "source group projection gap 30",
+      "status": "PASS",
+      "detail": "max_abs=0; atol=2e-06; rtol=1e-6"
+    },
+    {
+      "check": "source group projection gap 31",
+      "status": "PASS",
+      "detail": "max_abs=0; atol=2e-06; rtol=1e-6"
+    },
+    {
+      "check": "source group projection gap 32",
+      "status": "PASS",
+      "detail": "max_abs=0; atol=2e-06; rtol=1e-6"
+    },
+    {
+      "check": "source group projection gap 33",
+      "status": "PASS",
+      "detail": "max_abs=0; atol=2e-06; rtol=1e-6"
+    },
+    {
+      "check": "source group projection gap 34",
+      "status": "PASS",
+      "detail": "max_abs=0; atol=2e-06; rtol=1e-6"
+    },
+    {
+      "check": "source group projection gap 35",
+      "status": "PASS",
+      "detail": "max_abs=0; atol=2e-06; rtol=1e-6"
+    },
+    {
+      "check": "source group projection gap 36",
+      "status": "PASS",
+      "detail": "max_abs=0; atol=2e-06; rtol=1e-6"
+    },
+    {
+      "check": "source group projection gap 37",
+      "status": "PASS",
+      "detail": "max_abs=0; atol=2e-06; rtol=1e-6"
+    },
+    {
+      "check": "source group projection gap 38",
+      "status": "PASS",
+      "detail": "max_abs=0; atol=2e-06; rtol=1e-6"
+    },
+    {
+      "check": "source group projection gap 39",
+      "status": "PASS",
+      "detail": "max_abs=0; atol=2e-06; rtol=1e-6"
+    },
+    {
+      "check": "source group projection gap 40",
+      "status": "PASS",
+      "detail": "max_abs=0; atol=2e-06; rtol=1e-6"
+    },
+    {
+      "check": "source group projection gap 41",
+      "status": "PASS",
+      "detail": "max_abs=0; atol=2e-06; rtol=1e-6"
+    },
+    {
+      "check": "source group projection gap 42",
+      "status": "PASS",
+      "detail": "max_abs=0; atol=2e-06; rtol=1e-6"
+    },
+    {
+      "check": "source group projection gap 43",
+      "status": "PASS",
+      "detail": "max_abs=0; atol=2e-06; rtol=1e-6"
+    },
+    {
+      "check": "source group projection gap 44",
+      "status": "PASS",
+      "detail": "max_abs=0; atol=2e-06; rtol=1e-6"
+    },
+    {
+      "check": "results/mechanism/erasure_failure results/mechanism/non_simple/joint_item_scores.csv provenance",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "results/mechanism/erasure_failure results/mechanism/subject_item_scores.csv provenance",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "results/mechanism/erasure_failure data/agreement_template.jsonl provenance",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "results/mechanism/erasure_failure src/erasure_failure.py provenance",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "results/mechanism/erasure_failure portable metadata",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "results/mechanism/attention_extension src/run_attention_extension.py provenance",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "results/mechanism/attention_extension src/run_followups.py provenance",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "results/mechanism/attention_extension data/agreement_template.jsonl provenance",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "results/mechanism/attention_extension results/interventions/baseline_scores.csv provenance",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "results/mechanism/attention_extension src/erasure_failure.py provenance",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "results/mechanism/attention_extension portable metadata",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "results/mechanism/head_validation src/run_head_validation.py provenance",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "results/mechanism/head_validation src/head_interventions.py provenance",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "results/mechanism/head_validation src/patching.py provenance",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "results/mechanism/head_validation results/mechanism/heads/head_scores.csv provenance",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "results/mechanism/head_validation data/agreement_template.jsonl provenance",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "results/mechanism/head_validation portable metadata",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "results/mechanism/source_recovery src/run_source_recovery.py provenance",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "results/mechanism/source_recovery src/source_heads.py provenance",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "results/mechanism/source_recovery src/head_interventions.py provenance",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "results/mechanism/source_recovery src/run_recovery_attention.py provenance",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "results/mechanism/source_recovery src/run_all_tokens.py provenance",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "results/mechanism/source_recovery results/mechanism/heads/head_items.npz provenance",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "results/mechanism/source_recovery results/mechanism/head_validation/train_means.npz provenance",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "results/mechanism/source_recovery data/agreement_template.jsonl provenance",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "results/mechanism/source_recovery results/mechanism/non_simple/erasers/layer06_last_float32fit_leace.npz provenance",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "results/mechanism/source_recovery results/mechanism/non_simple/erasers/layer07_last_float32fit_leace.npz provenance",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "results/mechanism/source_recovery portable metadata",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "R1 train/val/test counts",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "R1 unique moment cells",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "R1 unique item norms",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "R1 finite moments",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "R1 cache hash acts/pythia-160m/source_recovery_float32/L7_none_erased0_prior0.npz",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "R1 cache hash acts/pythia-160m/source_recovery_float32/L7_none_erased0_prior1.npz",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "R1 cache hash acts/pythia-160m/source_recovery_float32/L7_none_erased1_prior0.npz",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "R1 cache hash acts/pythia-160m/source_recovery_float32/L7_none_erased1_prior1.npz",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "R1 layer7 train moments",
+      "status": "PASS",
+      "detail": "max_abs=0; atol=1e-10; rtol=1e-6"
+    },
+    {
+      "check": "R1 layer7 val moments",
+      "status": "PASS",
+      "detail": "max_abs=0; atol=1e-10; rtol=1e-6"
+    },
+    {
+      "check": "R1 layer7 test moments",
+      "status": "PASS",
+      "detail": "max_abs=0; atol=1e-10; rtol=1e-6"
+    },
+    {
+      "check": "R1 float32 training mean equalization",
+      "status": "PASS",
+      "detail": "8.494254717524369e-07"
+    },
+    {
+      "check": "results/figures/fig_main.png PDF pair",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "results/followups/figures/fig_attention.png PDF pair",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "results/followups/figures/fig_attention_knockout.png PDF pair",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "results/followups/figures/fig_collateral.png PDF pair",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "results/followups/figures/fig_error_direction.png PDF pair",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "results/followups/figures/fig_norm_matched.png PDF pair",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "results/followups/figures/fig_recovery_heatmap.png PDF pair",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "results/followups/figures/fig_setup.png PDF pair",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "results/followups/figures/fig_windows.png PDF pair",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "results/interventions/figures/fig_causal.png PDF pair",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "results/interventions/figures/fig_decodability_causal.png PDF pair",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "results/mechanism/all_tokens/figures/fig_all_tokens.png PDF pair",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "results/mechanism/all_tokens/figures/fig_position_erasure.png PDF pair",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "results/mechanism/attention_extension/figures/fig_attention_congruence.png PDF pair",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "results/mechanism/attention_extension/figures/fig_attention_extension.png PDF pair",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "results/mechanism/directional_patching/figures/fig_directional_patching.png PDF pair",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "results/mechanism/erasure_failure/figures/fig_erasure_failure.png PDF pair",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "results/mechanism/erasure_failure/figures/fig_erasure_failure_structures.png PDF pair",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "results/mechanism/figure_inventory/figures/fig_directional_asymmetry.png PDF pair",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "results/mechanism/figure_inventory/figures/fig_recovery_decoding.png PDF pair",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "results/mechanism/figures/fig_joint.png PDF pair",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "results/mechanism/figures/fig_joint_recovery.png PDF pair",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "results/mechanism/figures/fig_subject.png PDF pair",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "results/mechanism/geometry/figures/fig_direction_geometry.png PDF pair",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "results/mechanism/geometry/figures/fig_direction_summary.png PDF pair",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "results/mechanism/head_validation/figures/fig_head_causality.png PDF pair",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "results/mechanism/head_validation/figures/fig_individual_heads.png PDF pair",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "results/mechanism/heads/figures/fig_heads.png PDF pair",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "results/mechanism/non_simple/figures/fig_factorial.png PDF pair",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "results/mechanism/non_simple/figures/fig_joint.png PDF pair",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "results/mechanism/non_simple/figures/fig_joint_recovery.png PDF pair",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "results/mechanism/patching/figures/fig_patching.png PDF pair",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "results/mechanism/patching/figures/fig_patching_conditions.png PDF pair",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "results/mechanism/recovery_attention/figures/fig_recovery_attention.png PDF pair",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "results/mechanism/residual_diagnostics/figures/fig_residual_moments.png PDF pair",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "results/mechanism/source_recovery/figures/fig_conditioned_heads.png PDF pair",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "results/mechanism/source_recovery/figures/fig_head_sources.png PDF pair",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "no tracked activation caches",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "acts and venv ignored",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "required artifact results/mechanism/head_validation/train_means.npz",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "required artifact results/mechanism/heads/head_items.npz",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "required artifact results/mechanism/geometry/meandiff_directions.npz",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "required artifact results/probe_directions_pythia-160m.npz",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "required artifact results/mechanism/non_simple/erasers/layer06_last_float32fit_leace.npz",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "required artifact results/mechanism/non_simple/erasers/layer07_last_float32fit_leace.npz",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "docs/plan.md link interventions_results.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "docs/plan.md link ../results/followups/NOTES.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "docs/plan.md link ../results/mechanism/NOTES.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "docs/plan.md link ../results/mechanism/non_simple/",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "docs/plan.md link ../results/mechanism/all_tokens/NOTES.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "docs/plan.md link ../results/followups/NOTES.md#e3-erasure-over-a-window-of-layers",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "docs/plan.md link ../results/mechanism/patching/NOTES.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "docs/plan.md link ../results/mechanism/recovery_attention/NOTES.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "docs/plan.md link ../results/mechanism/directional_patching/NOTES.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "docs/plan.md link ../results/mechanism/EVIDENCE.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "docs/plan.md link ../results/mechanism/VALIDATION.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "docs/plan.md link ../results/mechanism/source_recovery/NOTES.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "docs/plan.md link ../results/mechanism/head_validation/NOTES.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "docs/plan.md link ../results/mechanism/attention_extension/NOTES.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "docs/plan.md link ../results/mechanism/erasure_failure/NOTES.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "docs/plan.md link ../results/mechanism/geometry/NOTES.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "docs/plan.md link ../results/mechanism/heads/NOTES.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "docs/plan.md link ../results/mechanism/tokenization/NOTES.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "docs/plan.md link ../results/mechanism/residual_diagnostics/NOTES.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "docs/plan.md link ../results/mechanism/figure_inventory/NOTES.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "docs/plan.md link ../results/mechanism/phase1_audit/NOTES.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "docs/plan.md link ../results/mechanism/tokenization/NOTES.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "docs/plan.md link ../results/mechanism/geometry/NOTES.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "docs/plan.md link ../results/mechanism/heads/NOTES.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "docs/plan.md link ../results/mechanism/source_recovery/NOTES.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "docs/plan.md link ../results/mechanism/head_validation/NOTES.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "docs/plan.md link ../results/mechanism/source_recovery/NOTES.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "docs/plan.md link ../results/mechanism/erasure_failure/NOTES.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "docs/plan.md link ../results/mechanism/attention_extension/NOTES.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "docs/plan.md link ../results/mechanism/figure_inventory/NOTES.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "docs/plan.md link ../results/mechanism/residual_diagnostics/NOTES.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "results/README.md link mechanism/EVIDENCE.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "results/README.md link mechanism/VALIDATION.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "results/README.md link ../docs/plan.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "results/README.md link interventions/",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "results/README.md link followups/NOTES.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "results/README.md link mechanism/NOTES.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "results/README.md link mechanism/non_simple/",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "results/README.md link mechanism/all_tokens/NOTES.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "results/README.md link mechanism/patching/NOTES.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "results/README.md link mechanism/recovery_attention/NOTES.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "results/README.md link mechanism/directional_patching/NOTES.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "results/README.md link mechanism/geometry/NOTES.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "results/README.md link mechanism/heads/NOTES.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "results/README.md link mechanism/tokenization/NOTES.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "results/README.md link mechanism/figure_inventory/NOTES.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "results/README.md link mechanism/erasure_failure/NOTES.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "results/README.md link mechanism/attention_extension/NOTES.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "results/README.md link mechanism/head_validation/NOTES.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "results/README.md link mechanism/source_recovery/NOTES.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "results/README.md link mechanism/phase1_audit/NOTES.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "results/README.md link mechanism/residual_diagnostics/NOTES.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "results/README.md link mechanism/figure_inventory/NOTES.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "results/README.md link ../docs/interventions_results.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "results/README.md link followups/NOTES.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "results/README.md link mechanism/geometry/NOTES.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "results/README.md link mechanism/NOTES.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "results/README.md link mechanism/all_tokens/NOTES.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "results/README.md link mechanism/patching/NOTES.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "results/README.md link mechanism/recovery_attention/NOTES.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "results/README.md link mechanism/heads/NOTES.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "results/README.md link mechanism/directional_patching/NOTES.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "results/README.md link mechanism/tokenization/NOTES.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "results/README.md link mechanism/NOTES.md#precision-check",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "results/README.md link mechanism/erasure_failure/NOTES.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "results/README.md link mechanism/attention_extension/NOTES.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "results/README.md link mechanism/head_validation/NOTES.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "results/README.md link mechanism/source_recovery/NOTES.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "results/README.md link mechanism/phase1_audit/NOTES.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "results/mechanism/phase1_audit/NOTES.md link h1_provenance/NOTES.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "results/mechanism/phase1_audit/NOTES.md link figure_inventory.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "results/mechanism/phase1_audit/NOTES.md link ../../../docs/plan.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "results/mechanism/phase1_audit/NOTES.md link ../residual_diagnostics/NOTES.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "legacy evidence validator",
+      "status": "PASS",
+      "detail": ""
+    }
+  ],
+  "scientific_limits": [
+    "No unique recovery circuit established.",
+    "Default-threshold chance accuracy is not complete information erasure.",
+    "Historical H1/H2 metadata omit full execution manifests; current verification is saved-output consistency, not a bitwise rerun claim."
+  ],
+  "commit": "1a463cf6af7d0b82522c4a7e1960b2f2dd0f2e65",
+  "versions": {
+    "numpy": "2.5.4",
+    "pandas": "3.1.0",
+    "scikit-learn": "1.9.1",
+    "torch": "2.15.0"
+  },
+  "source_snapshot": {
+    "src/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "src/activations.py": "1226fd0fd53304b39b4979ea59f5fc124fd28a47c361a2b837ab5f6e0e345cec",
+    "src/audit_h1_cache.py": "071c9388fffdab376e2b8ed8615d0a24c813a875d4a74c48392e2318c8e84f72",
+    "src/config.py": "7cb85a1719408704436d693e40ab30e4831d14b57369aba317c97fbccf44fbe2",
+    "src/data.py": "5e604563e84da4812cf20bb6aa16aaf27095803817c9e983e007c55d99a1a14f",
+    "src/erasure.py": "a4d69562fc60ae02b36a8b0fb9d0ce0f08e3644dc6e2ad20ea847511dd07cd47",
+    "src/erasure_failure.py": "3149cc7fe2016af3dba852f742164e9ad586f728efcf57fa10a83ccb00a5c0df",
+    "src/factorial.py": "6155127b0e4691b2f7cd689b58fb6d8d8ca7dd558cb54a46f08e7c5ec84c6e96",
+    "src/fig_inventory.py": "a623981a1c09154115868e1515ce30487c586e75418654e413757054f42c9bbc",
+    "src/head_interventions.py": "ceb9d41230a4a9e91f8217344b7cf4657ed7bd266a617df2709f74ee774cc4bd",
+    "src/intervention_plots.py": "33646b0ba1b4a1ed9cbcbf249183343af7580cbfeb3e37f1ac6ccbfac76699ec",
+    "src/interventions.py": "bdc78b6a53f1f69bcc93bd27f3562eebdb235b50301717754679979ac5401c43",
+    "src/mechanisms.py": "5f0a6a0e7cb1d64aa2a0a01d682bf529aa3dd353c3ebf8c87a9644a0ee0691af",
+    "src/patching.py": "033982288c06e13f1b57dcd09ae627bda3252bb1f32b1fa01f9c26b3d25035dc",
+    "src/plots.py": "00a4fb3e3039c8a6c8a3d748e5ab4b56e10ac28c7f69d10c737e6074282258fa",
+    "src/probing.py": "f05ccc64e0274c34d2eae2943ef8a353373dec6d76f529d26aa922cf8519650a",
+    "src/residual_diagnostics.py": "dcf68760e483a6b194478db6da68ac0ee31b8e3f667152ae1eef47a83cc6ccae",
+    "src/run_all_tokens.py": "5c4f6a04ed7d8285655e61acdc9bdb59912cd15120f8603c826bf5ce4e1aa87e",
+    "src/run_attention_extension.py": "8db58442b58e856c28d8376b4a7902d7285221c7bd74f79787c7d27cb2785348",
+    "src/run_directional_patching.py": "7ce671ea4d8a328eec4ff2b2a94c937e9bbbf81c6839bd6a01668662e260013f",
+    "src/run_followups.py": "9a47adf8ac0395e65c55c2942d7fabe4a323be3b9a4143a8a528de9343ce11f0",
+    "src/run_geometry.py": "f2ca2f6709765a77d2fe2d464c118985fb7adde88534ca40c5e7be4ff7195545",
+    "src/run_head_validation.py": "d4aa68ac15037356ef836adeda1c6090df07643a3cf0b7daa15623cf2a499675",
+    "src/run_heads.py": "cda395acb89980fa35a9066f5c0841e0ee80fb33f927ccf8ed28ce731e261bba",
+    "src/run_interventions.py": "6695f7a5ded33701cd949009e6a529a0e99fbe56253d6be1beb27598de548a31",
+    "src/run_joint.py": "2741d8b510e1bfbad63b8eaa9484c915866c019f22ed3128344de8895773c016",
+    "src/run_patching.py": "ed15ef09a4eccfaba264e9381628035f60782e36c989c15e09b532aab6882c2a",
+    "src/run_recovery_attention.py": "46170d9e87b58fb6f933f01cfae88f8b565db222448804296d301000f8f5575e",
+    "src/run_source_recovery.py": "de63e5cec186932f78a516cac70b78763c854e4060f4ce13bfa4649cd8dcfb59",
+    "src/run_subject.py": "2b0493be1717f89157b8cbe5d9caab4c0649a7a71e05e2aeb9de2cbc84c91792",
+    "src/run_tokenization.py": "167c9b3fc8dfc9e69da1c596ff949bb14cdc8beb9b3327d621251d8752499841",
+    "src/scoring.py": "9f71623caa60e0fe63055bf944c977c225ada518f049f01081f7fec7bfd7be6d",
+    "src/setup_figure.py": "9f2879dc5350b9e795bebf360f1075d59596057ada355ba4281262718ff57ed9",
+    "src/source_heads.py": "e0f778d244dc8cfff3b19339442b82000582139da9314352366eb67e4b6d1add",
+    "src/token_roles.py": "6131639e9f557cc9f2bd163a44701f67d73e7530d432b082435055a4d7635ca8",
+    "src/validate_evidence.py": "06a17bdf3f3945eae83ec0eeec879b183ea28c5cf2699b953ce21af8061eb931",
+    "src/validate_phase1.py": "0a2852e015f3a92cee682e923091592b9206a5ba23c017d48e429ead461ea94e"
+  },
+  "auditor_sha256": "0a2852e015f3a92cee682e923091592b9206a5ba23c017d48e429ead461ea94e"
+}

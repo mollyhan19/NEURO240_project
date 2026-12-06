@@ -1,0 +1,4 @@
+metric,saved,current
+early_subject_vs_late_last_mean_cosine,0.19548683980651824,0.19548562381143747
+early_subject_vs_late_last_mean_excess_above_null,0.019453977106209924,0.019451139529375095
+early_subject_to_late_last_mean_transfer_auc,0.6955958854129887,0.6955935315302592

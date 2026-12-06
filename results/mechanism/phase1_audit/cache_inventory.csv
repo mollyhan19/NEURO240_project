@@ -1,0 +1,6 @@
+path,bytes,manifest
+acts/pythia-160m/all_tokens_float32,161353489,True
+acts/pythia-160m/head_validation_float32,53902586,True
+acts/pythia-160m/patching_float32,116613613,True
+acts/pythia-160m/source_recovery_float32,446166748,True
+acts/pythia-160m/template,57003544,False

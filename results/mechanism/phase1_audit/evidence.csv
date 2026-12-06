@@ -1,0 +1,147 @@
+experiment,cohort,metric,value,source,selection
+H1,985 train / 238 test,mean_cross_position_cosine,0.19548683980651824,results/mechanism/geometry/direction_pairs.csv,meandiff; subj1–6 vs last7–11
+H1,985 train / 238 test,mean_excess_above_cell_null,0.019453977106209924,results/mechanism/geometry/direction_pairs.csv,meandiff; subj1–6 vs last7–11
+source contribution,224 PP/RC,number_gap,-0.005720601461462138,results/mechanism/source_recovery/source_group_summary.csv,attractor_span
+source contribution,224 PP/RC,number_gap,1.021233347735168,results/mechanism/source_recovery/source_group_summary.csv,intermediate
+source contribution,224 PP/RC,number_gap,0.0009185999286793438,results/mechanism/source_recovery/source_group_summary.csv,opening_determiner
+source contribution,224 PP/RC,number_gap,0.012516105155871824,results/mechanism/source_recovery/source_group_summary.csv,self
+source contribution,224 PP/RC,number_gap,0.6881555962151781,results/mechanism/source_recovery/source_group_summary.csv,subject
+F1,224 PP/RC,accuracy,0.9910714285714286,results/mechanism/erasure_failure/summary.csv,last; L1; congruent=False
+F1,224 PP/RC,mean_margin,3.11669431413923,results/mechanism/erasure_failure/summary.csv,last; L1; congruent=False
+F1,224 PP/RC,accuracy,1.0,results/mechanism/erasure_failure/summary.csv,last; L1; congruent=True
+F1,224 PP/RC,mean_margin,4.0718890598842075,results/mechanism/erasure_failure/summary.csv,last; L1; congruent=True
+F1,224 PP/RC,accuracy,0.8125,results/mechanism/erasure_failure/summary.csv,last; L7; congruent=False
+F1,224 PP/RC,mean_margin,1.1794662475585938,results/mechanism/erasure_failure/summary.csv,last; L7; congruent=False
+F1,224 PP/RC,accuracy,0.9107142857142857,results/mechanism/erasure_failure/summary.csv,last; L7; congruent=True
+F1,224 PP/RC,mean_margin,1.9045955113002233,results/mechanism/erasure_failure/summary.csv,last; L7; congruent=True
+F1,224 PP/RC,accuracy,0.4107142857142857,results/mechanism/erasure_failure/summary.csv,last; L12; congruent=False
+F1,224 PP/RC,mean_margin,-0.328239985874721,results/mechanism/erasure_failure/summary.csv,last; L12; congruent=False
+F1,224 PP/RC,accuracy,0.75,results/mechanism/erasure_failure/summary.csv,last; L12; congruent=True
+F1,224 PP/RC,mean_margin,0.6801937648228237,results/mechanism/erasure_failure/summary.csv,last; L12; congruent=True
+F1,224 PP/RC,accuracy,0.6875,results/mechanism/erasure_failure/summary.csv,subj; L1; congruent=False
+F1,224 PP/RC,mean_margin,0.5854748317173549,results/mechanism/erasure_failure/summary.csv,subj; L1; congruent=False
+F1,224 PP/RC,accuracy,0.8392857142857143,results/mechanism/erasure_failure/summary.csv,subj; L1; congruent=True
+F1,224 PP/RC,mean_margin,1.7311248779296875,results/mechanism/erasure_failure/summary.csv,subj; L1; congruent=True
+F1,224 PP/RC,accuracy,0.9821428571428571,results/mechanism/erasure_failure/summary.csv,subj; L7; congruent=False
+F1,224 PP/RC,mean_margin,2.4245801653180803,results/mechanism/erasure_failure/summary.csv,subj; L7; congruent=False
+F1,224 PP/RC,accuracy,0.9910714285714286,results/mechanism/erasure_failure/summary.csv,subj; L7; congruent=True
+F1,224 PP/RC,mean_margin,3.4411779131208147,results/mechanism/erasure_failure/summary.csv,subj; L7; congruent=True
+F1,224 PP/RC,accuracy,0.9910714285714286,results/mechanism/erasure_failure/summary.csv,subj; L12; congruent=False
+F1,224 PP/RC,mean_margin,3.1123199462890625,results/mechanism/erasure_failure/summary.csv,subj; L12; congruent=False
+F1,224 PP/RC,accuracy,1.0,results/mechanism/erasure_failure/summary.csv,subj; L12; congruent=True
+F1,224 PP/RC,mean_margin,4.070595877511161,results/mechanism/erasure_failure/summary.csv,subj; L12; congruent=True
+F2,all,accuracy,0.5462184873949579,results/mechanism/attention_extension/summary.csv,after_from; L1
+F2,all,mean_margin,0.32733051716780465,results/mechanism/attention_extension/summary.csv,after_from; L1
+F2,all,margin_removed,0.9108867452699578,results/mechanism/attention_extension/summary.csv,after_from; L1
+F2,all,accuracy,0.9705882352941176,results/mechanism/attention_extension/summary.csv,after_from; L7
+F2,all,mean_margin,2.685159122242647,results/mechanism/attention_extension/summary.csv,after_from; L7
+F2,all,margin_removed,0.26898576117656114,results/mechanism/attention_extension/summary.csv,after_from; L7
+F2,all,accuracy,0.9831932773109243,results/mechanism/attention_extension/summary.csv,last_from; L1
+F2,all,mean_margin,2.7054017651982667,results/mechanism/attention_extension/summary.csv,last_from; L1
+F2,all,margin_removed,0.2634748549105601,results/mechanism/attention_extension/summary.csv,last_from; L1
+F2,all,accuracy,0.9747899159663865,results/mechanism/attention_extension/summary.csv,last_from; L7
+F2,all,mean_margin,2.7197724670923056,results/mechanism/attention_extension/summary.csv,last_from; L7
+F2,all,margin_removed,0.2595625401358381,results/mechanism/attention_extension/summary.csv,last_from; L7
+F2,pp+rc,accuracy,0.5178571428571429,results/mechanism/attention_extension/summary.csv,after_from; L1
+F2,pp+rc,mean_margin,0.036511284964425225,results/mechanism/attention_extension/summary.csv,after_from; L1
+F2,pp+rc,margin_removed,0.9898339567255231,results/mechanism/attention_extension/summary.csv,after_from; L1
+F2,pp+rc,accuracy,0.96875,results/mechanism/attention_extension/summary.csv,after_from; L7
+F2,pp+rc,mean_margin,2.5417041778564453,results/mechanism/attention_extension/summary.csv,after_from; L7
+F2,pp+rc,margin_removed,0.29229895118225,results/mechanism/attention_extension/summary.csv,after_from; L7
+F2,pp+rc,accuracy,0.9821428571428571,results/mechanism/attention_extension/summary.csv,last_from; L1
+F2,pp+rc,mean_margin,2.5632119859967912,results/mechanism/attention_extension/summary.csv,last_from; L1
+F2,pp+rc,margin_removed,0.28631041069382446,results/mechanism/attention_extension/summary.csv,last_from; L1
+F2,pp+rc,accuracy,0.9732142857142857,results/mechanism/attention_extension/summary.csv,last_from; L7
+F2,pp+rc,mean_margin,2.5784808567592075,results/mechanism/attention_extension/summary.csv,last_from; L7
+F2,pp+rc,margin_removed,0.28205901277467804,results/mechanism/attention_extension/summary.csv,last_from; L7
+H1,238 templates,cos_meandiff_rec_vs_orig_last,0.5486101493566345,results/mechanism/geometry/recovery_layer07.csv,L8
+H1,238 templates,cos_logistic_rec_vs_orig_last,0.28176209968406973,results/mechanism/geometry/recovery_layer07.csv,L8
+H1,238 templates,meandiff_norm_ratio_rec_vs_orig,0.3372616061374954,results/mechanism/geometry/recovery_layer07.csv,L8
+H1,238 templates,cos_meandiff_rec_vs_orig_last,0.6308030782251551,results/mechanism/geometry/recovery_layer07.csv,L9
+H1,238 templates,cos_logistic_rec_vs_orig_last,0.44823269144244526,results/mechanism/geometry/recovery_layer07.csv,L9
+H1,238 templates,meandiff_norm_ratio_rec_vs_orig,0.28677189439074696,results/mechanism/geometry/recovery_layer07.csv,L9
+H1,238 templates,cos_meandiff_rec_vs_orig_last,0.793292735542614,results/mechanism/geometry/recovery_layer07.csv,L10
+H1,238 templates,cos_logistic_rec_vs_orig_last,0.4849599026412055,results/mechanism/geometry/recovery_layer07.csv,L10
+H1,238 templates,meandiff_norm_ratio_rec_vs_orig,0.4077417472095864,results/mechanism/geometry/recovery_layer07.csv,L10
+H1,238 templates,cos_meandiff_rec_vs_orig_last,0.8935555279237869,results/mechanism/geometry/recovery_layer07.csv,L11
+H1,238 templates,cos_logistic_rec_vs_orig_last,0.5129089567529123,results/mechanism/geometry/recovery_layer07.csv,L11
+H1,238 templates,meandiff_norm_ratio_rec_vs_orig,0.3377125938827956,results/mechanism/geometry/recovery_layer07.csv,L11
+H2/H3,416 exploratory; 927 train,gap_ref,1.8184812241771187,results/mechanism/heads/head_scores.csv,L7H4
+H2/H3,416 exploratory; 927 train,gap_ref_train,1.8009518346082123,results/mechanism/heads/head_scores.csv,L7H4
+H2/H3,416 exploratory; 927 train,frac_ref,0.7421205455084768,results/mechanism/heads/head_scores.csv,L7H4
+H2/H3,416 exploratory; 927 train,gap_ref,0.47559632964503884,results/mechanism/heads/head_scores.csv,L12H7
+H2/H3,416 exploratory; 927 train,gap_ref_train,0.45313428353345775,results/mechanism/heads/head_scores.csv,L12H7
+H2/H3,416 exploratory; 927 train,frac_ref,0.19409043266735898,results/mechanism/heads/head_scores.csv,L12H7
+H2/H3,416 exploratory; 927 train,gap_ref,0.39174407342216,results/mechanism/heads/head_scores.csv,L10H3
+H2/H3,416 exploratory; 927 train,gap_ref_train,0.4064727486338817,results/mechanism/heads/head_scores.csv,L10H3
+H2/H3,416 exploratory; 927 train,frac_ref,0.1598704026209127,results/mechanism/heads/head_scores.csv,L10H3
+H2/H3,416 exploratory; 927 train,gap_ref,0.30530456424905705,results/mechanism/heads/head_scores.csv,L12H11
+H2/H3,416 exploratory; 927 train,gap_ref_train,0.2941277291326233,results/mechanism/heads/head_scores.csv,L12H11
+H2/H3,416 exploratory; 927 train,frac_ref,0.12459451698175467,results/mechanism/heads/head_scores.csv,L12H11
+H2/H3,416 exploratory; 927 train,gap_ref,0.21899751937375045,results/mechanism/heads/head_scores.csv,L5H2
+H2/H3,416 exploratory; 927 train,gap_ref_train,0.21962544259428807,results/mechanism/heads/head_scores.csv,L5H2
+H2/H3,416 exploratory; 927 train,frac_ref,0.0893726899029128,results/mechanism/heads/head_scores.csv,L5H2
+H2/H3,416 exploratory; 927 train,gap_ref,0.21587015427156495,results/mechanism/heads/head_scores.csv,L8H1
+H2/H3,416 exploratory; 927 train,gap_ref_train,0.21405402704460771,results/mechanism/heads/head_scores.csv,L8H1
+H2/H3,416 exploratory; 927 train,frac_ref,0.08809641502870381,results/mechanism/heads/head_scores.csv,L8H1
+H4,448 paired recipients,margin_loss,1.9501224243973214,results/mechanism/head_validation/summary.csv,individual_L7H4; mean; train_mean
+H4,448 paired recipients,accuracy,0.8839285714285714,results/mechanism/head_validation/summary.csv,individual_L7H4; mean; train_mean
+H4,448 paired recipients,flip_rate,0.10609480812641084,results/mechanism/head_validation/summary.csv,individual_L7H4; mean; train_mean
+H4,448 paired recipients,margin_loss,4.375353677120535,results/mechanism/head_validation/summary.csv,individual_L7H4; patch; opposite_number
+H4,448 paired recipients,accuracy,0.24776785714285715,results/mechanism/head_validation/summary.csv,individual_L7H4; patch; opposite_number
+H4,448 paired recipients,flip_rate,0.7494356659142212,results/mechanism/head_validation/summary.csv,individual_L7H4; patch; opposite_number
+H4,448 paired recipients,margin_loss,-0.018286205203839286,results/mechanism/head_validation/summary.csv,individual_L7H4; patch; same_number
+H4,448 paired recipients,accuracy,0.9888392857142857,results/mechanism/head_validation/summary.csv,individual_L7H4; patch; same_number
+H4,448 paired recipients,flip_rate,0.0,results/mechanism/head_validation/summary.csv,individual_L7H4; patch; same_number
+H4,448 paired recipients,margin_loss,3.1875630769375,results/mechanism/head_validation/summary.csv,top_6; mean; train_mean
+H4,448 paired recipients,accuracy,0.6160714285714286,results/mechanism/head_validation/summary.csv,top_6; mean; train_mean
+H4,448 paired recipients,flip_rate,0.37697516930022573,results/mechanism/head_validation/summary.csv,top_6; mean; train_mean
+H4,448 paired recipients,margin_loss,6.564051218303571,results/mechanism/head_validation/summary.csv,top_6; patch; opposite_number
+H4,448 paired recipients,accuracy,0.020089285714285716,results/mechanism/head_validation/summary.csv,top_6; patch; opposite_number
+H4,448 paired recipients,flip_rate,0.9796839729119639,results/mechanism/head_validation/summary.csv,top_6; patch; opposite_number
+H4,448 paired recipients,margin_loss,-0.04005877143001487,results/mechanism/head_validation/summary.csv,top_6; patch; same_number
+H4,448 paired recipients,accuracy,0.9903273809523808,results/mechanism/head_validation/summary.csv,top_6; patch; same_number
+H4,448 paired recipients,flip_rate,0.0,results/mechanism/head_validation/summary.csv,top_6; patch; same_number
+source,224 PP/RC,accuracy,1.0,results/mechanism/source_recovery/source_summary.csv,attractor
+source,224 PP/RC,margin_loss,-0.09069442749023438,results/mechanism/source_recovery/source_summary.csv,attractor
+source,224 PP/RC,accuracy,0.9776785714285714,results/mechanism/source_recovery/source_summary.csv,intermediate
+source,224 PP/RC,margin_loss,0.3379584721156529,results/mechanism/source_recovery/source_summary.csv,intermediate
+source,224 PP/RC,accuracy,0.9955357142857143,results/mechanism/source_recovery/source_summary.csv,none
+source,224 PP/RC,margin_loss,-5.449567522321429e-06,results/mechanism/source_recovery/source_summary.csv,none
+source,224 PP/RC,accuracy,0.9955357142857143,results/mechanism/source_recovery/source_summary.csv,opening_determiner
+source,224 PP/RC,margin_loss,-0.03488758632114956,results/mechanism/source_recovery/source_summary.csv,opening_determiner
+source,224 PP/RC,accuracy,0.9955357142857143,results/mechanism/source_recovery/source_summary.csv,self
+source,224 PP/RC,margin_loss,-0.03220176696777344,results/mechanism/source_recovery/source_summary.csv,self
+source,224 PP/RC,accuracy,0.9910714285714286,results/mechanism/source_recovery/source_summary.csv,subject
+source,224 PP/RC,margin_loss,0.26699801853724886,results/mechanism/source_recovery/source_summary.csv,subject
+conditioned,224 PP/RC,accuracy,0.8705357142857143,results/mechanism/source_recovery/recovery_summary.csv,LEACE6; L7H4; all_prior=False
+conditioned,224 PP/RC,mean_margin,1.367255347115653,results/mechanism/source_recovery/recovery_summary.csv,LEACE6; L7H4; all_prior=False
+conditioned,224 PP/RC,accuracy,0.9821428571428571,results/mechanism/source_recovery/recovery_summary.csv,LEACE6; none; all_prior=False
+conditioned,224 PP/RC,mean_margin,3.4343103681291853,results/mechanism/source_recovery/recovery_summary.csv,LEACE6; none; all_prior=False
+conditioned,224 PP/RC,accuracy,0.6071428571428571,results/mechanism/source_recovery/recovery_summary.csv,LEACE7; late_group; all_prior=False
+conditioned,224 PP/RC,mean_margin,0.3777602059500558,results/mechanism/source_recovery/recovery_summary.csv,LEACE7; late_group; all_prior=False
+conditioned,224 PP/RC,accuracy,0.5580357142857143,results/mechanism/source_recovery/recovery_summary.csv,LEACE7; late_group; all_prior=True
+conditioned,224 PP/RC,mean_margin,0.2549419403076172,results/mechanism/source_recovery/recovery_summary.csv,LEACE7; late_group; all_prior=True
+conditioned,224 PP/RC,accuracy,0.8616071428571429,results/mechanism/source_recovery/recovery_summary.csv,LEACE7; none; all_prior=False
+conditioned,224 PP/RC,mean_margin,1.5419412340436662,results/mechanism/source_recovery/recovery_summary.csv,LEACE7; none; all_prior=False
+conditioned,224 PP/RC,accuracy,0.5535714285714286,results/mechanism/source_recovery/recovery_summary.csv,LEACE7; none; all_prior=True
+conditioned,224 PP/RC,mean_margin,0.29931531633649555,results/mechanism/source_recovery/recovery_summary.csv,LEACE7; none; all_prior=True
+conditioned probe,224 PP/RC,test_acc,0.9821428571428571,results/mechanism/source_recovery/recovery_probes.csv,LEACE7; none; all_prior=False
+conditioned probe,224 PP/RC,auc,0.9992028061224489,results/mechanism/source_recovery/recovery_probes.csv,LEACE7; none; all_prior=False
+conditioned probe,224 PP/RC,test_threshold_balanced_acc,0.9732142857142857,results/mechanism/source_recovery/recovery_probes.csv,LEACE7; none; all_prior=False
+conditioned probe,224 PP/RC,test_acc,0.9285714285714286,results/mechanism/source_recovery/recovery_probes.csv,LEACE7; late_group; all_prior=False
+conditioned probe,224 PP/RC,auc,0.9839764030612245,results/mechanism/source_recovery/recovery_probes.csv,LEACE7; late_group; all_prior=False
+conditioned probe,224 PP/RC,test_threshold_balanced_acc,0.9285714285714286,results/mechanism/source_recovery/recovery_probes.csv,LEACE7; late_group; all_prior=False
+conditioned probe,224 PP/RC,test_acc,1.0,results/mechanism/source_recovery/recovery_probes.csv,LEACE6; none; all_prior=False
+conditioned probe,224 PP/RC,auc,1.0,results/mechanism/source_recovery/recovery_probes.csv,LEACE6; none; all_prior=False
+conditioned probe,224 PP/RC,test_threshold_balanced_acc,1.0,results/mechanism/source_recovery/recovery_probes.csv,LEACE6; none; all_prior=False
+conditioned probe,224 PP/RC,test_acc,0.9732142857142857,results/mechanism/source_recovery/recovery_probes.csv,LEACE6; L7H4; all_prior=False
+conditioned probe,224 PP/RC,auc,0.9978475765306123,results/mechanism/source_recovery/recovery_probes.csv,LEACE6; L7H4; all_prior=False
+conditioned probe,224 PP/RC,test_threshold_balanced_acc,0.9776785714285714,results/mechanism/source_recovery/recovery_probes.csv,LEACE6; L7H4; all_prior=False
+conditioned probe,224 PP/RC,test_acc,0.8794642857142857,results/mechanism/source_recovery/recovery_probes.csv,LEACE7; none; all_prior=True
+conditioned probe,224 PP/RC,auc,0.9421237244897959,results/mechanism/source_recovery/recovery_probes.csv,LEACE7; none; all_prior=True
+conditioned probe,224 PP/RC,test_threshold_balanced_acc,0.8482142857142858,results/mechanism/source_recovery/recovery_probes.csv,LEACE7; none; all_prior=True
+conditioned probe,224 PP/RC,test_acc,0.8616071428571429,results/mechanism/source_recovery/recovery_probes.csv,LEACE7; late_group; all_prior=True
+conditioned probe,224 PP/RC,auc,0.9461894132653061,results/mechanism/source_recovery/recovery_probes.csv,LEACE7; late_group; all_prior=True
+conditioned probe,224 PP/RC,test_threshold_balanced_acc,0.8616071428571429,results/mechanism/source_recovery/recovery_probes.csv,LEACE7; late_group; all_prior=True
+R1,224 PP/RC test,layer7_standardized_mean_gap,0.136620965551988,results/mechanism/residual_diagnostics/summary.csv,leace; layer7; test; pp+rc

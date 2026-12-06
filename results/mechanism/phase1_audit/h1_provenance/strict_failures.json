@@ -1,0 +1,87 @@
+[
+  {
+    "check": "H1 train mean direction ('subj', 2)",
+    "status": "FAIL",
+    "detail": "max_abs=1.68715066e-05; atol=1e-05; rtol=1e-6"
+  },
+  {
+    "check": "H1 train mean direction ('subj', 3)",
+    "status": "FAIL",
+    "detail": "max_abs=1.980857e-05; atol=1e-05; rtol=1e-6"
+  },
+  {
+    "check": "H1 train mean direction ('subj', 4)",
+    "status": "FAIL",
+    "detail": "max_abs=1.68715066e-05; atol=1e-05; rtol=1e-6"
+  },
+  {
+    "check": "H1 train mean direction ('subj', 5)",
+    "status": "FAIL",
+    "detail": "max_abs=3.37430132e-05; atol=1e-05; rtol=1e-6"
+  },
+  {
+    "check": "H1 train mean direction ('subj', 6)",
+    "status": "FAIL",
+    "detail": "max_abs=0.000134698276; atol=1e-05; rtol=1e-6"
+  },
+  {
+    "check": "H1 train mean direction ('subj', 7)",
+    "status": "FAIL",
+    "detail": "max_abs=6.74860264e-05; atol=1e-05; rtol=1e-6"
+  },
+  {
+    "check": "H1 train mean direction ('subj', 8)",
+    "status": "FAIL",
+    "detail": "max_abs=5.92625572e-05; atol=1e-05; rtol=1e-6"
+  },
+  {
+    "check": "H1 train mean direction ('subj', 9)",
+    "status": "FAIL",
+    "detail": "max_abs=8.4357533e-05; atol=1e-05; rtol=1e-6"
+  },
+  {
+    "check": "H1 train mean direction ('subj', 10)",
+    "status": "FAIL",
+    "detail": "max_abs=0.000269944106; atol=1e-05; rtol=1e-6"
+  },
+  {
+    "check": "H1 train mean direction ('subj', 11)",
+    "status": "FAIL",
+    "detail": "max_abs=0.000136573447; atol=1e-05; rtol=1e-6"
+  },
+  {
+    "check": "H1 train mean direction ('subj', 12)",
+    "status": "FAIL",
+    "detail": "max_abs=0.000269944106; atol=1e-05; rtol=1e-6"
+  },
+  {
+    "check": "H1 train mean direction ('last', 8)",
+    "status": "FAIL",
+    "detail": "max_abs=3.1725921e-05; atol=1e-05; rtol=1e-6"
+  },
+  {
+    "check": "H1 train mean direction ('last', 9)",
+    "status": "FAIL",
+    "detail": "max_abs=4.7572777e-05; atol=1e-05; rtol=1e-6"
+  },
+  {
+    "check": "H1 train mean direction ('last', 10)",
+    "status": "FAIL",
+    "detail": "max_abs=4.16422844e-05; atol=1e-05; rtol=1e-6"
+  },
+  {
+    "check": "H1 train mean direction ('last', 11)",
+    "status": "FAIL",
+    "detail": "max_abs=3.9649349e-05; atol=1e-05; rtol=1e-6"
+  },
+  {
+    "check": "H1 train mean direction ('last', 12)",
+    "status": "FAIL",
+    "detail": "max_abs=7.53772454e-05; atol=1e-05; rtol=1e-6"
+  },
+  {
+    "check": "H1 all 1352 transfer AUCs",
+    "status": "FAIL",
+    "detail": "max_abs=0.00120048019; atol=2e-06; rtol=1e-6"
+  }
+]
