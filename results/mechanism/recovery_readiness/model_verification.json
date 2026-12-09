@@ -1,0 +1,46 @@
+{
+  "revision_requested": "50f5173d932e8e61f858120bcb800b97af589f46",
+  "revision_remote": "50f5173d932e8e61f858120bcb800b97af589f46",
+  "files": [
+    {
+      "file": "config.json",
+      "algorithm": "git-blob-sha1",
+      "expected": "b8368ff94f3bcf3088de5e9912251fc0208ae524",
+      "actual": "b8368ff94f3bcf3088de5e9912251fc0208ae524",
+      "matches": true,
+      "bytes": 569
+    },
+    {
+      "file": "model.safetensors",
+      "algorithm": "sha256",
+      "expected": "29d2e457a664e41c12c735f20a36dc0956a665f614a54ce5db21a32e75965270",
+      "actual": "29d2e457a664e41c12c735f20a36dc0956a665f614a54ce5db21a32e75965270",
+      "matches": true,
+      "bytes": 374998696
+    },
+    {
+      "file": "special_tokens_map.json",
+      "algorithm": "git-blob-sha1",
+      "expected": "0204ed10c186a4c7c68f55dff8f26087a45898d6",
+      "actual": "0204ed10c186a4c7c68f55dff8f26087a45898d6",
+      "matches": true,
+      "bytes": 99
+    },
+    {
+      "file": "tokenizer.json",
+      "algorithm": "git-blob-sha1",
+      "expected": "f74dfbfab8f97770a87769c739fb080c21c8bacc",
+      "actual": "f74dfbfab8f97770a87769c739fb080c21c8bacc",
+      "matches": true,
+      "bytes": 2113710
+    },
+    {
+      "file": "tokenizer_config.json",
+      "algorithm": "git-blob-sha1",
+      "expected": "f1860edb10f80bcaf7b023fce47c68a23b724c23",
+      "actual": "f1860edb10f80bcaf7b023fce47c68a23b724c23",
+      "matches": true,
+      "bytes": 396
+    }
+  ]
+}

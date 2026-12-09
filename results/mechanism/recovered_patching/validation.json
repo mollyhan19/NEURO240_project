@@ -1,0 +1,249 @@
+{
+  "identity_LEACE_logits": {
+    "max_abs": 3.814697265625e-06,
+    "tolerance": 0.005,
+    "passed": true
+  },
+  "batched_unbatched": {
+    "max_abs": 0.0006103515625,
+    "tolerance": 0.003,
+    "passed": true
+  },
+  "condition_cache_L8": {
+    "max_abs": 0.0,
+    "tolerance": 0.005,
+    "passed": true
+  },
+  "cached_final_readout": {
+    "max_abs": 0.0029296875,
+    "tolerance": 0.005,
+    "passed": true
+  },
+  "cached_online_LEACE_algebra": {
+    "max_abs": 1.1920928955078125e-07,
+    "tolerance": 0.002,
+    "passed": true
+  },
+  "LEACE_other_tokens_unchanged": {
+    "max_abs": 0.0,
+    "tolerance": 0,
+    "passed": true
+  },
+  "split_and_pair_alignment": {
+    "passed": true,
+    "train": 927,
+    "val": 192,
+    "test": 224,
+    "recipients": 448
+  },
+  "norm_L9_logistic_probe_-1": {
+    "max_abs": 3.461213782429695e-05,
+    "tolerance": 0.002,
+    "passed": true
+  },
+  "component_reconstruction_L9_logistic": {
+    "max_abs": 3.814697265625e-06,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "norm_L9_logistic_norm_random_0": {
+    "max_abs": 3.457069396972656e-05,
+    "tolerance": 0.002,
+    "passed": true
+  },
+  "norm_L9_logistic_norm_random_1": {
+    "max_abs": 3.460049629211426e-05,
+    "tolerance": 0.002,
+    "passed": true
+  },
+  "norm_L9_logistic_norm_random_2": {
+    "max_abs": 3.460049629211426e-05,
+    "tolerance": 0.002,
+    "passed": true
+  },
+  "norm_L9_logistic_norm_random_3": {
+    "max_abs": 3.463029861450195e-05,
+    "tolerance": 0.002,
+    "passed": true
+  },
+  "norm_L9_logistic_norm_random_4": {
+    "max_abs": 3.460049629211426e-05,
+    "tolerance": 0.002,
+    "passed": true
+  },
+  "norm_L9_classmean_probe_-1": {
+    "max_abs": 7.140636444091797e-05,
+    "tolerance": 0.002,
+    "passed": true
+  },
+  "component_reconstruction_L9_classmean": {
+    "max_abs": 1.9073486328125e-06,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "norm_L9_classmean_norm_random_0": {
+    "max_abs": 7.139146327972412e-05,
+    "tolerance": 0.002,
+    "passed": true
+  },
+  "norm_L9_classmean_norm_random_1": {
+    "max_abs": 7.137656211853027e-05,
+    "tolerance": 0.002,
+    "passed": true
+  },
+  "norm_L9_classmean_norm_random_2": {
+    "max_abs": 7.145106792449951e-05,
+    "tolerance": 0.002,
+    "passed": true
+  },
+  "norm_L9_classmean_norm_random_3": {
+    "max_abs": 7.140636444091797e-05,
+    "tolerance": 0.002,
+    "passed": true
+  },
+  "norm_L9_classmean_norm_random_4": {
+    "max_abs": 7.140636444091797e-05,
+    "tolerance": 0.002,
+    "passed": true
+  },
+  "norm_L10_logistic_probe_-1": {
+    "max_abs": 0.0003465414047241211,
+    "tolerance": 0.002,
+    "passed": true
+  },
+  "component_reconstruction_L10_logistic": {
+    "max_abs": 1.430511474609375e-06,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "norm_L10_logistic_norm_random_0": {
+    "max_abs": 0.0003464221954345703,
+    "tolerance": 0.002,
+    "passed": true
+  },
+  "norm_L10_logistic_norm_random_1": {
+    "max_abs": 0.0003464221954345703,
+    "tolerance": 0.002,
+    "passed": true
+  },
+  "norm_L10_logistic_norm_random_2": {
+    "max_abs": 0.0003464221954345703,
+    "tolerance": 0.002,
+    "passed": true
+  },
+  "norm_L10_logistic_norm_random_3": {
+    "max_abs": 0.0003464221954345703,
+    "tolerance": 0.002,
+    "passed": true
+  },
+  "norm_L10_logistic_norm_random_4": {
+    "max_abs": 0.0003464221954345703,
+    "tolerance": 0.002,
+    "passed": true
+  },
+  "norm_L10_classmean_probe_-1": {
+    "max_abs": 0.0005478858947753906,
+    "tolerance": 0.002,
+    "passed": true
+  },
+  "component_reconstruction_L10_classmean": {
+    "max_abs": 9.5367431640625e-07,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "norm_L10_classmean_norm_random_0": {
+    "max_abs": 0.0005478262901306152,
+    "tolerance": 0.002,
+    "passed": true
+  },
+  "norm_L10_classmean_norm_random_1": {
+    "max_abs": 0.0005478858947753906,
+    "tolerance": 0.002,
+    "passed": true
+  },
+  "norm_L10_classmean_norm_random_2": {
+    "max_abs": 0.0005478858947753906,
+    "tolerance": 0.002,
+    "passed": true
+  },
+  "norm_L10_classmean_norm_random_3": {
+    "max_abs": 0.0005478858947753906,
+    "tolerance": 0.002,
+    "passed": true
+  },
+  "norm_L10_classmean_norm_random_4": {
+    "max_abs": 0.0005478858947753906,
+    "tolerance": 0.002,
+    "passed": true
+  },
+  "norm_L11_logistic_probe_-1": {
+    "max_abs": 0.0002657771110534668,
+    "tolerance": 0.002,
+    "passed": true
+  },
+  "component_reconstruction_L11_logistic": {
+    "max_abs": 1.9073486328125e-06,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "norm_L11_logistic_norm_random_0": {
+    "max_abs": 0.0002657175064086914,
+    "tolerance": 0.002,
+    "passed": true
+  },
+  "norm_L11_logistic_norm_random_1": {
+    "max_abs": 0.0002657175064086914,
+    "tolerance": 0.002,
+    "passed": true
+  },
+  "norm_L11_logistic_norm_random_2": {
+    "max_abs": 0.0002657175064086914,
+    "tolerance": 0.002,
+    "passed": true
+  },
+  "norm_L11_logistic_norm_random_3": {
+    "max_abs": 0.0002657175064086914,
+    "tolerance": 0.002,
+    "passed": true
+  },
+  "norm_L11_logistic_norm_random_4": {
+    "max_abs": 0.0002657175064086914,
+    "tolerance": 0.002,
+    "passed": true
+  },
+  "norm_L11_classmean_probe_-1": {
+    "max_abs": 0.00034928321838378906,
+    "tolerance": 0.002,
+    "passed": true
+  },
+  "component_reconstruction_L11_classmean": {
+    "max_abs": 1.9073486328125e-06,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "norm_L11_classmean_norm_random_0": {
+    "max_abs": 0.0003490447998046875,
+    "tolerance": 0.002,
+    "passed": true
+  },
+  "norm_L11_classmean_norm_random_1": {
+    "max_abs": 0.0003490447998046875,
+    "tolerance": 0.002,
+    "passed": true
+  },
+  "norm_L11_classmean_norm_random_2": {
+    "max_abs": 0.0003490447998046875,
+    "tolerance": 0.002,
+    "passed": true
+  },
+  "norm_L11_classmean_norm_random_3": {
+    "max_abs": 0.0003490447998046875,
+    "tolerance": 0.002,
+    "passed": true
+  },
+  "norm_L11_classmean_norm_random_4": {
+    "max_abs": 0.0003490447998046875,
+    "tolerance": 0.002,
+    "passed": true
+  }
+}

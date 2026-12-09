@@ -1,0 +1,28 @@
+{
+  "scope": "R2 rendering and paired aggregation only; no model inference or probe fitting",
+  "display_width_inches": 6.5,
+  "min_label_pt": 9,
+  "dpi": 400,
+  "bootstrap": {
+    "n": 5000,
+    "seed": 0,
+    "unit": "subject noun lemma",
+    "estimator": "item-weighted paired mean margin loss",
+    "clusters": 7
+  },
+  "sources": {
+    "results/probe_results.csv": "9930ee043f7af20fefbe96833c43c1b303d18afa47556063588e84b921166af1",
+    "results/mechanism/non_simple/joint_item_scores.csv": "5ca246aa77d7f918ad5ca6f7ebd2a016241ad3fde55c4faaa35884a5d22ec158",
+    "results/mechanism/directional_patching/directional_summary.csv": "0f8969bb96e804d08d9c4a507d37f83895552220c95626fc0a6b215ded2512cb",
+    "results/mechanism/head_validation/summary.csv": "e44de48278a54befa348c3a4b9ff5f6fa346fcadcbb39fcd7af8fb86c5f909aa",
+    "results/mechanism/heads/head_scores.csv": "05f1a3e28cb6b6cfaa04e11bce8e06f877c692312020195e7cc4a7fdab602b54"
+  },
+  "runner_sha256": "e8b4892bbdc700fd89dc4cb8ced6f14f3cb053dfbff43fa9003be30a99610fd5",
+  "outputs": {
+    "evidence.csv": "e2f2527e1ec22cce5184e6858acd4e85ca9d578e9653c8ba3a6fe8cb1a19ce7a",
+    "erasure_summary.csv": "9c7942ac66f7e4266454fa13a0873c0923b71b2615ddb2bb082d0d14de2675b3",
+    "figures/fig_unified_summary.pdf": "7c889a4491a5b88cae13ab74245b9c700be406f8366206c3c2a094f68043d1e3",
+    "figures/fig_unified_summary.png": "80f5de60e1560836b59230f751438f360da716649cb8fca7bb25a3966aa1a98b"
+  },
+  "interpretation": "Cohorts are separate; no between-panel subtraction, causal-share ratio, or unique-circuit claim."
+}

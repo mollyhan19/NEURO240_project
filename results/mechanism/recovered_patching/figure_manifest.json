@@ -1,0 +1,12 @@
+{
+  "inputs": {
+    "results/mechanism/recovered_patching/summary.csv": "cacc87d926715f21fbbc9beea2ba3c1995fc3f785f72f589fa8765c6fe070fdd",
+    "results/mechanism/recovered_patching/recovered_probe_metrics.csv": "376f323fdf192e8c70ace4bc008d0bb259a44b16a8f2461919ab00ad90bf65ec",
+    "results/mechanism/recovered_patching/baseline_scores.csv": "a12412d1d7292cceed73530f0d031645d0fa17dcb7d629a3184afd7fe4fdf05d",
+    "results/mechanism/patching/baseline_scores.csv": "fe4145f86030f85c8d7f9eff584fc8583968d9a72445c9af3c61122b4dee2caa"
+  },
+  "runner_sha256": "4ad0d6e89b5180cedc130af6b7b27b607df5d9333ed34921b134deec476d908b",
+  "width_inches": 6.5,
+  "min_font_pt": 9,
+  "dpi": 400
+}

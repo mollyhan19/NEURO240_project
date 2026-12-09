@@ -1,0 +1,92 @@
+{
+  "status": "complete",
+  "scope": "R4 only; full-precision PP/RC L7 LEACE with recovered logistic primary and class-mean secondary",
+  "outputs": {
+    "baseline_scores.csv": {
+      "bytes": 16120,
+      "sha256": "a12412d1d7292cceed73530f0d031645d0fa17dcb7d629a3184afd7fe4fdf05d"
+    },
+    "summary.csv": {
+      "bytes": 285710,
+      "sha256": "cacc87d926715f21fbbc9beea2ba3c1995fc3f785f72f589fa8765c6fe070fdd"
+    },
+    "random_seed_summary.csv": {
+      "bytes": 2905,
+      "sha256": "0af69708366e8e66945174656206af93415344ce7c84dc558860aa0e003179cd"
+    },
+    "pilot_complete.json": {
+      "bytes": 2214,
+      "sha256": "1bc57ad29b33a442724843278839fe45f8b5e2a9ac98c8de5b3c7f9d75e239f7"
+    },
+    "evidence.csv": {
+      "bytes": 24777,
+      "sha256": "3cf004d91d146ea8ea53b9e4dbfde0dfbf143cab01ff1bbc92dc386f0ef69091"
+    },
+    "caption.md": {
+      "bytes": 2569,
+      "sha256": "c0c51c9f7765f2a14c913ea4187a848874174b89555130c0aee736620884fbaa"
+    },
+    "saved_validation.csv": {
+      "bytes": 3649,
+      "sha256": "8da6245d3a6dddc685abe96538edf7a5d6fbd61e76e3b393c59aac672312c812"
+    },
+    "recovered_probe_metrics.csv": {
+      "bytes": 2185,
+      "sha256": "376f323fdf192e8c70ace4bc008d0bb259a44b16a8f2461919ab00ad90bf65ec"
+    },
+    "paired_controls.csv": {
+      "bytes": 2793152,
+      "sha256": "cb473190e9af27f020bc7b8e67b49b9598727f954b7290078e45780545b1373f"
+    },
+    "recovered_probe_predictions.csv": {
+      "bytes": 182547,
+      "sha256": "37346c6933df9e83b0516d46c9a4e25f09e46a860acd3c7c087d8b20312e1509"
+    },
+    "figure_manifest.json": {
+      "bytes": 683,
+      "sha256": "0a05dad39396f8bb41a376f98d615a8ff618d2919902b61c8a626fd362c388be"
+    },
+    "complete.json": {
+      "bytes": 2237,
+      "sha256": "2e443aa89fa770a6adf7dacd8bd3669cf37acec9ccb6514086bd7efdb3c5e595"
+    },
+    "recovered_directions.npz": {
+      "bytes": 173866,
+      "sha256": "2c96d86eb1f6be93cdc388fd9fd96e170d4b5fd06c546694fe79541f7cd63f7d"
+    },
+    "component_nonadditivity.csv": {
+      "bytes": 385326,
+      "sha256": "77225fa62c165ce0c621a7837e17cf6f788627a0bb437a79021abdfaf3ad11ed"
+    },
+    "validation.json": {
+      "bytes": 6030,
+      "sha256": "54b75565419139e905253b8ab118872e52fa5b508c678bf5a48e62fad60af386"
+    },
+    "item_scores.csv": {
+      "bytes": 26943753,
+      "sha256": "3de0825c8fe5884b10defdff2abf02ba6a74b056cb9ef8706d001997befd028a"
+    },
+    "NOTES.md": {
+      "bytes": 12015,
+      "sha256": "abcb0c3611ece43716729fe7cafe38369e3d94f389c94ff2b7d294ea16325a95"
+    },
+    "timings.csv": {
+      "bytes": 2918,
+      "sha256": "8084730e4541d8c7fa098a398deb08f25daf5df3725cb6967d00d71c79304988"
+    },
+    "saved_validation.json": {
+      "bytes": 227,
+      "sha256": "ccd047b5e3a596425ce39afa0b67f90cd84132ea1feb09540ad67fefabeae7db"
+    },
+    "figures/fig_recovered_patching.png": {
+      "bytes": 479535,
+      "sha256": "7611176a8a0453bc575db73197207b6afd8b1cd7ce6f49957848bdfd0397e03f"
+    },
+    "figures/fig_recovered_patching.pdf": {
+      "bytes": 39548,
+      "sha256": "bca10080cbeac03705772d4352e53c0842183badb82c24269b5dc6add27e1d65"
+    }
+  },
+  "preserved_model_verification": "results/mechanism/recovery_readiness/model_verification.json",
+  "note": "State arrays live in ignored acts/; exact hashes are in the cache manifest recorded by complete.json."
+}

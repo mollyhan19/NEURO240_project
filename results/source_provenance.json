@@ -24,6 +24,14 @@
       "executable_ast_sha256": "1ea378deadab42e53f229f178c3b451e9e2535d4735b0305a73dc34ea734ab86",
       "scope": "Docstring-only source variation; executable AST unchanged.",
       "ast_format_python": "3.12"
+    },
+    {
+      "path": "src/erasure.py",
+      "execution_sha256": "a4d69562fc60ae02b36a8b0fb9d0ce0f08e3644dc6e2ad20ea847511dd07cd47",
+      "source_sha256": "43959de71941e0ec9b6c5ae908b837f2a6c6a5505aaa1363b8fd6b36252df8f4",
+      "executable_ast_sha256": "a87d17ace3da3dbceb422378b52545c84419cb2eb4a65bbd2eb1dad727c5c57a",
+      "scope": "Documentation-only LEACE terminology correction; executable AST unchanged.",
+      "ast_format_python": "3.12"
     }
   ],
   "rendering_variants": [

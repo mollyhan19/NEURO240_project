@@ -1,0 +1,190 @@
+{
+  "revision": "50f5173d932e8e61f858120bcb800b97af589f46",
+  "resolved_snapshot": "50f5173d932e8e61f858120bcb800b97af589f46",
+  "model_type": "gpt_neox",
+  "n_layers": 12,
+  "hidden_size": 768,
+  "n_heads": 12,
+  "parameters": 162322944,
+  "dtype": "torch.float32",
+  "python": "3.12.14",
+  "platform": "macOS-15.7.3-arm64-arm-64bit",
+  "torch_mps_built": true,
+  "mps_available": true,
+  "cuda_build": null,
+  "packages": {
+    "torch": "2.15.0",
+    "transformers": "5.22.1",
+    "numpy": "2.5.4",
+    "pandas": "3.1.0",
+    "scikit-learn": "1.9.1",
+    "concept-erasure": "0.2.4",
+    "huggingface_hub": "2.4.0"
+  },
+  "model_files": {
+    "model.safetensors": {
+      "bytes": 374998696,
+      "sha256": "29d2e457a664e41c12c735f20a36dc0956a665f614a54ce5db21a32e75965270"
+    },
+    "tokenizer_config.json": {
+      "bytes": 396,
+      "sha256": "70e38394e494931c6f773ba41e19460dd4436526b852207367f04341b4066d3f"
+    },
+    "special_tokens_map.json": {
+      "bytes": 99,
+      "sha256": "6f50ab5a5a509a1c309d6171f339b196a900dc9c99ad0408ff23bb615fdae7ad"
+    },
+    "config.json": {
+      "bytes": 569,
+      "sha256": "76eb275107220e450d31258f792a2efcbee109d8b62ae0088260057dec06362f"
+    },
+    "tokenizer.json": {
+      "bytes": 2113710,
+      "sha256": "c24618a1b3e6a38167beff1c72cffd126c3a66254347304b50547d12c5f25624"
+    }
+  },
+  "model_load_seconds": 3.0601835419947747,
+  "seed": 0,
+  "threads": 4,
+  "batch_size": 64,
+  "max_tokens": 7,
+  "mean_tokens": 6.671875,
+  "row_ids": [
+    430,
+    545,
+    912,
+    1411,
+    1273,
+    314,
+    389,
+    15,
+    283,
+    33,
+    901,
+    907,
+    426,
+    455,
+    223,
+    964,
+    385,
+    576,
+    735,
+    466,
+    1355,
+    461,
+    1371,
+    764,
+    1156,
+    70,
+    219,
+    1399,
+    645,
+    337,
+    719,
+    228,
+    172,
+    910,
+    403,
+    82,
+    1337,
+    1016,
+    336,
+    1334,
+    59,
+    296,
+    254,
+    1127,
+    653,
+    1122,
+    392,
+    969,
+    454,
+    804,
+    559,
+    566,
+    982,
+    666,
+    405,
+    889,
+    1174,
+    966,
+    673,
+    984,
+    313,
+    551,
+    1012,
+    281
+  ],
+  "eraser_sha256": "4a0c15aaa674ac8e5e410940f418ca8c34a89249a4cafbd374d4d832fc27380f",
+  "benchmarks": {
+    "mps": {
+      "clean": {
+        "seconds": [
+          0.11722983297659084,
+          0.121876292017987,
+          0.12324820799403824
+        ],
+        "median_seconds": 0.121876292017987,
+        "items_per_second": 525.1226382121522
+      },
+      "leace": {
+        "seconds": [
+          0.2128797079785727,
+          0.1402439170051366,
+          0.1796231250045821
+        ],
+        "median_seconds": 0.1796231250045821,
+        "items_per_second": 356.30156194180114
+      },
+      "leace_extract_all_layers": {
+        "seconds": [
+          0.2111918749869801
+        ],
+        "median_seconds": 0.2111918749869801,
+        "items_per_second": 303.04196126837536
+      }
+    },
+    "cpu": {
+      "clean": {
+        "seconds": [
+          0.24933733299258165,
+          0.24587299997801892,
+          0.24569012501160614
+        ],
+        "median_seconds": 0.24587299997801892,
+        "items_per_second": 260.29698261184274
+      },
+      "leace": {
+        "seconds": [
+          0.2531011670071166,
+          0.2484207920206245,
+          0.2446488339919597
+        ],
+        "median_seconds": 0.2484207920206245,
+        "items_per_second": 257.62738891310903
+      },
+      "leace_extract_all_layers": {
+        "seconds": [
+          0.24408950001816265
+        ],
+        "median_seconds": 0.24408950001816265,
+        "items_per_second": 262.1989065291124
+      }
+    }
+  },
+  "checks": {
+    "mps_cached_L8_max_abs": 9.5367431640625e-05,
+    "mps_states_finite": true,
+    "mps_LEACE_identity_logits_max_abs": 0.0,
+    "mps_cleanup_hooks": 0,
+    "cpu_cached_L8_max_abs": 0.0002841949462890625,
+    "cpu_states_finite": true,
+    "cpu_LEACE_identity_logits_max_abs": 0.0,
+    "CPU_MPS_LEACE_logits_max_abs": 0.00360107421875,
+    "cpu_cleanup_hooks": 0
+  },
+  "scope": "Small environment benchmark only; no recovered-probe fitting or opposite-number patching; no R4 pilot",
+  "cache_sha256": "0519ff173701c70108646f5722dd31ba4cb90e4200385b01cebd21bba9a31e8b",
+  "source_commit": "75ece2b74e93af9b71737ce007c8d30250a0b7a5",
+  "script_sha256": "676f8a67fd1b6efb9d40efbd946243ca04ee89df706e9a75d3565c08a6d8fa08"
+}

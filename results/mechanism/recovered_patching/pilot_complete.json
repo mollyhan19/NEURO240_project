@@ -1,0 +1,54 @@
+{
+  "revision": "50f5173d932e8e61f858120bcb800b97af589f46",
+  "attention": "eager",
+  "dtype": "float32",
+  "fit": "train-only standardized L2 logistic; raw coefficients online",
+  "device": "mps:0",
+  "seed": 0,
+  "random_seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "batch_size": 64,
+  "train": 927,
+  "val": 192,
+  "original_test": 224,
+  "strict_recipients": 448,
+  "baseline": "condition-matched L7 LEACE only",
+  "primary": "recovered logistic",
+  "secondary_classmean": true,
+  "source_hashes": {
+    "src/run_recovered_patching.py": "d5fee744e21b8cc3ebac75b9fe879261e35bc7bc4de0e39c8794b449a882e833",
+    "src/mechanisms.py": "5f0a6a0e7cb1d64aa2a0a01d682bf529aa3dd353c3ebf8c87a9644a0ee0691af",
+    "src/patching.py": "033982288c06e13f1b57dcd09ae627bda3252bb1f32b1fa01f9c26b3d25035dc",
+    "src/interventions.py": "bdc78b6a53f1f69bcc93bd27f3562eebdb235b50301717754679979ac5401c43",
+    "src/probing.py": "f05ccc64e0274c34d2eae2943ef8a353373dec6d76f529d26aa922cf8519650a",
+    "src/run_patching.py": "ed15ef09a4eccfaba264e9381628035f60782e36c989c15e09b532aab6882c2a",
+    "src/scoring.py": "9f71623caa60e0fe63055bf944c977c225ada518f049f01081f7fec7bfd7be6d"
+  },
+  "eraser_sha256": "4a0c15aaa674ac8e5e410940f418ca8c34a89249a4cafbd374d4d832fc27380f",
+  "cache_manifest_sha256": "144304855984be0e31275d547b7bff51a78d0e1adf82c554e2e7fa13eee68bcd",
+  "input_hashes": {
+    "results/mechanism/patching/patch_cases.csv": "d4590cbff1ba7a8c20e3b8b545413169fd68fe96f74e7dd012a562c24a6da880",
+    "results/mechanism/patching/prefix_pool.csv": "39100546f5dccfefbd60ae2ed1e5ed330cf9036cc6d2f3ecc9a19fdff2614212",
+    "results/mechanism/patching/baseline_scores.csv": "fe4145f86030f85c8d7f9eff584fc8583968d9a72445c9af3c61122b4dee2caa"
+  },
+  "repository_commit": "75ece2b74e93af9b71737ce007c8d30250a0b7a5",
+  "packages": {
+    "torch": "2.15.0",
+    "transformers": "5.22.1",
+    "numpy": "2.5.4",
+    "pandas": "3.1.0",
+    "scikit-learn": "1.9.1",
+    "concept-erasure": "0.2.4"
+  },
+  "bootstrap": "2000 noun-lemma clusters, seed0; seed/donor averages within recipient; seven clusters; donor crossed dependence incomplete",
+  "wall_seconds": 49.394890374998795,
+  "checks_passed": true,
+  "layers": [
+    8
+  ]
+}
