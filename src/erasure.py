@@ -1,4 +1,4 @@
-"""Concept erasers on cached activations, shared by re-probing (A) and interventions (B).
+"""Concept erasers on cached activations, shared by cached re-probing and online interventions.
 
 Each `fit_*` returns a function mapping activations [N, d] -> erased activations [N, d].
 All erasers are fit on `train` items only and keep the train mean (affine), like LEACE.
@@ -9,7 +9,10 @@ from concept_erasure import LeaceEraser
 
 
 def fit_leace(X, y):
-    """LEACE (Belrose et al. 2023): removes all linearly available information about y."""
+    """Fit LEACE (Belrose et al. 2023) to training moments.
+
+    Equal fitted class means do not imply held-out chance accuracy for every
+    threshold, zero AUC, or removal of higher-order/nonlinear information."""
     eraser = LeaceEraser.fit(torch.tensor(X, dtype=torch.float64),
                              torch.tensor(y, dtype=torch.float64)[:, None])
     return lambda A: eraser(torch.tensor(A, dtype=torch.float64)).numpy().astype(np.float32)

@@ -1,0 +1,15 @@
+claim,source,selector,metric,value,cohort
+BLiMP baseline accuracy,results/behavior_scores.csv,model == 'EleutherAI/pythia-160m' and source == 'blimp',mean(correct),0.8445843828715365,3970 BLiMP items
+BLiMP condition accuracy,results/behavior_scores.csv,model == 'EleutherAI/pythia-160m' and source == 'blimp' and condition == 'blimp_irregular',mean(correct),0.8718466195761857,991 BLiMP items
+BLiMP condition accuracy,results/behavior_scores.csv,model == 'EleutherAI/pythia-160m' and source == 'blimp' and condition == 'blimp_pp',mean(correct),0.873991935483871,992 BLiMP items
+BLiMP condition accuracy,results/behavior_scores.csv,model == 'EleutherAI/pythia-160m' and source == 'blimp' and condition == 'blimp_rc',mean(correct),0.7613751263902933,989 BLiMP items
+BLiMP condition accuracy,results/behavior_scores.csv,model == 'EleutherAI/pythia-160m' and source == 'blimp' and condition == 'blimp_regular',mean(correct),0.8707414829659319,998 BLiMP items
+Last L7 blimp_acc,results/probe_results.csv,model == 'EleutherAI/pythia-160m' and pos == 'last' and layer == 7,blimp_acc,0.919647355163728,BLiMP or separate shared-vocabulary selectivity cohort as metric specifies
+Last L7 selectivity,results/probe_results.csv,model == 'EleutherAI/pythia-160m' and pos == 'last' and layer == 7,selectivity,0.3039647577092511,BLiMP or separate shared-vocabulary selectivity cohort as metric specifies
+Last L7 sel_real_acc,results/probe_results.csv,model == 'EleutherAI/pythia-160m' and pos == 'last' and layer == 7,sel_real_acc,0.986784140969163,BLiMP or separate shared-vocabulary selectivity cohort as metric specifies
+Last L7 sel_control_acc,results/probe_results.csv,model == 'EleutherAI/pythia-160m' and pos == 'last' and layer == 7,sel_control_acc,0.6828193832599119,BLiMP or separate shared-vocabulary selectivity cohort as metric specifies
+Last L9 blimp_acc,results/probe_results.csv,model == 'EleutherAI/pythia-160m' and pos == 'last' and layer == 9,blimp_acc,0.9297229219143576,BLiMP or separate shared-vocabulary selectivity cohort as metric specifies
+Last L12 blimp_acc,results/probe_results.csv,model == 'EleutherAI/pythia-160m' and pos == 'last' and layer == 12,blimp_acc,0.8833753148614609,BLiMP or separate shared-vocabulary selectivity cohort as metric specifies
+Last L12 selectivity,results/probe_results.csv,model == 'EleutherAI/pythia-160m' and pos == 'last' and layer == 12,selectivity,0.2422907488986784,BLiMP or separate shared-vocabulary selectivity cohort as metric specifies
+Last L12 sel_real_acc,results/probe_results.csv,model == 'EleutherAI/pythia-160m' and pos == 'last' and layer == 12,sel_real_acc,0.986784140969163,BLiMP or separate shared-vocabulary selectivity cohort as metric specifies
+Last L12 sel_control_acc,results/probe_results.csv,model == 'EleutherAI/pythia-160m' and pos == 'last' and layer == 12,sel_control_acc,0.7444933920704846,BLiMP or separate shared-vocabulary selectivity cohort as metric specifies

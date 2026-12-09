@@ -1,0 +1,79 @@
+{
+  "date": "2026-12-08",
+  "scope": "Saved-result, input/source-identity, figure-input and lightweight-test validation",
+  "tests": {
+    "passed": 66,
+    "failed": 0,
+    "warning": "torch.jit.script deprecation"
+  },
+  "saved_evidence": {
+    "status": "PASS",
+    "checks": 2608,
+    "evidence_values": 199,
+    "figures": 50
+  },
+  "recovered_patching": {
+    "status": "PASS",
+    "item_rows": 60928,
+    "norm_cells": 64,
+    "max_norm_error": 0.0010538101196289062,
+    "pilot_passed": true,
+    "model_inference": false,
+    "source_hashes_verified": true,
+    "cache_hashes_verified": true
+  },
+  "phase1": {
+    "status": "PARTIAL",
+    "checks": 428,
+    "strict_failures": 17,
+    "qualification": "16 local-cache mean vector checks and one aggregate AUC check; no tolerances relaxed"
+  },
+  "local_h1_recomputed": {
+    "cache_files": 27,
+    "cache_files_matching_audit_cache": 27,
+    "mean_direction_failures": 16,
+    "mean_direction_checks": 26,
+    "mean_direction_max_abs_diff": 0.0002699441056912555,
+    "pair_checks": 1352,
+    "auc_failures": 102,
+    "max_abs_auc_diff": 0.0011298637101899711,
+    "max_abs_cosine_diff": 1.2532201935755438e-05,
+    "tolerances": {
+      "mean_direction": "atol=1e-5, rtol=1e-6",
+      "auc": "atol=2e-6, rtol=1e-6"
+    },
+    "scope": "Static H1 geometry only; recovery states and weights were not exported by the original run."
+  },
+  "original_cache_static_replay": {
+    "cache_files": 27,
+    "cache_files_matching_audit_cache": 3,
+    "mean_direction_failures": 0,
+    "mean_direction_checks": 26,
+    "mean_direction_max_abs_diff": 0.0,
+    "pair_checks": 1352,
+    "auc_failures": 0,
+    "max_abs_auc_diff": 0.0,
+    "max_abs_cosine_diff": 1.5543122344752192e-15,
+    "tolerances": {
+      "mean_direction": "atol=1e-5, rtol=1e-6",
+      "auc": "atol=2e-6, rtol=1e-6"
+    },
+    "scope": "Static H1 geometry only; recovery states and weights were not exported by the original run."
+  },
+  "preservation": {
+    "files_checked": 624,
+    "scientific_and_figure_outputs_unchanged": true,
+    "exception": [
+      "results/source_provenance.json"
+    ],
+    "exception_reason": "docstring-only source provenance; original numerical outputs untouched",
+    "archived_renderer_sha256": "4ad0d6e89b5180cedc130af6b7b27b607df5d9333ed34921b134deec476d908b"
+  },
+  "model_inference": false,
+  "figure_inputs": {
+    "status": "PASS",
+    "numeric_claims": 57,
+    "png_pdf_pairs": 11,
+    "reference_links": 18
+  }
+}

@@ -3,6 +3,7 @@
 Run: python -m src.report_figures
 Original figures and scientific tables are retained at their existing paths.
 """
+import argparse
 import hashlib
 import json
 from pathlib import Path
@@ -25,6 +26,13 @@ def read(path):
 
 def finish(fig,name):
     fig.set_figwidth(6.5)
+    if name == 'fig04_erasure_failure':
+        # Multiline labels fit short panels without clipping their upper edge.
+        for ax, label in zip(fig.axes, ['Agreement\naccuracy (%)', 'Signed margin\n(logits)',
+                                      'Item fraction\n≤ margin', 'Item fraction\n≤ margin']):
+            ax.set_ylabel(label)
+    if name == 'fig05_attention_extension':
+        fig.axes[0].set_ylabel('Agreement\naccuracy (%)')
     fig.tight_layout(pad=.6,rect=(0,0,1,.84) if getattr(fig,'report_top_legend',False) else (0,0,1,1))
     # Fixed 6.5-inch canvas: 9-point labels stay 9-point at the Docs display width.
     for ext in ['png','pdf']:
@@ -36,7 +44,10 @@ def layer_axis(ax,ylabel):
     ax.set(xlabel='Layer',ylabel=ylabel,xticks=[1,4,7,9,12])
 
 
-def main():
+def main(output=None):
+    global OUT
+    if output is not None:
+        OUT = Path(output)
     OUT.mkdir(parents=True,exist_ok=True)
     plt.rcParams.update({'font.family':'Arial','font.size':9,'axes.labelsize':9,'axes.titlesize':9,
         'xtick.labelsize':9,'ytick.labelsize':9,'legend.fontsize':9,'axes.spines.top':False,
@@ -180,9 +191,13 @@ def main():
     manifest=dict(display_width_inches=6.5,dpi=400,min_label_pt=9,inputs=INPUTS,
                   runner_sha256=hashlib.sha256(Path(__file__).read_bytes()).hexdigest(),
                   figures=[dict(png=str(p),pdf=str(p.with_suffix('.pdf')),png_sha256=hashlib.sha256(p.read_bytes()).hexdigest()) for p in sorted(OUT.glob('*.png'))],
-                  R2='Not available; keep manuscript Figure 11 empty',scope='Rendering only; saved measurements retained')
+                  R2='results/mechanism/unified_summary/figures/fig_unified_summary.png',
+                  R4='results/mechanism/recovered_patching/figures/fig_recovered_patching.png',scope='Rendering only; saved measurements retained')
     (OUT/'manifest.json').write_text(json.dumps(manifest,indent=2)+'\n')
     print('Rendered',len(manifest['figures']),'figures')
 
 
-if __name__=='__main__':main()
+if __name__=='__main__':
+    parser=argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--output', type=Path, default=OUT)
+    main(parser.parse_args().output)

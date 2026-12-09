@@ -61,3 +61,7 @@ The Phase 1 audit verifies the saved cosine table against the saved directions. 
 ## Historical-cache sensitivity
 
 The [H1 provenance audit](../phase1_audit/h1_provenance/NOTES.md) inventories current caches and historical source identities, locates all 17 strict replay failures, and recomputes the static geometry and permutation null. Its headline block cosine is 0.195486 versus the saved 0.195487; the main static interpretation is stable. Complete historical recovery replay remains unavailable because erased states and recovered weights were not exported.
+
+## Current provenance qualification
+
+The original-cache replay reproduces 26/26 training class-mean directions and 1,352/1,352 transfer AUCs exactly; cosine differences are at floating-point precision. The alternative local cache retains 16 vector failures plus one aggregate AUC failure. Fixed saved directions give 90 AUC mismatches; refitting mean directions gives 102. Cache files differ, but their exact numerical extraction cause is not established. Historical recovery states/weights and a fully specified H1 environment remain unavailable. New R4 uses a different full-precision PP/RC setup and is not an exact replay. See [provenance](../phase1_audit/h1_provenance/NOTES.md) and [R4](../recovered_patching/NOTES.md).

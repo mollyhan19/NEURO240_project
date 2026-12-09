@@ -2,7 +2,7 @@
 
 This guide describes the original last-token causal runner. Position-specific erasure, attention and patching extensions are indexed in the [experimental design](plan.md) and [results catalogue](../results/README.md).
 
-Forward-pass concept erasure for grammatical number in `EleutherAI/pythia-160m`. The primary evaluation uses the controlled template test split. Numerical results and uncertainty summaries are in [interventions_results.md](interventions_results.md).
+Forward-pass concept erasure for grammatical number in `EleutherAI/pythia-160m`. The primary evaluation uses the controlled template test split. Numerical results and uncertainty summaries are in [the report](report.md).
 
 ## Components
 
@@ -61,7 +61,7 @@ print(baseline.correct.mean(), erased.correct.mean())
 print(np.mean(stats['edit_l2']))
 ```
 
-For a reproducible full run, use the runner with the pinned revision shown in [the results guide](interventions_results.md#reproduce).
+For a reproducible full run, use the runner with the pinned revision shown in [the reproduction guide](reproducibility.md).
 
 ### Erasure transformations
 

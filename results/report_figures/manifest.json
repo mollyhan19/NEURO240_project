@@ -19,7 +19,7 @@
     "results/mechanism/source_recovery/recovery_probes.csv": "e9e78240c78c14e88a775cc451b00297d5efe9a952bf63ec6227718dd7abbdb6",
     "results/mechanism/residual_diagnostics/summary.csv": "c0496310ec96ae4d270f143012f3a7daeca4ff68abdde3cbc73973950b406ae0"
   },
-  "runner_sha256": "898012c90d041f63c701568831a2c087eed239821515d4d22172148dcf6d77a1",
+  "runner_sha256": "b62e07946f77520055551d5b43659df2918125eeedfaf139472a9b8606f2e9a3",
   "figures": [
     {
       "png": "results/report_figures/fig01_setup.png",
@@ -39,12 +39,12 @@
     {
       "png": "results/report_figures/fig04_erasure_failure.png",
       "pdf": "results/report_figures/fig04_erasure_failure.pdf",
-      "png_sha256": "b632891cca0e73565a34a19ca931af8b6abae1d540530e667958eec9a8a5dd57"
+      "png_sha256": "f85dea627ad6a55fc9e92dcb2b0722fccc1104c807f63e32ff50c63b006076aa"
     },
     {
       "png": "results/report_figures/fig05_attention_extension.png",
       "pdf": "results/report_figures/fig05_attention_extension.pdf",
-      "png_sha256": "2ad139c4f3e804739678a4c5f83f9d87873f1c82cfe1e17339ee382e4c7ee547"
+      "png_sha256": "8ef7771a440f67c3c513aab6df78f1b6c5ca250cad059c265bd3298b0f0b7890"
     },
     {
       "png": "results/report_figures/fig06a_direction_geometry.png",
@@ -77,6 +77,7 @@
       "png_sha256": "8719d3555cfa038c4d2b6e7d7187278d3c85dd97454e6fbbef71324aeaef91af"
     }
   ],
-  "R2": "Not available; keep manuscript Figure 11 empty",
-  "scope": "Rendering only; saved measurements retained"
+  "R2": "results/mechanism/unified_summary/figures/fig_unified_summary.png",
+  "scope": "Rendering only; saved measurements retained",
+  "R4": "results/mechanism/recovered_patching/figures/fig_recovered_patching.png"
 }

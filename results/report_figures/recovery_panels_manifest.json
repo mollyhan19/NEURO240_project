@@ -1,0 +1,56 @@
+{
+  "inputs": {
+    "results/mechanism/geometry/recovery_layer07.csv": "8e18cd0a71c3fbdabfee05e48d12bed64e864fac5fd1b90a7620591930217bda",
+    "results/mechanism/geometry/recovery_layer07_metadata.json": "bf5d147d733c18129ee204383475c4d465615b381236c4864a9e61d6c6a09911",
+    "results/mechanism/source_recovery/recovery_summary.csv": "1c673fb7a466630e5a749ea73fac1bc00a4c8cf9bbfdb3334f11f73d4b074a32",
+    "results/mechanism/source_recovery/recovery_probes.csv": "e9e78240c78c14e88a775cc451b00297d5efe9a952bf63ec6227718dd7abbdb6"
+  },
+  "outputs": {
+    "fig_recovery_geometry.png": "a38d51ea29ed984f5df151e10b9a26e4812c888976583ac32f8391a25669354e",
+    "fig_recovery_geometry.pdf": "13b23c92b667a2e4e1d28207d0e6579e876db1865dfe7445eb58af16e33cd686",
+    "fig_conditioned_recovery.png": "cf1e26a6062d2506087d06f84a312c4708d82c2e00e14c5d789812059e4a2a1a",
+    "fig_conditioned_recovery.pdf": "5e6ea8fabcd4d41e38202ecb216b048d0a1cbf0a155e72268d7e061c78a124a0"
+  },
+  "geometry": {
+    "test_n": 238,
+    "erasure": "original cache-fitted L7 last-token LEACE",
+    "decoding_layers": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "geometry_layers": [
+      8,
+      9,
+      10,
+      11
+    ],
+    "uncertainty": "descriptive, no intervals"
+  },
+  "conditioned": {
+    "test_n": 224,
+    "erasure": "full-precision PP/RC L7 LEACE",
+    "conditions": [
+      "LEACE",
+      "+late heads",
+      "+all-prior block",
+      "+both"
+    ],
+    "agreement_percent": [
+      86.16071428571429,
+      60.71428571428571,
+      55.35714285714286,
+      55.80357142857143
+    ],
+    "fresh_probe_accuracy_percent": [
+      98.21428571428571,
+      92.85714285714286,
+      87.94642857142857,
+      86.16071428571429
+    ],
+    "uncertainty": "descriptive, no intervals"
+  }
+}
