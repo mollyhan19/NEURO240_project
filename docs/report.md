@@ -1,6 +1,6 @@
 # Decodable vs. Used: Tracing the Causal Role of Grammatical Number in a Language Model
 
-Molly Han, Xiaoman Xu | Harvard University
+Molly Han (mollyhan@fas.harvard.edu), Xiaoman Xu (xxu@fas.harvard.edu) | Harvard University
 
 NEURO 240 / PHYS 240 | December 14, 2026
 
@@ -64,7 +64,7 @@ For training mean μ and raw unit probe direction u, centered ablation is h′ =
 
 Joint erasure fits separate subject and last-token maps. All-token erasure fits each role-frame/absolute slot, including BOS. Frames preserve role/subtoken order and require ten training items per class; four of ten qualify. Unsupported frames are excluded without fallback. Matched joint comparisons use the same supported cohort; random controls match each item/slot’s edit norm. Sequential erasers are fitted on training states generated under preceding interventions.
 
-Fresh probes train and validate on edited representations. We report default accuracy, AUC, and validation-calibrated balanced accuracy. Calibration maximizes validation balanced accuracy over zero, ±infinity, and unique scores, breaking ties toward smaller absolute thresholds. Position-wise and fixed-frame concatenation probes test distributed residual information. Nonlinear probes use standardized features, alpha = 0.01, internal-training early stopping, and seeds 0–2: 256 hidden units/500 maximum iterations in original cached analyses, and 64 units/300 iterations in layer-6 all-token analyses.
+Fresh probes train and validate on edited representations. We report default accuracy, AUC, and validation-calibrated balanced accuracy. Calibration maximizes validation balanced accuracy over zero, ±infinity, and unique scores, breaking ties toward smaller absolute thresholds. Position-wise and fixed-frame concatenation probes test distributed residual information. Nonlinear MLP probes (seeds 0–2; settings in the code repository) test higher-order residual information.
 
 ### 3.6 Full and directional patching
 
@@ -102,7 +102,7 @@ Paired percentile bootstrap intervals resample seven held-out noun lemmas with r
 
 Factorial interaction is I = M(A) + M(B) − M(reference) − M(AB); positive values mean extra joint margin loss. Head non-additivity instead compares joint loss minus summed individual losses. Neither identifies a unique mechanism.
 
-Implementation uses PyTorch [16], Transformers [17], scikit-learn [18], and concept-erasure [6]. Recorded recovered-patching versions are torch 2.15.0, transformers 5.22.1, NumPy 2.5.4, pandas 3.1.0, scikit-learn 1.9.1; device MPS, eager attention, batch size 64. Checks cover identity hooks, targeting, batching, split isolation, cached/online algebra, and edit norms. Code, configurations, saved results, and reproduction commands: https://github.com/mollyhan19/NEURO240_project.
+Implementation uses PyTorch [16], Transformers [17], scikit-learn [18], and concept-erasure [6]. Code, configurations, saved results, and reproduction commands: https://github.com/mollyhan19/NEURO240_project. Checks cover identity hooks, targeting, batching, split isolation, cached/online algebra, and edit norms.
 
 ## 4. Results
 
@@ -110,7 +110,7 @@ Implementation uses PyTorch [16], Transformers [17], scikit-learn [18], and conc
 
 ![Figure 2](../results/mechanism/unified_summary/figures/fig_unified_summary.png)
 
-Figure 2. Integrated evidence across distinct cohorts. (A) Original logistic accuracy at subject/last positions on 238 test items; dotted line: 50%. (B) Full-precision single-position LEACE margin loss on 224 matched PP/RC items. (C) Full-state (solid) and original probe-coordinate (dashed) opposite-number replacement on 448 strict recipients, pooling donor directions. (D) Individual-head replacement and training-mean ablation on those strict recipients, using training-only candidate selection. Green/black denote subject/last in A–C. Gray shading marks the observed layers-6–7 transition, not a circuit boundary. Bands/bars in B–D are 95% paired noun-cluster CIs (5,000 draws in B; 2,000 in C–D). Losses use matched clean references; cohorts must not be pooled or subtracted across panels.
+Figure 2. Integrated evidence across distinct cohorts. (A) Original logistic accuracy at subject/last positions on 238 test items; dotted line: 50%. (B) Full-precision single-position LEACE margin loss on 224 matched PP/RC items. (C) Full-state (solid) and original probe-coordinate (dashed) opposite-number replacement on 448 strict recipients, pooling donor directions. (D) Individual-head replacement and training-mean ablation on those strict recipients, using training-only candidate selection. Green/black denote subject/last in A–C. Gray shading marks the observed layers-6–7 transition. Bands/bars in B–D: 95% CIs (§3.10). Losses use matched clean references; cohorts must not be pooled or subtracted across panels.
 
 On 238 original test items, clean agreement is 99.58% and mean margin 3.673 logits. Subject number is decodable throughout the model; last-token decoding rises from 59.66% at embeddings to 97.06% at layer 4 and 100% at layer 7. Yet last-token LEACE at layers 6/7/12 retains 98.32/89.08/60.92% agreement and removes 5.09/51.32/93.17% of the margin. Subject erasure shows the opposite early pattern: layer-1 agreement is 76.47% versus 99.58% for last-token erasure; at layer 7, it is 97.48% versus 89.08%.
 
@@ -126,7 +126,7 @@ Among 443 clean-correct strict recipients, full subject-patch flips fall from 49
 
 ![Figure 3](../results/report_figures/fig03_directional_patching.png)
 
-Figure 3. Original-direction patching on 448 strict PP/RC recipients, pooling donor directions. Subject (A) and last-token (B) edits compare full-state, raw logistic-coordinate, complementary, and per-item probe-norm-matched random replacements. Loss is clean minus edited verb margin (logits). Shading: 95% paired noun-cluster CIs (2,000 draws); random controls average five seeds. Full replacement is a comparison intervention, not the reference. Relative magnitudes are not exclusive or additive causal shares.
+Figure 3. Original-direction patching on 448 strict PP/RC recipients, pooling donor directions. Subject (A) and last-token (B) edits compare full-state, raw logistic-coordinate, complementary, and per-item probe-norm-matched random replacements. Loss is clean minus edited verb margin (logits). Shading: 95% CIs (§3.10); random controls average five seeds. Full replacement is a comparison intervention, not the reference.
 
 At the layer-7 last token, full replacement loses 4.760 logits, probe-coordinate replacement 4.095 [3.811, 4.394], complement 0.572, and norm-matched random edits 0.040 (seed SD 0.042). Same-number controls rarely flip predictions. Probe-coordinate flips differ by donor number: 46.88% singular, 87.67% plural. Deleting this direction removes 46.83% of the margin while fresh decoding remains 98.74%. Thus, a behaviorally effective coordinate coexists with other accessible information; these effects do not quantify exclusive contributions.
 
@@ -134,7 +134,7 @@ At the layer-7 last token, full replacement loses 4.760 logits, probe-coordinate
 
 ![Figure 4](../results/report_figures/fig04_erasure_failure.png)
 
-Figure 4. Erasure effects on 224 PP/RC items (112 congruent, 112 incongruent). (A–B) Layer-wise agreement and signed verb margin after subject/last-token LEACE; solid/dashed denote congruent/incongruent. Shading: 95% paired noun-cluster CIs (5,000 draws). (C–D) Empirical margin distributions after subject-layer-1 and last-layer-12 erasure, without uncertainty bands. Negative margins imply attractor-number preference only in incongruent sentences, not increased attention to attractors.
+Figure 4. Erasure effects on 224 PP/RC items (112 congruent, 112 incongruent). (A–B) Layer-wise agreement and signed verb margin after subject/last-token LEACE; solid/dashed denote congruent/incongruent. Shading: 95% CIs (§3.10). (C–D) Empirical margin distributions after subject-layer-1 and last-layer-12 erasure, without uncertainty bands.
 
 After layer-12 last-token LEACE on 224 PP/RC items, congruent agreement is 75.00% with +0.680-logit margin; incongruent agreement is 41.07% with −0.328 margin [−0.595, −0.101]. Approximately 59% of incongruent items prefer the attractor-number verb. Degradation therefore includes systematic preference reversal, not merely equal candidate logits; increased attention to attractors is not established.
 
@@ -142,7 +142,7 @@ After layer-12 last-token LEACE on 224 PP/RC items, congruent agreement is 75.00
 
 ![Figure 5](../results/report_figures/fig05_attention_extension.png)
 
-Figure 5. Attention knockout on 224 PP/RC items. (A–B) Agreement and clean-reference margin loss cross last-query-only versus all post-subject queries with single-block versus cumulative L–12 subject-key blocking. (C–D) Cumulative-knockout margins by congruence. Shading: 95% paired noun-cluster CIs (5,000 draws). Zero margin means equal candidate logits. Remaining attention renormalizes. Knockout begins at block L; erasure-conditioned blocking instead begins after the layer-L output.
+Figure 5. Attention knockout on 224 PP/RC items. (A–B) Agreement and clean-reference margin loss cross last-query-only versus all post-subject queries with single-block versus cumulative L–12 subject-key blocking. (C–D) Cumulative-knockout margins by congruence. Shading: 95% CIs (§3.10).
 
 Cumulative last-query-to-subject knockout retains 98.21% PP/RC agreement despite 28.63% margin removal (238-item values: 98.32%, 26.35%). Blocking every post-subject query’s subject reads across blocks 1–12 reduces PP/RC agreement to 51.79%. Congruent/incongruent margins are +1.043/−0.970 logits, versus +0.037 pooled. Surviving direct-read knockout supports possible indirect transfer; broader knockout reveals systematic attractor preference without identifying a specific pathway.
 
@@ -152,23 +152,23 @@ Early subject layers 1–6 versus late last-token layers 7–11 have mean class-
 
 ![Figure 6](../results/report_figures/fig07_head_validation.png)
 
-Figure 6. Training-selected head interventions on 448 strict recipients. (A) Individual candidates; (B) cumulative top-k opposite-number replacement and unconditional clean-training-mean ablation. Only selected last-token head components are edited before output projection. Losses use matched clean references. Solid bars/bands: 95% paired noun-cluster CIs (2,000 draws). Dashed random-head curves/bands: mean ± sample SD over five layer/count-matched selections. Random heads are not norm-matched, limiting attribution to head identity.
+Figure 6. Training-selected head interventions on 448 strict recipients. (A) Individual candidates; (B) cumulative top-k opposite-number replacement and unconditional clean-training-mean ablation. Only selected last-token head components are edited before output projection. Losses use matched clean references. Solid bars/bands: 95% CIs (§3.10). Dashed random-head curves/bands: mean ± sample SD over five layer/count-matched selections.
 
-L7H4 opposite-number replacement loses 4.375 logits and flips 74.94% of clean-correct predictions; mean ablation loses 1.950 logits and leaves 88.39% agreement. Six-head replacement loses 6.564 logits and flips 97.97%; six-head mean ablation loses 3.188 logits and leaves 61.61% agreement. Same-number replacement yields zero flips for both. Joint-minus-summed losses are −0.136 [−0.181, −0.101] for replacement and +0.151 [0.108, 0.189] for ablation. Non-norm-matched random heads limit attribution to head identity alone.
+L7H4 opposite-number replacement loses 4.375 logits and flips 74.94% of clean-correct predictions; mean ablation loses 1.950 logits and leaves 88.39% agreement. Six-head replacement loses 6.564 logits and flips 97.97%; six-head mean ablation loses 3.188 logits and leaves 61.61% agreement. Same-number replacement yields zero flips for both. Joint-minus-summed losses are −0.136 [−0.181, −0.101] for replacement and +0.151 [0.108, 0.189] for ablation.
 
 ### 4.7 Multiple sources contribute to L7H4
 
 ![Figure 7](../results/report_figures/fig08_head_sources.png)
 
-Figure 7. L7H4 sources on 224 PP/RC items. (A) Plural-minus-singular gaps in attention-weighted source values, mapped through output projection onto the training layer-8 last-token class-mean direction. (B) Clean-reference margin loss under source-specific knockout. Bars: 95% paired noun-cluster CIs (2,000 draws). Subject/intermediate sources show positive gaps and knockout losses. Attractor/self overlap in PP, and knockout renormalizes attention; effects are neither additive nor evidence of a unique serial pathway.
+Figure 7. L7H4 sources on 224 PP/RC items. (A) Plural-minus-singular gaps in attention-weighted source values, mapped through output projection onto the training layer-8 last-token class-mean direction. (B) Clean-reference margin loss under source-specific knockout. Bars: 95% CIs (§3.10). Subject/intermediate sources show positive gaps and knockout losses.
 
-On 224 PP/RC items, subject and intermediate projected class gaps are 0.688/1.021; their source knockouts lose 0.267/0.338 logits. Attractor, determiner, and self knockouts yield −0.091/−0.035/−0.032 losses. This supports multiple sources but, given renormalization and overlapping categories, not additive effects or a unique serial pathway.
+On 224 PP/RC items, subject and intermediate projected class gaps are 0.688/1.021; their source knockouts lose 0.267/0.338 logits. Attractor, determiner, and self knockouts yield −0.091/−0.035/−0.032 losses. This supports multiple contributing sources rather than a unique serial pathway.
 
 ### 4.8 Decoding and geometry recover after erasure
 
 ![Figure 8](../results/report_figures/fig_recovery_geometry.png)
 
-Figure 8. Recovery under the original cache-fitted layer-7 last-token eraser (238 test items). (A) Fresh condition-matched logistic accuracy at layers 7–12; dotted line: 50%. (B) Recovered–clean cosine for training class means and raw logistic weights. (C) Recovered/clean mean-difference norm; dotted line: equal norms. B–C cover layers 8–11, excluding near-zero layer-7 and high-norm-sensitive layer-12 geometry. Points have no uncertainty bars. This condition differs from later full-precision PP/RC fits. Geometry is not a causal fraction; historical recovery states/weights were not exported for exact replay.
+Figure 8. Recovery under the original cache-fitted layer-7 last-token eraser (238 test items). (A) Fresh condition-matched logistic accuracy at layers 7–12; dotted line: 50%. (B) Recovered–clean cosine for training class means and raw logistic weights. (C) Recovered/clean mean-difference norm; dotted line: equal norms. B–C cover layers 8–11, excluding near-zero layer-7 and high-norm-sensitive layer-12 geometry. Points have no uncertainty bars. This condition differs from later full-precision PP/RC fits.
 
 Original layer-7 last-token LEACE leaves chance decoding, followed by approximately 95% at layer 8 and 99% at layer 12. Sequential layers-1–6 erasure retains 97.90% agreement and approximately 99% decoding before layer-7 erasure. Joint layer-7 erasure still permits 88.39% final-layer decoding on matched PP/RC items. Historical recovered class-mean directions align increasingly with clean directions across layers 8–11 (cosines 0.55–0.89), but retain only 29–41% of their norms; raw logistic cosines are 0.28–0.51. Decoding recovery therefore need not restore the original geometry.
 
@@ -178,7 +178,7 @@ After layer-7 LEACE, subsequent last-query-to-subject knockout reduces 224-item 
 
 ![Figure 9](../results/report_figures/fig_conditioned_recovery.png)
 
-Figure 9. Recovery on 224 PP/RC items. All conditions include layer-7 last-token LEACE. +heads replaces L8H1, L10H3, L12H7, L12H11 with unconditional clean-training means; +block prevents last-query reads to earlier keys in blocks 8–12; +both combines them. (A) Agreement; (B) fresh condition-specific layer-12 logistic accuracy at the default threshold. Descriptive values have no uncertainty bars. These heads also affect clean behavior; this is not identification of a dedicated recovery circuit.
+Figure 9. Recovery on 224 PP/RC items. All conditions include layer-7 last-token LEACE. +heads replaces L8H1, L10H3, L12H7, L12H11 with unconditional clean-training means; +block prevents last-query reads to earlier keys in blocks 8–12; +both combines them. (A) Agreement; (B) fresh condition-specific layer-12 logistic accuracy at the default threshold. Descriptive values have no uncertainty bars.
 
 Four late-head mean ablations lower LEACE-conditioned agreement to 60.71% and final decoding from 98.21% to 92.86%. Additional margin loss is 1.164 logits versus 1.101 without LEACE; the LEACE-specific interaction is only +0.063 [0.026, 0.095]. Combining ablation with broad blocking leaves 86.16% decoding and approximately 56% agreement. These heads affect clean behavior too; the results do not identify a dedicated recovery circuit.
 
@@ -198,7 +198,7 @@ Secondary class-mean losses are 0.275/0.257/0.839/1.000 logits. Their larger lat
 
 ![Figure 10](../results/mechanism/recovered_patching/figures/fig_recovered_patching.png)
 
-Figure 10. Recovered-direction patching on 448 strict PP/RC recipients with condition-matched layer-7 LEACE donors/recipients and later attention intact. (A) Fresh logistic accuracy; horizontal lines: clean agreement (98.88%) and LEACE-only agreement (83.04%). (B) Full, recovered-logistic, complementary, and per-item logistic-norm-matched random losses at layers 8–11. (C) Logistic effects by donor direction; dashed: three-donor same-number means. (D) Logistic versus secondary class-mean edits, each with its own norm-matched random control. Losses use recipient-specific LEACE-only references. B–D bands: 95% paired noun-cluster CIs (2,000 draws), averaging donors/seeds within recipients. A and dashed controls lack intervals. Unequal logistic/class-mean edit norms prevent equal-magnitude comparison; seven noun clusters and reused donors limit inference.
+Figure 10. Recovered-direction patching on 448 strict PP/RC recipients with condition-matched layer-7 LEACE donors/recipients and later attention intact. (A) Fresh logistic accuracy; horizontal lines: clean agreement (98.88%) and LEACE-only agreement (83.04%). (B) Full, recovered-logistic, complementary, and per-item logistic-norm-matched random losses at layers 8–11. (C) Logistic effects by donor direction; dashed: three-donor same-number means. (D) Logistic versus secondary class-mean edits, each with its own norm-matched random control. Losses use recipient-specific LEACE-only references. B–D bands: 95% CIs (§3.10). A and dashed controls lack intervals.
 
 ## 5. Discussion
 
@@ -226,7 +226,7 @@ One small model and controlled English templates limit generalization; BLiMP tra
 
 Fitted LEACE constraints do not ensure held-out or nonlinear erasure. Patching may alter correlated features or create atypical states; non-additivity, attention renormalization, non-norm-matched random heads, and unequal direction-edit magnitudes limit attribution. Upstream writers and the balance of local versus cross-token recovery remain unidentified.
 
-Original-cache static replay reproduces 26 class-mean directions and 1,352 transfer AUCs, with only floating-point cosine differences. Alternative caches yield small strict discrepancies without changing the static conclusions. Historical recovery states/weights were not exported, preventing exact independent replay; new recovered patching is separate evidence, not reconstruction of that run.
+Historical recovery states/weights were not exported, preventing exact independent replay; new recovered patching is separate evidence, not reconstruction of that run.
 
 Future work should target upstream writers, recovered-coordinate necessity, equal-magnitude direction comparisons, and local recovery transformations before extending to further models and tasks.
 
@@ -236,7 +236,7 @@ Number is widely decodable, but its causal sensitivity varies across positions, 
 
 ## 7. AI Reflection
 
-Throughout this project, we used AI tools, primarily ChatGPT and Claude, to assist with background research, technical implementation, coding, and debugging. The overall research design, experimental workflow, and scientific direction were developed independently by us. We carefully reviewed AI-generated outputs and verified our findings by running experiments ourselves, conducting validation checks, consulting relevant literature, and cross-checking against independent sources. We found AI particularly useful for implementing and automating labor-intensive experiments, substantially reducing development time and manual effort. However, it was less effective at developing a coherent research framework, making methodological decisions, and maintaining a consistent scientific direction across the project. These aspects required our own critical thinking, domain understanding, and scientific judgment.
+Throughout this project, we used AI tools, primarily ChatGPT (Codex) and Claude (Claude Code), to assist with background research, technical implementation, coding, and debugging. The overall research design, experimental workflow, and scientific direction were developed independently by us. We carefully reviewed AI-generated outputs and verified our findings by running experiments ourselves, conducting validation checks, consulting relevant literature, and cross-checking against independent sources. We found AI particularly useful for implementing and automating labor-intensive experiments, as well as for brainstorming research directions. However, it was less effective at making methodological decisions and was oftentimes self-contradictory. These aspects required our own critical thinking, domain understanding, and scientific judgment.
 
 ## References
 
