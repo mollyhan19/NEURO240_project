@@ -1,6 +1,6 @@
 # Main report figures
 
-Figures used in the current report, ordered by manuscript number. PNG files are intended for Google Docs; PDF files retain vector originals. These are copies of the source exports listed below. Captions and methods appear in the [report](../../../docs/report.md).
+Figures used in the current report, ordered by manuscript number. PNG files are embedded in the Markdown report; the PDF versions are the vector originals used in the [final report PDF](../../../docs/final_report.pdf). These are copies of the source exports listed below. Captions and methods appear in the [report](../../../docs/report.md).
 
 | Figure | Export basename | Source export |
 |---|---|---|

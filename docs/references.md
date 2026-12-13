@@ -1,5 +1,9 @@
 # References
 
+The full reference list (18 works) is in the [final report](final_report.pdf) and at the end of the [Markdown report](report.md#references).
+
+Key sources for the methods:
+
 - [Hewitt & Liang (2019)](https://arxiv.org/abs/1909.03368): control tasks and probe selectivity.
 - [Elazar et al. (2021)](https://arxiv.org/abs/2006.00995): amnesic probing and behavioral evaluation.
 - [Lasri et al. (2022)](https://arxiv.org/abs/2204.08831): grammatical-number probing and task relevance.
